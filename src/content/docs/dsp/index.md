@@ -51,6 +51,7 @@ It is also worth remembering that DSP is configured per player, so corrections m
 - **The music is too bassy, too dull or too bright**:  Start with [Tone Controls](/dsp/tonecontrols). If a specific narrow problem remains, such as one boomy note in a room, move on to the [Parametric Equalizer](/dsp/parametriceq/).
 - **The sound is pulled towards one side, or the listening position is off-centre**: Use Balance.
 - **One player is noticeably quieter or louder than the others**: Use Gain to bring it into line.
+- **The room makes some bass notes boom or disappear**: [Room Correction](/room-correction/) measures the room and corrects it, without any manual tuning.
 - **The music sounds thin at low volume**: [Loudness](/dsp/loudness/) adds bass as the volume goes down.
 - **Listening on headphones**: Crossfeed will make a speaker mix sound more natural, and hard-panned older recordings can be brought in further with Stereo Width. If a correction preset exists for the headphones, for example from [AutoEQ](https://autoeq.app/), it can be imported directly into the [Parametric Equalizer](/dsp/parametriceq/).
 - **Small speakers distorting or straining on bass**: Add a High Pass filter at around 80 Hz to remove the deep bass they cannot reproduce anyway.
@@ -72,7 +73,7 @@ A player set to [5.1 or 7.1](/settings/individual-player/#surround-sound) and a 
 
 A filter for a speaker the player does not have is skipped too.
 
-**Room correction** does not play on 5.1 or 7.1. A correction you saved is kept, and plays again once the player's **Output channel mode** is back on stereo. A home theater set always plays without it.
+[Room correction](/room-correction/) does not play on 5.1 or 7.1. A correction you saved is kept, and plays again once the player's **Output channel mode** is back on stereo. A home theater set always plays without it.
 
 To let the subwoofer take over the bass of the other speakers, you don't need a filter. Use **Bass management** in the [settings of a 5.1 or 7.1 player](/settings/individual-player/#surround-sound), or the [crossover settings of a set](/player-support/sendspin/#with-a-subwoofer), which also have a level for the subwoofer.
 

@@ -6,7 +6,7 @@ title: "Individual Player Settings"
 
 **Settings → Players** lists your players, with the lights, screens, audio inputs and controllers, such as remotes and volume knobs, in sections of their own below them. **Add group player** creates a [group player](/faq/groups/). The tiles at the top lead to [Playback](/settings/playback/) and [Play & queue](/settings/play-and-queue/), the defaults every player follows, and to [Player support](/settings/player-provider/). Selecting a player opens its settings, described on this page.
 
-A player's settings start with rows that each open a page of their own: **Playback**, **DSP**, **Player options**, **Output protocols** and **Player controls**. Below them, the **Options** card holds the settings of the player itself, such as hiding it, exposing it to Home Assistant and announcements. A group player keeps the settings of the group, such as its members, in that card too, and has no **Output protocols** row. The sections below describe each of them. The **Documentation** button at the top of a player's settings opens this page. Some items are hidden unless the **Show advanced settings** toggle is on. Not all players have all the rows and settings listed. Reference can be made to the [Player Summary Table](/player-support/) to identify some of the functionality that should be available for a given player type otherwise visit the settings page for the player. 
+A player's settings start with rows that each open a page of their own: **Playback**, **Room correction**, **DSP**, **Player options**, **Output protocols** and **Player controls**. Below them, the **Options** card holds the settings of the player itself, such as hiding it, exposing it to Home Assistant and announcements. A group player keeps the settings of the group, such as its members, in that card too, and has no **Output protocols** row. The sections below describe each of them. The **Documentation** button at the top of a player's settings opens this page. Some items are hidden unless the **Show advanced settings** toggle is on. Not all players have all the rows and settings listed. Reference can be made to the [Player Summary Table](/player-support/) to identify some of the functionality that should be available for a given player type otherwise visit the settings page for the player. 
 
 ![image](/assets/screenshots/individual-player-settings.png)
 
@@ -39,6 +39,10 @@ The ⋮ menu at the top right of **Settings → Players** has two options for pl
 ## Playback Settings
 
 This is a link to the player's own [playback settings](/usage/#the-queue). The defaults for all players are set in the [Playback](/settings/playback/) settings
+
+## Room Correction
+
+This is a link to the room correction of the player, which measures your room and corrects what it does to the sound. The right side of the row shows the name of the active correction, **Off**, or **Not measured** when the player has no saved correction. See [Room Correction](/room-correction/) for the full description.
 
 ## DSP Settings
 
