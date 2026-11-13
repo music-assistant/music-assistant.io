@@ -13,7 +13,7 @@ When playing in a group, individual player DSP settings will only be used for Un
 
 ## The DSP Path
 
-The DSP path consists of an INPUT pre-amplifier for initial gain control, followed by optional audio filters that can be added between input and output (multiple times if desired). The path ends with an OUTPUT stage that provides gain control. If there is a risk of clipping, for example after boosting with an equalizer or the Gain filter, a Safety Limiter filter can be added to the path.
+The DSP path applies audio filters in order. Most of them can be added more than once, except Loudness and Speaker Distance. By default, the path has a Gain filter at the start and a [Safety Limiter](#safety-limiter) at the end, which catches clipping, for example after boosting with an equalizer or the Gain filter. DSP itself is off by default, and the filters only work once it is enabled.
 
 The DSP settings can be enabled and disabled via a toggle which allows easy <a href="https://www.youtube.com/watch?v=KefGjPYyIO4" target="_blank" rel="noopener noreferrer">A-B testing</a>
 
@@ -23,7 +23,18 @@ Using the icons at the top of the view, the filters can be reordered, disabled/e
 
 Some filters work on the relationship between the left and right channels and therefore only apply to stereo audio. Stereo Width and Crossfeed are passed through unchanged when the source is mono, so they can be left in the path without affecting mono material. Together with Balance they are skipped on a player that plays in 5.1 or 7.1, see [Surround Sound](#surround-sound).
 
-![DSP image](/assets/screenshots/dsp.jpg)
+![DSP image](/assets/screenshots/dsp.png)
+
+### Hearing Your Changes
+
+You can change filters while music plays. A change takes about 10 seconds to be heard on most players and about 2 seconds on Sendspin players. **Applying** is shown next to the **Enable DSP** switch until then. The first change after a while interrupts the music for a moment, and further changes usually play without a gap.
+
+Some players interrupt the music at every change instead:
+
+- AirPlay and Snapcast players, and universal groups
+- Players that get each track with a [known length](/settings/individual-player/#pausing-and-seeking-on-the-player-itself). Sonos, Google Cast, WiiM, MusicCast, Bluesound and some DLNA players do this by default
+
+In some cases, mono tracks and live inputs are also interrupted at every change.
 
 ## Where to Start
 
@@ -40,10 +51,11 @@ It is also worth remembering that DSP is configured per player, so corrections m
 - **The music is too bassy, too dull or too bright**:  Start with [Tone Controls](/dsp/tonecontrols). If a specific narrow problem remains, such as one boomy note in a room, move on to the [Parametric Equalizer](/dsp/parametriceq/).
 - **The sound is pulled towards one side, or the listening position is off-centre**: Use Balance.
 - **One player is noticeably quieter or louder than the others**: Use Gain to bring it into line.
+- **The music sounds thin at low volume**: [Loudness](/dsp/loudness/) adds bass as the volume goes down.
 - **Listening on headphones**: Crossfeed will make a speaker mix sound more natural, and hard-panned older recordings can be brought in further with Stereo Width. If a correction preset exists for the headphones, for example from [AutoEQ](https://autoeq.app/), it can be imported directly into the [Parametric Equalizer](/dsp/parametriceq/).
 - **Small speakers distorting or straining on bass**: Add a High Pass filter at around 80 Hz to remove the deep bass they cannot reproduce anyway.
 - **Quiet passages disappear in a noisy room, or for background listening**: The Compressor will even out the difference between loud and quiet.
-- **A boost has introduced clipping or harshness on peaks**: Add a Safety Limiter after the filter responsible.
+- **A boost has introduced clipping or harshness on peaks**: Make sure the Safety Limiter is enabled at the end of the path, after the filter responsible.
 
 ## Surround Sound
 
@@ -104,6 +116,10 @@ The most common use is a high-pass to relieve small speakers of deep bass they c
 
 On a player that plays in 5.1 or 7.1, **This filter will be applied to** sets which speaker is filtered. **All** leaves the subwoofer channel alone, so a high-pass for small speakers does not remove the bass from the subwoofer. To filter that channel, pick **Subwoofer**.
 
+### Loudness
+
+Raises the bass as the player's volume drops, as quiet music otherwise sounds thin. It is described in detail on the [Loudness](/dsp/loudness/) page.
+
 ### Parametric Equalizer
 
 Allows precise adjustment of specific frequency ranges and is the most powerful of the available filters. It is described in detail on the [Parametric Equalizer](/dsp/parametriceq/) page.
@@ -113,6 +129,8 @@ Allows precise adjustment of specific frequency ranges and is the most powerful 
 Sets a hard ceiling that the audio is not allowed to exceed, from −24 dB up to 0 dB, with a default of −2 dB. Anything that would peak above the ceiling is turned down just enough to stay beneath it, leaving everything below the ceiling untouched. Its purpose is to catch clipping rather than to shape the sound, so no make-up gain is applied and the overall level is not raised to compensate.
 
 It is most useful placed after a filter that can add level, such as a Parametric Equalizer with boosted bands, the Gain filter, or Stereo Width set above 1.0. Because filters are applied in order, the limiter must sit after the filter it is protecting against in order to have any effect. A ceiling a little below 0 dB, such as the −2 dB default, is generally a safer choice than 0 dB itself, as it leaves a small amount of headroom for the player's own processing. Unlike Gain or Balance, the filter has no neutral setting, so it is switched off by disabling it rather than by returning the ceiling to a particular value. 
+
+Every player has a Safety Limiter at the end of its path by default, but like all filters it only works while DSP is enabled. While DSP is on, it also protects tracks that [volume normalization](/settings/playback/#volume-normalization) has made louder. Those can clip if you remove or disable it.
 
 ### Speaker Distance
 
@@ -126,7 +144,7 @@ Enter the distance from each speaker to where you listen, in metres. The nearer 
 
 Adjusts how wide the stereo image sounds, from 0 (mono) through 1.0 (unchanged) to 2.0 (wide). It works on the difference between the two channels rather than on the channels themselves, so anything sitting in the centre of the mix, typically lead vocals, bass and kick drum, is left untouched while panned instruments and ambience are moved further out or pulled further in. Values below 1.0 narrow the image towards mono, and values above 1.0 widen it. The useful musical range is fairly narrow: modest adjustments are effective, whereas pushing towards the top of the range tends to hollow out the centre and sound unnatural.
 
-Narrowing is always safe, but widening adds energy to the signal and can therefore push peaks into clipping. If the width is raised much above 1.0, a Safety Limiter should be added after the Stereo Width filter in the chain, as order matters here. It should be noted that limiting will pull a widened image back in on loud transients, since it is protecting against clipping rather than performing a mastering task.
+Narrowing is always safe, but widening adds energy to the signal and can therefore push peaks into clipping. If the width is raised much above 1.0, keep the Safety Limiter after the Stereo Width filter in the chain, as order matters here. It should be noted that limiting will pull a widened image back in on loud transients, since it is protecting against clipping rather than performing a mastering task.
 
 A width of 0 produces dual mono, meaning the stream still carries two channels but both contain the same summed signal. This is not the same as the player's Output channels option, which actually reduces the number of channels sent to the player; the two are complementary rather than alternatives.
 
