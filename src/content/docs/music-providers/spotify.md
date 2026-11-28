@@ -143,10 +143,11 @@ Most people do not need a personal Client ID.
 
 Refer to the [Library Import Control](/music-providers/#library-import-control) settings.
 
-Two extra settings appear when Spotify Soloist is the playback engine:
+Three extra settings appear when Spotify Soloist is the playback engine:
 
 - **Streaming quality** — the highest quality Spotify is asked to stream, defaulting to `Lossless`. This is a ceiling rather than a promise: Spotify still picks something lower on a slow connection, when a song has no file at that quality, or when your plan does not include it. Podcasts and audiobooks are always Ogg Vorbis. Takes effect the next time playback starts.
 - **Enable Spotify's volume normalization** — on by default. Spotify evens out the loudness between songs using values computed for its whole catalogue, and Music Assistant then leaves the level alone instead of correcting it twice, which also makes songs start noticeably quicker. Turn it off to have Music Assistant do it instead, the same way it does for every other music source. Either way it only applies while volume normalization is enabled for the queue.
+- **When this account is already playing on another device** — Spotify plays an account in one place at a time. When the account is already playing somewhere else, such as on a phone or in a car, Music Assistant first plays the track from another account or music source you can use, for example a Spotify account shared with you that is set to step in when your own account is busy (see [Which account plays](/settings/user-management/#which-account-plays)). This setting decides what happens when there is none: `Take over playback`, the default, starts it here and stops it on the other device. `Leave it playing` does not start, and Music Assistant tells you which device the account is playing on.
 
 Crossfade is not set here — enable it for the player as usual, and it works the same as for every other music source.
 
