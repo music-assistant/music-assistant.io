@@ -132,11 +132,11 @@ Change it if the player cannot play FLAC, or to cut down network traffic on a we
 
 </details>
 
-On Sonos, DLNA, Google Cast and MusicCast players the playback quality also decides whether you can pause and seek on the player itself, see below.
+On Sonos, DLNA and Google Cast players the playback quality also decides whether you can pause and seek on the player itself, see below.
 
 #### Pausing and seeking on the player itself
 
-This is not a setting of its own. It follows from **Playback quality** and **Enable queue flow mode**, and applies to Sonos (S2), DLNA, Google Cast and MusicCast players.
+This is not a setting of its own. It follows from **Playback quality** and **Enable queue flow mode**, and applies to Sonos (S2), DLNA and Google Cast players.
 
 Normally Music Assistant sends a track as a stream without a known length, which every player can play. A player cannot jump around in such a stream, so a seek made in the player's own app or on its display does nothing, and the player may not show how long the track is. Pausing, seeking and skipping from Music Assistant always work.
 
@@ -145,9 +145,9 @@ With both of the following set, each track is sent as a file with a known length
 - **Enable queue flow mode** is off
 - **Playback quality** is **Lossless, uncompressed** or **High quality, compressed**
 
-The player then shows the real length of the track, and you can pause, resume and seek on the player itself: in the Sonos app, on the progress bar of a Cast display, or with the app, remote or buttons of other players. Music Assistant follows what the player does.
+The player then shows the real length of the track, and you can pause, resume and seek on the player itself: in the Sonos app, on the progress bar of a Cast display, or with the app, remote or buttons of a DLNA player. Music Assistant follows what the player does.
 
-Sonos, Google Cast and MusicCast players start with both settings like this. DLNA players start with flow mode on, so switch it off on a DLNA player that you want to pause and seek on.
+Sonos and Google Cast players start with both settings like this. DLNA players start with flow mode on, so switch it off on a DLNA player that you want to pause and seek on.
 
 **Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. So are radio stations, podcasts and audiobooks, a track played at another speed, and everything in flow mode. Google Cast players always use flow mode while crossfade is enabled.
 

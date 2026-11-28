@@ -32,7 +32,6 @@ In addition to the [Individual Player Settings](/settings/individual-player/) an
 - <b>Turn off the zone when it leaves a group.</b> Toggle defines the power behaviour when the player leaves a group. This setting is only available on multi-zone players
 - <b>Auto-advance queue when the device stops at end of track.</b> On by default. Yamaha receivers occasionally drop the queued next track and stop playing, and this lets Music Assistant notice that and move the queue on. The side effect is that stopping playback yourself in the last few seconds of a track also advances to the next item, so turn it off if you would rather the device's own stop always be respected
 - <b>[Sample rates supported by this player](/settings/individual-player/#sample-rates-supported-by-this-player).</b> Rates go up to 192 kHz / 24 bit. Set these to match what your device handles
-- <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Starts on **Lossless, uncompressed**. Together with flow mode off, where MusicCast players also start, each track is sent as a file, so you can also pause and seek on the device itself, see [Pausing and seeking on the player itself](/settings/individual-player/#pausing-and-seeking-on-the-player-itself)
 
 ## Player Options
 
