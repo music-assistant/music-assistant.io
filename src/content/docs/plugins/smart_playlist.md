@@ -142,6 +142,7 @@ each album and playlist in its own track order. Filters remove tracks without re
 and duplicates are kept only at their first occurrence. This mode prepares the full matching tracklist
 without the dynamic sample limit; audio is streamed as needed, and no endless mix is generated.
 Dynamic playlists cannot be used as sources in this mode. Queue shuffle can override the order.
+You can only enable this option when all saved sources are visible to your account.
 
 ## Discover mode
 
