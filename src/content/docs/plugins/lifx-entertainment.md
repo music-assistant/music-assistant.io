@@ -16,7 +16,7 @@ Music Assistant talks to the lights directly over your local network, so no LIFX
 ## Features
 
 - Lights change with the music, quickly enough to keep up with it
-- Four styles to choose from: Smooth, Ambient, Flashing and Energetic
+- Five styles to choose from: Smooth, Ambient, Flashing, Energetic and Party
 - Colours change on the beat where Music Assistant can work out where the beat is, and follow the loud moments in the music where it cannot
 - LIFX lights on your network are found on their own, and followed when their IP address changes
 - Light strips (LIFX Z, Beam) are split into segments that each react on their own
@@ -41,6 +41,7 @@ Music Assistant talks to the lights directly over your local network, so no LIFX
     - <b>Ambient</b> - colour cycling on the beat with saturation reacting to the bass, no brightness modulation. Best for relaxed listening.
     - <b>Flashing</b> - strong brightness pulse on every beat, stronger on downbeats.
     - <b>Energetic</b> - large brightness swings on the beat plus fast palette and hue rotation.
+    - <b>Party</b> - ignores the album colours and fades between vivid colours every few beats, a different one on each light, with a pulse on the beat.
 - <b>Light latency (ms).</b> Milliseconds to render light updates ahead of the audio, to offset the Wi-Fi and bulb delay (0-3000). Default `100`. Increase if the lights lag the music, decrease if they run ahead of it.
 - <b>Transition (ms).</b> Advanced setting. Fade time the bulbs use to move to each new colour (0-1000). Default `50`. Higher is smoother, lower is snappier.
 - <b>Switch on lights that are off.</b> Turn on lights that are off while music plays. Default on. They are switched off again when the music stops.
