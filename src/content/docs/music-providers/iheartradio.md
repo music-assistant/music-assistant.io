@@ -50,11 +50,7 @@ This source brings live stations, podcasts and artist radio into Music Assistant
 - Browsing covers live stations by city and by genre, and podcasts by category
 - Adding or removing a station, artist radio or podcast in Music Assistant follows or unfollows it on iHeartRadio. This only happens when signed in
 - Live stations and podcasts include the adverts iHeartRadio and the broadcaster serve
-- Album pages show the album's tracks, but they cannot be played directly. Playing individual tracks and albums needs a paid iHeartRadio All Access subscription and is not supported. However, when an album or track is selected your other streaming providers will be searched and if the item can be played from there it will. Similarly, adding an item to the library will actually trigger a search of streaming providers and will link those to enable playback
+- Album pages show the album's tracks, but they cannot be played directly. Playing individual tracks and albums needs a paid iHeartRadio All Access subscription and is not supported. However, when an album or track is selected your other streaming sources will be searched and if the item can be played from there it will. Similarly, adding an item to the library will actually trigger a search of streaming sources and will link those to enable playback
 - Thumbs up and thumbs down are not supported
 - Live station and podcast quality is set by the broadcaster or publisher and is often lower than artist radio
-
-## Not Yet Supported
-
-- Playlists
-- The For You recommendations
+- Playlists are available but iHeart Radio does not allow on demand streaming so the playlist tracks are looked up on your other sources and if found they are used for playback. Delays at the start of playback and when skipping multiple tracks in the queue are normal due to the need to search for the track on the sources. During playback these delays are not normally noticed as the search for the next track is done while the current one is playing  
