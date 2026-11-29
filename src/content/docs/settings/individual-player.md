@@ -114,9 +114,7 @@ How Music Assistant sends radio stations to this player. Only shown on players t
 
 How Music Assistant sends live sources, such as [Spotify Connect](/plugins/spotify-connect/) and the [AirPlay Receiver](/plugins/airplay-receiver/), to this player: **Same as playback quality** or one of the three levels. **Lossless, uncompressed** gives the shortest delay before you hear them.
 
-Most players start on **Same as playback quality**; providers that start on **Lossless, uncompressed** say so on their own page. Pick another level if live sources do not play reliably on your player. Sonos (S2) speakers can only play live sources compressed, so only **High quality, compressed** can be picked there.
-
-This setting replaces the **Send live sources uncompressed** switch, and a stored switch moves over by itself: on becomes **Lossless, uncompressed**, off becomes **Same as playback quality**.
+Most players start on **Same as playback quality**; providers that start on **Lossless, uncompressed** say so on their own page. Pick another level if live sources do not play reliably on your player. A level your player cannot play live sources at is greyed out, with the reason next to it.
 
 #### Pausing and seeking on the player itself
 
