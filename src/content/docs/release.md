@@ -19,13 +19,15 @@ For example, once stable version 2.8 is released, the beta for version 2.9 start
 
 Beta releases are planned to be released every Friday. In some cases, when a large feature is in development for example, expect multiple beta releases per week.
 
+Want to help test? <a href="https://contributors.music-assistant.io/without-code/test-betas/" target="_blank" rel="noopener noreferrer">Test betas</a> on the contributors site explains how to report what you find.
+
 ### Nightly Releases
 
 Each night, if there are at least two PRs merged, an automated Nightly Release will be built. Install this version if you want to keep up with the latest bleeding edge development of Music Assistant! Use it at your own risk, it might not be recommended for daily/production use because it can be unstable.
 
 ### DEV Channel
 
-This is a special development app for Music Assistant that allows developers to quickly test specific branches (frontend and backend), pull requests, or even forks of Music Assistant directly in Home Assistant. The option to install this will not be seen unless the HA user is in [advanced mode](https://www.youtube.com/watch?v=JPSDVPChjm0&t=115s).
+The **Music Assistant DEV SERVER** app runs code from a branch, a pull request or a fork that you name, to test a change before it is merged. It is not for daily use, and it shows up only when [Advanced mode](https://www.youtube.com/watch?v=JPSDVPChjm0&t=115s) is on in your Home Assistant user profile. <a href="https://contributors.music-assistant.io/without-code/test-betas/#try-a-pull-request-before-it-is-merged" target="_blank" rel="noopener noreferrer">Try a pull request before it is merged</a> on the contributors site explains how to use it.
 
 ## Running Parallel Server Versions
 

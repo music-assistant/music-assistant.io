@@ -139,4 +139,4 @@ Something in the community catalog that breaks the rules? Report it with the <a 
 
 ### Making something for it
 
-Want to build a music source, player support or a plugin and list it in the community catalog? See <a href="https://developers.music-assistant.io/building-a-provider/" target="_blank" rel="noopener noreferrer">Building a provider</a> in the developer documentation.
+Want to build a music source, player support or a plugin and list it in the community catalog? See <a href="https://contributors.music-assistant.io/providers/building-a-provider/" target="_blank" rel="noopener noreferrer">Building a provider</a> on the contributors site.
