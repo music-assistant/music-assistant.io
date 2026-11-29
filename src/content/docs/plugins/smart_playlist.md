@@ -37,8 +37,7 @@ The screenshot above shows **From my library** mode (rule-based setup).
 Enter a name and choose a source mode:
 
 - **From my library**: build from tracks already in your MA library.
-- **From selected sources**: choose individual tracks, albums, and saved playlists. Tracks and albums
-  can also come directly from your music sources. The playlist draws from those items rather than finding similar music.
+- **From selected sources**: choose individual tracks, albums, saved playlists, and folders from file-based music sources. Tracks and albums can also come directly from your music sources. The playlist draws from those items rather than finding similar music.
 - **Discover mode**: use one or more seed items (tracks, artists, albums, or playlists) and fetch similar content from supported music sources.
 
 ## Rule model
@@ -127,22 +126,13 @@ In **Discover mode**, filters are applied to the provider result after similar c
 
 ## Selected sources
 
-Choose any combination of tracks, albums, and saved playlists, then add the same filters available
-for your library. Tracks and albums do not have to be in your library, and selecting them does not add them to it.
-By default, the smart playlist presents a changing sample and continues to add tracks during playback.
+Choose any combination of tracks, albums, saved playlists, and folders, then add the same filters available for your library. Tracks and albums do not have to be in your library, and selecting them does not add them to it. By default, the smart playlist presents a changing sample and continues to add tracks during playback.
 
-Some providers do not supply all the metadata needed for every filter. Where a rule cannot be
-checked, the track is kept. Playlists must be saved in your library before they can be used as
-sources; individual tracks and albums can also be chosen directly from providers. A dynamic source
-playlist supplies its own changing sample, rather than a complete list. Individual provider tracks
-are cached for up to three hours.
+Some providers do not supply all the metadata needed for every filter. Where a rule cannot be checked, the track is kept. Playlists must be saved in your library before they can be used as sources; individual tracks and albums can also be chosen directly from providers. A dynamic source playlist supplies its own changing sample, rather than a complete list. Individual provider tracks are cached for up to three hours.
 
-Enable **Preserve album and playlist track order** to shuffle the sources each time while keeping
-each album and playlist in its own track order. Filters remove tracks without reshuffling the rest,
-and duplicates are kept only at their first occurrence. This mode prepares the full matching tracklist
-without the dynamic sample limit; audio is streamed as needed, and no endless mix is generated.
-Dynamic playlists cannot be used as sources in this mode. Queue shuffle can override the order.
-You can only enable this option when all saved sources are visible to your account.
+Enable **Preserve album and playlist track order** to shuffle the sources each time while keeping each album and playlist in its own track order. Filters remove tracks without reshuffling the rest, and duplicates are kept only at their first occurrence. This mode prepares the full matching tracklist without the dynamic sample limit; audio is streamed as needed, and no endless mix is generated. Dynamic playlists cannot be used as sources in this mode. Queue shuffle can override the order. You can only enable this option when all saved sources are visible to your account.
+
+Folders include music tracks that have been synced to the library, including tracks in subfolders. In ordered mode, albums found in folders are shuffled as groups, with their tracks ordered by disc and track number. Tracks without sufficient album or track information, or without a matching local album folder, are grouped by folder and sorted by filename. Recognized disc subfolders stay together in disc-number order. Album matching is best effort when a track has copies from multiple sources. Audiobooks and podcasts are not supported as folder sources.
 
 ## Discover mode
 
