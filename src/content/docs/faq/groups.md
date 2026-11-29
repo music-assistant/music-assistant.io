@@ -30,7 +30,7 @@ The order that the speakers are ticked will be the order that they are shown whe
 
 You do not need to choose what kind of group to make. Music Assistant only lists the speakers that can play in sync with each other. Once you tick the first speaker, the list narrows to the speakers that can play in sync with it, so whatever you pick will work as one group. If a speaker you expect is missing, it cannot sync with the speakers you already ticked, or it is switched off or not connected (a speaker only shows up while it is on and connected).
 
-The **Add group player** option is also in the menu of the Sync Group Player provider on the **Settings → Providers** page.
+The **Add group player** option is also in the menu of the Sync Group Player on the [Player support](/settings/player-provider/) page.
 
 > [!TIP]
 > Remember Chromecast devices must be grouped in the Google Home app for perfect sync, unless Sendspin is used (see below)
