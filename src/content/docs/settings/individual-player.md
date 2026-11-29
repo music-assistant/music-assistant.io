@@ -129,7 +129,7 @@ How Music Assistant sends audio to this player, in one of three levels. Each kin
 | --- | --- |
 | **Lossless, uncompressed** | Full quality without compression, sent as WAV. Needs the most bandwidth, so best on a wired connection or good Wi-Fi |
 | **Lossless, compressed** | Full quality in a smaller size, sent as FLAC (ALAC on AirPlay). Easier on Wi-Fi, but not every player plays it reliably |
-| **High quality, compressed** | Much smaller, with a quality loss that is hard to hear, sent as MP3 (AAC on some players) |
+| **High quality, compressed** | Much smaller, with a quality loss that is hard to hear, sent as MP3 (AAC on Fully Kiosk) |
 
 </details>
 
@@ -171,11 +171,13 @@ Whether the player receives both channels, one channel, or a mono mix of the two
 
 The usual reason to change it is building a stereo pair from two players. Set one to `Left channel only` and the other to `Right channel only`, then group them.
 
-#### Prefer low-latency WAV for live sources
+#### Send live sources uncompressed
 
 Sends live sources such as [Spotify Connect](/plugins/spotify-connect/) and the [AirPlay Receiver](/plugins/airplay-receiver/) as uncompressed audio, so there is less delay before you hear them. Off by default on most players; providers that turn it on say so on their own page.
 
-Turn it off if those sources are unreliable on your player; they then follow the **Playback quality** set above.
+Turn it off if those sources are unreliable on your player; they then follow the **Playback quality** set above. If that is **Lossless, uncompressed**, pick another level as well, otherwise nothing changes.
+
+Sonos (S2) speakers always get live sources as MP3, so this setting has no effect on them.
 
 ## Group Player Settings
 

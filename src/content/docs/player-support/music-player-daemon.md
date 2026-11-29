@@ -37,7 +37,7 @@ For full configuration options refer to the <a href="https://mpd.readthedocs.io/
 MPD players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols). These differ on MPD:
 
 - <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Starts on **High quality, compressed** here, with **Lossless, uncompressed** also available. **Lossless, compressed** is not offered for MPD
-- <b>[Prefer low-latency WAV for live sources](/settings/individual-player/#prefer-low-latency-wav-for-live-sources).</b> On by default for MPD. Turn it off if the server cannot play continuous WAV streams
+- <b>[Send live sources uncompressed](/settings/individual-player/#send-live-sources-uncompressed).</b> On by default for MPD. Turn it off if the server cannot play continuous WAV streams
 
 ## Known Issues / Notes
 

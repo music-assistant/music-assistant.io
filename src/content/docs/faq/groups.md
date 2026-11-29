@@ -81,7 +81,7 @@ Music Assistant has support for grouping dissimilar playback devices. They are c
 
 ### Settings
 
-- <b>Output format for Universal Group playback.</b> Universal Groups deliver the exact same encoded stream to every member, regardless of each member's capabilities. Pick the format that all members can play. MP3 is the safest default. The options are `MP3 (320 kbps)`, `FLAC 44.1 kHz / 16-bit` and `FLAC 48 kHz / 24-bit`. Use the FLAC options only when every member supports FLAC playback
+- <b>Output format for Universal Group playback.</b> Universal Groups deliver the exact same encoded stream to every member, regardless of each member's capabilities. Pick the format that all members can play. MP3 is the safest default. The options are `MP3 (320 kbps)`, `FLAC 44.1 kHz / 16-bit` and `FLAC 48 kHz / 24-bit`. Use the FLAC options only when every member supports FLAC playback. Sonos (S2) speakers cannot play a Universal Group that is set to FLAC, so keep it on MP3 when one of them is a member
 
 ### Known Issues / Notes
 
