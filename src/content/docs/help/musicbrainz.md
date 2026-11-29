@@ -56,7 +56,7 @@ Music Assistant links artists and albums to your services through the links on t
 4. Submit the edit
 
 > [!TIP]
-> Harmony can also add the links for a release that already exists on MusicBrainz. Paste the release's streaming link in Harmony and follow its suggestions.
+> [Harmony](https://harmony.pulsewidth.org.uk) can also add the links for a release that already exists on MusicBrainz. Paste the release's streaming link in Harmony and follow its suggestions.
 
 Single tracks can have a link too. Open the recording on MusicBrainz, select **Edit**, and add the track's link under **External links** (for example `https://open.spotify.com/track/...`). Music
 Assistant checks a track's links before its ISRC code, so this identifies the track even when its title differs from MusicBrainz. It is most useful for Spotify, which does not share ISRC codes with
@@ -102,7 +102,7 @@ For classical music, turn on these options before you save:
 - The option that writes the movement tags (Movement Name, Movement Number and Movement Count)
   <!-- TODO exact option name in current Picard -->
 
-If Picard cannot find your album, add it to MusicBrainz first with Harmony.
+If Picard cannot find your album, add it to MusicBrainz first with [Harmony](https://harmony.pulsewidth.org.uk).
 
 ## When will Music Assistant see my edit?
 
