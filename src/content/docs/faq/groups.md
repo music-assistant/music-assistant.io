@@ -20,6 +20,8 @@ See also the section on Announcements [Group Behaviour](/integration/announcemen
 
 ### Creating a group
 
+![The Add a group dialog](/assets/screenshots/syncgroup.png)
+
 1. Go to **Settings → Players** and select **Add group player**
 2. Give the group a name
 3. Under **Speakers in this group**, tick the speakers you want in the group
