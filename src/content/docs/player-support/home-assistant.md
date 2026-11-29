@@ -37,7 +37,7 @@ Flow mode streams audio as a continuous flow rather than individual tracks, whic
 
 ### ESPHome Media Players
 
-Newer ESPHome based players such as the Voice PE are configured from the capabilities they report, so several of the settings above are set for you and do not appear. **Playback quality** offers only the level of the format the device asks for, metadata injection is switched off, and the sample rates come from the device rather than the list above. Output channel mode and **Send live sources uncompressed** are still available.
+Newer ESPHome based players such as the Voice PE are configured from the capabilities they report, so several of the settings above are set for you and do not appear. **Playback quality** offers only the level of the format the device asks for, metadata injection is switched off, and the sample rates come from the device rather than the list above. Output channel mode and **Playback quality for live sources** are still available; **Playback quality for radio** is not, as there is only one level.
 
 ### MA Natively Supported Media Players
 
