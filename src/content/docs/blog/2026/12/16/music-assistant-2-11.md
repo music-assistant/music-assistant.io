@@ -51,7 +51,7 @@ As always, there's far more in here than one blog can hold, so consider this the
 
 <!--more-->
 
-## "Hey, Good Lookin'"
+## “Hey, Good Lookin’”
 
 **A new look for artists, albums, tracks and playlists**
 
@@ -65,7 +65,7 @@ The best part is that you're the interior designer. Choose "Edit rows" to put th
 
 This was a team effort. <a href="https://github.com/dmoo500" target="_blank" rel="noopener">@dmoo500</a> brought the new look to the radio, genre and audiobook pages, <a href="https://github.com/OzGav" target="_blank" rel="noopener">@OzGav</a> took care of podcasts, <a href="https://github.com/fmunkes" target="_blank" rel="noopener">@fmunkes</a> did collections, and <a href="https://github.com/pierosavi" target="_blank" rel="noopener">@pierosavi</a> made sure every page shares the same header. With the house looking this good, it's time to invite the family in...
 
-## "Happy Together"
+## “Happy Together”
 
 **Music for the whole household**
 
@@ -79,7 +79,7 @@ The same idea runs through the rest of your library. Playlists you create in Mus
 
 Upgrading from 2.10? Nothing changes until you want it to. Everyone who could use a music source before can still use it. With everyone's music sorted, there's one question left: who is listening to what?
 
-## "Counting Stars"
+## “Counting Stars”
 
 **Your listening, by the numbers**
 
@@ -93,7 +93,7 @@ The new Statistics page shows your total plays, your busiest day and your peak l
 
 Music Assistant sits in front of all your music sources, so these numbers cover everything you play through it, whichever source it came from. And in keeping with the rest of this release, statistics are personal. Everyone in the house gets their own, and admins can look at the whole household together. You'll find a summary on the Discover page, with the full picture one click away. From counting plays to counting down...
 
-## "The Final Countdown"
+## “The Final Countdown”
 
 **Sendspin 1.0 is almost here**
 
@@ -101,7 +101,7 @@ The source role we teased in 2.10 is no longer a promise. Back then Music Assist
 
 Sendspin speakers learned a few more tricks. Two of them can now form a stereo pair, with a subwoofer if you like, and Squeezebox and squeezelite players play in sync with your Sendspin speakers. New devices can pair automatically through Home Assistant. Our thanks go to <a href="https://github.com/maximmaxim345" target="_blank" rel="noopener">@maximmaxim345</a>, <a href="https://github.com/marcelveldt" target="_blank" rel="noopener">@marcelveldt</a>, <a href="https://github.com/chrisuthe" target="_blank" rel="noopener">@chrisuthe</a> and <a href="https://github.com/arturpragacz" target="_blank" rel="noopener">@arturpragacz</a> for all of this. So much for the seasoned listeners. What about someone opening Music Assistant for the very first time?
 
-## "Step by Step"
+## “Step by Step”
 
 **A setup wizard for new arrivals**
 
@@ -117,7 +117,7 @@ Your answer does more than shape the wizard. Music Assistant now comes in two vi
 
 Once you're set up, a short tour points out the things you'll use every day, like search, the player bar and grouping speakers. And when you know your way around, there's a new place to pick up some extras...
 
-## "I Want It All"
+## “I Want It All”
 
 **The Marketplace and the community catalog**
 
@@ -135,7 +135,7 @@ The catalog is opt-in and its providers are clearly labeled, because their autho
 
 One catalog entry, by <a href="https://github.com/ChrisMisker" target="_blank" rel="noopener">@ChrisMisker</a>, recognizes the song that's playing on your turntable, a nice match for that new Sendspin source. And believe it or not, there's still more to unpack...
 
-## "More Than a Feeling"
+## “More Than a Feeling”
 
 **More than one blog can hold**
 
@@ -179,7 +179,7 @@ Here's a rundown of everything else in 2.11:
 
 Want the full list? Head over to the <a href="https://github.com/music-assistant/server/releases/tag/2.11.0" target="_blank" rel="noopener">release notes</a> for everything that's new 👀
 
-## "Thank You for the Music"
+## “Thank You for the Music”
 
 **See you at the next housewarming**
 
