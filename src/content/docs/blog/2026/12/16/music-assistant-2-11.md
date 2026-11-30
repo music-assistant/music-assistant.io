@@ -61,7 +61,7 @@ As always, there's far more in here than one blog can hold, so consider this the
 
 The artist, album, track and playlist pages are where you spend most of your time in Music Assistant, so that's where <a href="https://github.com/stvncode" target="_blank" rel="noopener">@stvncode</a> got to work. Each page now opens with a full-width header built around the artwork, with the play button right where you expect it. Below that, everything is organized in rows. An artist page shows top tracks, albums, singles and EPs, similar artists and a biography. A track page has lyrics, other versions and similar tracks, and it tells you the audio quality at a glance.
 
-The best part is that you're the interior designer. Choose "Edit rows" to put the rows in the order you like, or hide the ones you never look at. Music Assistant remembers your layout for every page of that type. Playlists now show their tracks in a table where you choose the columns, including BPM and key for the DJs among us. On a phone, the artwork fills the top of the screen and the controls stay pinned while you scroll.
+The best part is that you're the interior designer. Choose "Edit rows" to put the rows in the order you like, or hide the ones you never look at. Music Assistant remembers your layout for every page of that type.
 
 This was a team effort. <a href="https://github.com/dmoo500" target="_blank" rel="noopener">@dmoo500</a> brought the new look to the radio, genre and audiobook pages, <a href="https://github.com/OzGav" target="_blank" rel="noopener">@OzGav</a> took care of podcasts, <a href="https://github.com/fmunkes" target="_blank" rel="noopener">@fmunkes</a> did collections, and <a href="https://github.com/pierosavi" target="_blank" rel="noopener">@pierosavi</a> made sure every page shares the same header. With the house looking this good, it's time to invite the family in...
 
@@ -73,11 +73,7 @@ Until now, Music Assistant worked best when one person ran the show. Whoever con
 
 Every music source now has an owner and a sharing setting. Keep your streaming account to yourself, share it with the people you pick, or open it up to everyone, guests included. Household members can connect their own accounts too, and Music Assistant always plays from your own account first. Your recommendations stay yours, even when the kids find a new favorite song and play it forty times in a row.
 
-And when two people reach for the same account? The owner goes first. If you press play while someone is borrowing your account, their music moves over to another account they can use, or stops and keeps its place for later.
-
-The same idea runs through the rest of your library. Playlists you create in Music Assistant are private until you share them, and you can make one collaborative so the whole family can add tracks. Favorites are personal now. There's also a new thumbs-down: dislike a track, artist, album or genre and it stays out of your radio, mixes and Autoplay.
-
-Upgrading from 2.10? Nothing changes until you want it to. Everyone who could use a music source before can still use it. With everyone's music sorted, there's one question left: who is listening to what?
+The same goes for the rest of your library. Playlists are private until you share them, favorites are personal, and a new thumbs-down keeps the music you dislike out of your radio, mixes and Autoplay. With everyone's music sorted, there's one question left: who is listening to what?
 
 ## “Counting Stars”
 
@@ -109,13 +105,9 @@ Sendspin speakers learned a few more tricks. Two of them can now form a stereo p
 
 *From first launch to first song.*
 
-Remember your first day with Music Assistant? Plenty of settings pages, and you had to work out the right order yourself. New users get a much warmer welcome in 2.11, thanks to a setup wizard by <a href="https://github.com/marcelveldt" target="_blank" rel="noopener">@marcelveldt</a> and <a href="https://github.com/pierosavi" target="_blank" rel="noopener">@pierosavi</a> that walks them through everything, one step at a time.
+Remember your first day with Music Assistant? Plenty of settings pages, and you had to work out the right order yourself. New users get a much warmer welcome in 2.11, thanks to a setup wizard by <a href="https://github.com/marcelveldt" target="_blank" rel="noopener">@marcelveldt</a> and <a href="https://github.com/pierosavi" target="_blank" rel="noopener">@pierosavi</a>.
 
-It opens with a simple question: how would you like to use Music Assistant? Go for the full experience with your own library, or keep it simple and connect your music apps to your speakers with Spotify Connect and AirPlay. From there, the wizard helps you add your music, find the players on your network, connect Home Assistant, set up remote access and invite the rest of the household. Not ready for a step? Choose "Skip for now". Need a coffee? Close the wizard and pick it up later, right where you left off.
-
-Your answer does more than shape the wizard. Music Assistant now comes in two views, Standard and Expert, and it picks the one that fits how you said you'll use it. Standard keeps things calm, with a short play menu, simpler details and the advanced settings tucked away. Expert puts every option on the table, waveform and visualizer included. Go for the full experience and you start in Expert. Only here to connect your apps? Then Standard it is. Household members who join later get their own short welcome, where they pick the view they like and connect their own accounts. And if you change your mind, the switch is in your profile.
-
-Once you're set up, a short tour points out the things you'll use every day, like search, the player bar and grouping speakers. And when you know your way around, there's a new place to pick up some extras...
+It opens with a simple question: how would you like to use Music Assistant? Go for the full experience with your own library, or keep it simple and connect your music apps to your speakers. Your answer also decides how much Music Assistant shows you, a clean Standard view or an Expert one with every option. From there, the wizard walks you through adding your music and your players, one step at a time, and a short tour shows you around when you're done. And once you know your way around, there's a new place to pick up some extras...
 
 ## “I Want It All”
 
@@ -127,11 +119,11 @@ Once you're set up, a short tour points out the things you'll use every day, lik
 
 Music Assistant now comes with more than 140 music sources, players and plugins, and finding the right one used to mean scrolling through a long list. The new Marketplace by <a href="https://github.com/marcelveldt" target="_blank" rel="noopener">@marcelveldt</a>, with a tidy toolbar and cards from <a href="https://github.com/stvncode" target="_blank" rel="noopener">@stvncode</a>, puts everything on one page at the top of the settings. Leave your wallet in your pocket, by the way. Everything on the shelves is free.
 
-The Discover section does the digging for you. It shows speakers your server has already spotted on your network, things that go well with what you have (add Spotify, and Spotify Connect is one tap away), and what's new in this release. Each suggestion says why it's there. All of it is worked out on your own server, so nothing about your setup leaves your home. Search knows your gear by name too. Type "HomePod" or "Symfonisk" and you land on the right provider.
+The Discover section does the digging for you. It shows speakers your server has already spotted on your network, things that go well with what you have (add Spotify, and Spotify Connect is one tap away), and what's new in this release. Each suggestion says why it's there. All of it is worked out on your own server, so nothing about your setup leaves your home.
 
-Then there's the **community catalog**. Some providers make a few people very happy but can't live inside Music Assistant itself, for example because they serve a small niche or depend on an unofficial API. Those now get a home of their own. Community members build and maintain these providers in their own repositories, and you install, update and remove them from the Marketplace.
+Then there's the **community catalog**. Some providers make a few people very happy but can't live inside Music Assistant itself, for example because they serve a small niche or don't quite fit the default Music Assistant experience. Those now get a home of their own. Community members build and maintain these providers in their own repositories, and you install, update and remove them from the Marketplace.
 
-The catalog is opt-in and its providers are clearly labeled, because their authors look after them and the Music Assistant team doesn't test or support them. It opens with 13 providers. Among them: Roku SoundBridge support by <a href="https://github.com/pgenera" target="_blank" rel="noopener">@pgenera</a>, myNoise soundscapes by <a href="https://github.com/eyecreate" target="_blank" rel="noopener">@eyecreate</a>, DJ sets from hearthis.at by <a href="https://github.com/HearthisAt" target="_blank" rel="noopener">@HearthisAt</a> and 5.1 and 7.1 audio output by <a href="https://github.com/iVolt1" target="_blank" rel="noopener">@iVolt1</a>. Built something yourself? The <a href="https://github.com/music-assistant/community-provider-template" target="_blank" rel="noopener">provider template</a> gets you started.
+The catalog is opt-in and its providers are clearly labeled, because their authors look after them and the Music Assistant team doesn't test or support them. A few that caught our eye: Roku SoundBridge support by <a href="https://github.com/pgenera" target="_blank" rel="noopener">@pgenera</a>, myNoise soundscapes by <a href="https://github.com/eyecreate" target="_blank" rel="noopener">@eyecreate</a>, DJ sets from hearthis.at by <a href="https://github.com/HearthisAt" target="_blank" rel="noopener">@HearthisAt</a> and 5.1 and 7.1 audio output by <a href="https://github.com/iVolt1" target="_blank" rel="noopener">@iVolt1</a>. Built something yourself? The <a href="https://github.com/music-assistant/community-provider-template" target="_blank" rel="noopener">provider template</a> gets you started.
 
 One catalog entry, by <a href="https://github.com/ChrisMisker" target="_blank" rel="noopener">@ChrisMisker</a>, recognizes the song that's playing on your turntable, a nice match for that new Sendspin source. And believe it or not, there's still more to unpack...
 
@@ -165,6 +157,7 @@ Here's a rundown of everything else in 2.11:
 
 **Other new features**
 
+* **Smart Fades:** smoother blends on tricky transitions, and Smart Shuffle now lines up tracks by tempo and key (by <a href="https://github.com/marcelveldt" target="_blank" rel="noopener">@marcelveldt</a> and <a href="https://github.com/leonkdk" target="_blank" rel="noopener">@leonkdk</a>)
 * **Playlist reordering:** rearrange playlists on Spotify, Tidal, Qobuz, Deezer, YouTube Music, Jellyfin and more (by <a href="https://github.com/pcc0x" target="_blank" rel="noopener">@pcc0x</a>, <a href="https://github.com/apophisnow" target="_blank" rel="noopener">@apophisnow</a>, <a href="https://github.com/OzGav" target="_blank" rel="noopener">@OzGav</a>, <a href="https://github.com/jdaberkow" target="_blank" rel="noopener">@jdaberkow</a>, <a href="https://github.com/MarvinSchenkel" target="_blank" rel="noopener">@MarvinSchenkel</a>, <a href="https://github.com/fmunkes" target="_blank" rel="noopener">@fmunkes</a> and <a href="https://github.com/tobernguyen" target="_blank" rel="noopener">@tobernguyen</a>)
 * **Playlist migration:** move a playlist from one music service to another (by <a href="https://github.com/marcelveldt" target="_blank" rel="noopener">@marcelveldt</a>)
 * **Share links:** send a track, album or artist to a friend, whatever service they use (by <a href="https://github.com/dmoo500" target="_blank" rel="noopener">@dmoo500</a>)
