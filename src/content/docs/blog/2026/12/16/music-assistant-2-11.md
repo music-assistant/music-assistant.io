@@ -125,7 +125,23 @@ Then there's the **community catalog**. Some providers make a few people very ha
 
 The catalog is opt-in and its providers are clearly labeled, because their authors look after them and the Music Assistant team doesn't test or support them. A few that caught our eye: Roku SoundBridge support by <a href="https://github.com/pgenera" target="_blank" rel="noopener">@pgenera</a>, myNoise soundscapes by <a href="https://github.com/eyecreate" target="_blank" rel="noopener">@eyecreate</a>, DJ sets from hearthis.at by <a href="https://github.com/HearthisAt" target="_blank" rel="noopener">@HearthisAt</a> and 5.1 and 7.1 audio output by <a href="https://github.com/iVolt1" target="_blank" rel="noopener">@iVolt1</a>. Built something yourself? The <a href="https://github.com/music-assistant/community-provider-template" target="_blank" rel="noopener">provider template</a> gets you started.
 
-One catalog entry, by <a href="https://github.com/ChrisMisker" target="_blank" rel="noopener">@ChrisMisker</a>, recognizes the song that's playing on your turntable, a nice match for that new Sendspin source. And believe it or not, there's still more to unpack...
+One catalog entry, by <a href="https://github.com/ChrisMisker" target="_blank" rel="noopener">@ChrisMisker</a>, recognizes the song that's playing on your turntable, a nice match for that new Sendspin source.
+
+## “Pocketful of Sunshine”
+
+**The mobile app lands in the app stores**
+
+<img src="/images/blog/2026/12/16/music-assistant-2-11/image5.webp" alt="Animation of the Music Assistant mobile app on Android and iOS, each with three phone screens side by side: the Discover page, the artist page of Queen and the player with the album News Of The World.">
+
+*Your music, in your pocket.*
+
+A home is nice, but sooner or later you have to pop out for milk. The official Music Assistant app for Android and iOS is available on <a href="https://play.google.com/store/apps/details?id=io.music_assistant.client" target="_blank" rel="noopener">Google Play</a> and in the App Store<!-- TODO: add the App Store link --> 🎉 It's a native app, built by <a href="https://github.com/formatBCE" target="_blank" rel="noopener">@formatBCE</a>, <a href="https://github.com/seadowg" target="_blank" rel="noopener">@seadowg</a> and <a href="https://github.com/teancom" target="_blank" rel="noopener">@teancom</a> with a growing group of contributors.
+
+The app is a remote for every speaker in the house. Pick a player, group a few rooms and set the volume of each one, with the controls always one tap away. Your phone is also a player of its own. Music keeps playing when you lock the screen or switch apps, with controls on the lock screen, and it follows you out the door through remote access.
+
+The app supports Android Auto and Apple CarPlay, so you can browse your library and manage the queue from the dashboard in your car. Android Auto also takes voice requests through Google Assistant.
+
+And believe it or not, there's still more to unpack...
 
 ## “More Than a Feeling”
 
