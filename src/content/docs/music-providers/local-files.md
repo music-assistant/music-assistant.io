@@ -264,6 +264,8 @@ Artwork embedded in your audio files is supported and will be extracted. Artwork
 
 ![image](/assets/screenshots/no-disc-tag.png)
 
+- A disc can have its own title, such as `Act I` on an opera or `Live at Wembley` on a deluxe edition. Put it in the Disc Subtitle tag and the album's track list shows it next to the disc number, as `Disc 2 - Live at Wembley`. Discs without one are shown as `Disc 2`. Picard fills this tag in from MusicBrainz where the release has disc titles. For an album split by a CUE sheet, set it on the audio file the CUE sheet points to, the same as the disc number
+
 - To minimise the chance of problems with MA the <a href="https://kodi.wiki/view/Music_tagging" target="_blank" rel="noopener noreferrer">Kodi guidelines</a> should be followed. Just about all the tips, tricks and suggestions on that page are applicable to MA and if it is followed to the letter the UX will be much better
 
 ### Multi-Artist Tracks
@@ -316,6 +318,7 @@ Whether or not MBIDs are present, the artist names themselves need to be encoded
 | MusicBrainz Artist ID<br />MusicBrainz Recording ID<br />MusicBrainz Release Artist ID<br />MusicBrainz Release Group ID<br />MusicBrainz Release ID<br />MusicBrainz Track ID | Strongly recommended | Required to link identical tracks across local providers. Eliminates same named tracks, artists or albums from being incorrectly linked together |
 | Release Type | Strongly recommended | Used as a filter and displayed in the UI |
 | Disc Number<br />Total Discs | Strongly recommended | Used in the UI |
+| Disc Subtitle | Optional | Shown next to the disc number in the album's track list |
 | Date | Recommended | Used as the album date and fallback for track date and used in the UI |
 | Original Release Date<br />Original Release Year | Recommended | Used as the track date and fallback for album date and used in the UI |
 | Record label<br />Release country<br />Release status | Optional | Can be used in future UI updates as sorting or search options |
