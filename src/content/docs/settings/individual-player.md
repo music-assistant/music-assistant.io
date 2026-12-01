@@ -20,6 +20,14 @@ A player stays in Music Assistant while its device is switched off or off the ne
 
 In **Settings → Players** an unavailable player has an hourglass ⧖ beside it. A player that can not play until you set something up says why, such as **Pairing required** or **Password required**, with a **Start setup** button that takes you through it. A player that can still play over another of its protocols stays available meanwhile, and the protocol that waits for setup shows as unavailable on the [Output protocols](#output-protocols) page.
 
+## Troubleshooting playback
+
+When a player stutters, drops out or pauses between tracks, pick **Troubleshoot playback** in the ⋮ menu at the top right of its settings. Pick what you notice and the troubleshooter suggests the setting that helps, with the suggested value already filled in. Applying it reloads the player, so playback stops for a moment.
+
+- <b>Playback stutters, drops out or stops after a few seconds.</b> Suggests **Playback quality** on **High quality, compressed**, and the same for radio and live sources where they would otherwise stay lossless. A player in a group plays the audio its group leader fetches, so the leader gets the same change
+- <b>A pause or stop between tracks.</b> Suggests **Enable queue flow mode**. Only offered for players that have that setting
+- <b>My problem is not listed, or nothing helped.</b> Helps you report the problem to the Music Assistant team. Reports go through GitHub, which needs a free GitHub account. Download the diagnostics first and drag the file into your report. The report starts out filled in with the make and model of the player and its playback settings, never its name
+
 ## Disabling and deleting players
 
 The ⋮ menu of a player, in the players list or at the top right of its settings, has **Disable** and **Delete**.
