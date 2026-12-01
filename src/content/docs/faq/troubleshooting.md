@@ -145,7 +145,18 @@ For local files, you can either fully tag your music (this is preferred and it i
 
 ## An artist shows the biography or photos of another artist
 
-Music Assistant has mixed up your artist with another one. The biography, life dates and most photos come from the artist's MusicBrainz ID, so a wrong one shows another artist's details. This can happen when a streaming link is on the wrong artist's page on MusicBrainz, or when the artist has no link there and Music Assistant had to match it by name alone. The log can point to the link involved, with a line starting with `MusicBrainz relates` or `Artist "..." is not on MusicBrainz through`. Follow [Fix an artist matched to the wrong artist](/help/musicbrainz/#fix-an-artist-matched-to-the-wrong-artist). For local files, check the MusicBrainz IDs in the file tags instead.
+Music Assistant has mixed up your artist with another one. The biography, life dates and most photos come from the artist's MusicBrainz ID, so a wrong one shows another artist's details. This can happen when a streaming link is on the wrong artist's page on MusicBrainz, or when the artist has no link there and Music Assistant had to match it by name alone. The log can point to the link involved, with a line starting with `MusicBrainz relates` or `Artist "..." is not on MusicBrainz through`. For local files, check the MusicBrainz IDs in the file tags instead.
+
+To fix it for a streaming artist:
+
+1. Correct the links on MusicBrainz, see [Move a link to the right artist](/help/musicbrainz/#move-a-link-to-the-right-artist)
+2. Wait until Music Assistant can see your edit, see [When will Music Assistant see my edit?](/help/musicbrainz/#when-will-music-assistant-see-my-edit)
+3. Select **Refresh item** from the artist's ⋮ menu
+
+**Refresh item** checks the links of your artist that the stored MusicBrainz artist does not list. When MusicBrainz now places them on a different artist, Music Assistant moves your artist to it, drops the biography, photos and links of the old artist and removes the links to your other services that came from it. If the right artist is already in your library, the two are merged.
+
+> [!NOTE]
+> If you also have the other artist in your library, Music Assistant may have merged the two into one artist, and **Refresh item** then leaves it as it is. Fix the links on MusicBrainz first, then remove the artist from your library and let the next sync add both artists back. The favourites and play history of that artist are lost.
 
 Photos can also come from a music service the artist was matched to by name. If the artist page shows another service with the wrong artist, that match is the cause.
 
