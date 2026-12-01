@@ -164,9 +164,12 @@ Here's a rundown of everything else in 2.11:
 * **Built-in MCP server:** let AI assistants search your music and control playback (by <a href="https://github.com/marcelveldt" target="_blank" rel="noopener">@marcelveldt</a>)
 * **AI DJ talk-over:** your radio host talks over the intro of the next song (by <a href="https://github.com/marcelveldt" target="_blank" rel="noopener">@marcelveldt</a> and <a href="https://github.com/jpittelkow" target="_blank" rel="noopener">@jpittelkow</a>)
 * **Music Quiz Title Reveal:** a new game for quiz night (by <a href="https://github.com/justinladwig" target="_blank" rel="noopener">@justinladwig</a>)
+* **Better podcasts:** seek back and forward buttons, synced transcripts, chapters, full descriptions, season and episode numbers and a page for every episode (by <a href="https://github.com/OzGav" target="_blank" rel="noopener">@OzGav</a>, <a href="https://github.com/fmunkes" target="_blank" rel="noopener">@fmunkes</a> and <a href="https://github.com/pierosavi" target="_blank" rel="noopener">@pierosavi</a>)
 * **Bookmarks:** save your spot in audiobooks and podcast episodes (by <a href="https://github.com/fmunkes" target="_blank" rel="noopener">@fmunkes</a>)
 * **Chapter sleep timer:** stop playback when the chapter ends (by <a href="https://github.com/fmunkes" target="_blank" rel="noopener">@fmunkes</a>)
+* **Lights that follow along:** the new WLED Audio Sync and LIFX plugins move your lights to the music (by <a href="https://github.com/netmindz" target="_blank" rel="noopener">@netmindz</a> and <a href="https://github.com/sonic1200" target="_blank" rel="noopener">@sonic1200</a>)
 * **Jump to a letter:** skip straight to "S" in your artists, albums and tracks (by <a href="https://github.com/OzGav" target="_blank" rel="noopener">@OzGav</a>)
+* **Local metadata:** serve your own artist images and biographies from a folder (by <a href="https://github.com/OzGav" target="_blank" rel="noopener">@OzGav</a>)
 * **BPM, key and energy:** see the tempo, Camelot key and energy level of your tracks (by <a href="https://github.com/MarvinSchenkel" target="_blank" rel="noopener">@MarvinSchenkel</a> and <a href="https://github.com/stvncode" target="_blank" rel="noopener">@stvncode</a>)
 * **AudioMuse-AI:** similar tracks and free-text search from your AudioMuse-AI server (by <a href="https://github.com/NeptuneHub" target="_blank" rel="noopener">@NeptuneHub</a>)
 
