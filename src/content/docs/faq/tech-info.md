@@ -61,10 +61,10 @@ You can see which sources hold a given item, and how they are linked together, i
 
 ## Track Queueing
 
-MA has 3 ways of handing the tracks of a queue to a player, set per player with [Playback method](/settings/individual-player/#playback-method). A way the player cannot do is greyed out there.
+MA has three ways of handing the tracks of a queue to a player, set per player with [Playback method](/settings/individual-player/#playback-method). A way the player cannot do is greyed out there.
 
 **Track by track, queued on the player**
-The player has native enqueue support so MA tells it what the next track will be right before the current one ends. This is a special feature that not all players support. Squeezelite, Google Cast and Sonos players, for example, support it and start on it. Some DLNA players support it but others don't: MA uses it on the players that say they do, and starts the next track itself when such a player still stops at the end of a track. The benefit of this is full support gapless playback and, in the case of Squeezelite and Sonos, also crossfade. Full metadata will also be sent to the player which is currently playing.
+The player has native enqueue support so MA tells it what the next track will be right before the current one ends. This is a special feature that not all players support. Squeezelite, Google Cast and Sonos players, for example, support it and start on it. Some DLNA players support it but others don't: MA uses it on the players that say they do, and starts the next track itself when such a player still stops at the end of a track. The benefit is gapless playback where the player supports it and, on Squeezelite and Sonos, also crossfade. Full metadata will also be sent to the player which is currently playing.
 
 **Track by track, started by Music Assistant**
 MA starts each track when the previous one has ended. There is a short silence between tracks and no crossfade, and each track plays in its own sample rate. The [MSX bridge](/player-support/msx-bridge/) starts on this, which keeps the progress of each track on the TV.

@@ -140,7 +140,7 @@ A few things to know:
 
 #### Playback method
 
-How Music Assistant hands the tracks of a queue to this player. It is shown below **Playback quality**. Each kind of player starts on the method that works best for it, and a method the player cannot do is greyed out with the reason, such as *This player cannot be handed its next track.*
+How Music Assistant hands the tracks of a queue to this player. It is shown below the playback quality settings. Each kind of player starts on the method that works best for it, and a method the player cannot do is greyed out with the reason, such as *This player cannot be handed its next track.*
 
 <details>
 <summary>What each method does</summary>
@@ -157,7 +157,7 @@ Players that can be handed their next track, such as Sonos, Google Cast and Sque
 
 Set it to **Continuous stream** if the player leaves a gap between tracks, fails to move on to the next track, or cannot do gapless playback at all. The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference in more detail.
 
-Music Assistant also plays a continuous stream by itself, whatever this setting says, when crossfade is in use *and* the player cannot do gapless playback on its own, such as Google Cast, and while an [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) plays. Both need one continuous stream.
+Music Assistant also plays a continuous stream by itself, whatever this setting says, when crossfade is in use *and* the player cannot do gapless playback on its own, such as Google Cast, and while an [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) plays. Both need one continuous stream. Radio stations and live sources always play as a stream of their own, whatever this setting says.
 
 A [group player](/faq/groups/#group-players) has no **Playback method** of its own: it plays the way the speaker that leads it does. A [Universal Group](/faq/groups/#universal-groups) always plays a continuous stream.
 
