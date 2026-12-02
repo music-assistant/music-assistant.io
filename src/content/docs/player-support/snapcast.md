@@ -51,9 +51,10 @@ One setting applies whichever server you use:
 
 ### Player
 
-Snapcast players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols). Snapcast does not stream over HTTP, so of those these players show only **Output channel mode** and **Playback quality**:
+Snapcast players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols). Snapcast does not stream over HTTP, so of those these players show only **Output channel mode**, **Playback quality** and **Playback method**:
 
 - <b>[Playback quality](/settings/individual-player/#playback-quality).</b> With the built-in Snapserver this has one fixed level, the one of the **Snapserver default transport codec**: FLAC is **Lossless, compressed**, PCM is **Lossless, uncompressed**, and OGG and OPUS are **High quality, compressed**. The other levels are greyed out with a note that the codec is set in the Snapcast provider settings. With an existing Snapserver there is no **Playback quality** setting
+- <b>[Playback method](/settings/individual-player/#playback-method).</b> **Continuous stream** is the only option, as Snapcast players always play the queue as one stream
 
 ## Known Issues / Notes
 

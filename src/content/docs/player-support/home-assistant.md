@@ -33,7 +33,7 @@ Home Assistant Media Players use the standard [Individual Player Settings](/sett
 
 - <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Starts on **High quality, compressed** here, as it has the broadest compatibility across Home Assistant player integrations
 
-Flow mode streams audio as a continuous flow rather than individual tracks, which avoids gaps between tracks. For HA media players flow mode is always used and there is no setting to turn it off, because the wide variation in HA player capabilities makes it the most reliable playback method.
+HA media players always play the queue as one continuous stream rather than individual tracks, which avoids gaps between tracks. The wide variation in HA player capabilities makes it the most reliable way to play, so **Continuous stream** is the only option of their [Playback method](/settings/individual-player/#playback-method).
 
 ### ESPHome Media Players
 

@@ -14,7 +14,7 @@ These players normally expect to talk to a Logitech Media Server, now known as <
 - Squeezelite players (including Squeezebox hardware) can be [grouped](/faq/groups/) with each other and with [Sendspin](/player-support/sendspin/) speakers, and play in sync
 - Individual player [DSP settings](/dsp/) will be used for [group](/faq/groups/) playback
 - Squeezelite client device buttons support
-  - Any physical control buttons on the device should be supported as long as [flow mode](/faq/tech-info/#track-queueing) is not enabled
+  - Any physical control buttons on the device should be supported as long as [Playback method](/settings/individual-player/#playback-method) is not **Continuous stream**
 
 ## Configuration
 
@@ -40,7 +40,7 @@ In addition to the [Individual Player Settings](/settings/individual-player/) an
 - <b>Visualization type.</b> The visualisation shown on the display during playback. It only becomes available once display support is enabled
 - <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Starts on **Lossless, uncompressed** for Squeezelite
 - <b>[Playback quality for live sources](/settings/individual-player/#playback-quality-for-live-sources).</b> Starts on **Lossless, uncompressed** for Squeezelite. If the player cannot play continuous WAV streams, pick another level
-- <b>Allow crossfades between tracks of different sample rates.</b> Only enable this if the player supports it. It applies while flow mode is off, so it is greyed out once flow mode is enabled
+- <b>Allow crossfades between tracks of different sample rates.</b> Only enable this if the player supports it. It applies while the player plays track by track, so it is greyed out while **Playback method** is **Continuous stream**
 
 There is no sample rates setting for Squeezelite players, as each one reports the highest rate it can take and Music Assistant works from that.
 
@@ -49,6 +49,6 @@ There is no sample rates setting for Squeezelite players, as each one reports th
 - The focus of this provider in MA is to support the use of software Squeezelite clients (e.g. <a href="https://www.picoreplayer.org/" target="_blank" rel="noopener noreferrer">piCorePlayer</a>). Old original Squeezebox hardware is reported to work. The first-generation Squeezebox, SqueezeSlave, and players created by Lyrion plugins for AirPlay, Cast or UPnP speakers cannot be added to a sync group, only to a [Universal Group](/faq/groups/#universal-groups). The speaker itself can still join a sync group over its own AirPlay or Cast connection. The MA core team cannot afford to expend resources on making these devices work any better than they do now. PRs to enhance support, however, are welcomed to the <a href="https://github.com/home-assistant-libs/aioslimproto" target="_blank" rel="noopener noreferrer">aioslimproto library</a> and/or the squeezelite provider in MA
 - Running LMS on the same server as MA with the MA Squeezelite provider enabled can have undesired effects. The default setting for the port used by Slimproto is 3483. This can be changed in the settings for this provider, but non-default ports will not work with older hardware squeezebox players. 
 - Make sure that you do not have the "slimproto" (Squeezebox players) integration running in Home Assistant
-- Ordinarily do not use queue flow mode unless using older Squeezebox hardware player that has issues transitioning. Enabling queue flow mode may solve playback issues, however, it might come with the side effect of disabling actual physical buttons and/or display of metadata on the device itself
+- Ordinarily leave **Playback method** on **Track by track, queued on the player**, where Squeezelite players start, unless using older Squeezebox hardware player that has issues transitioning. **Continuous stream** may solve playback issues, however, it might come with the side effect of disabling actual physical buttons and/or display of metadata on the device itself
 - Squeezelite devices have no native mute functionality. If desired the "fake mute" control option can be used and this is found in the `Player Controls` section for each individual player
 - A sync group of Squeezelite players always uses Sendspin, even if every player in the group is a Squeezelite player. The players stay within about a millisecond of each other, and adding or removing a player does not interrupt the others. Each player gets the best audio quality it supports, up to its highest sample rate and bit depth, sent as FLAC when its [Playback quality](/settings/individual-player/#playback-quality) is **Lossless, compressed** and it can play FLAC, and as PCM otherwise. A player on **High quality, compressed** gets 16-bit PCM. Pausing a group stops the stream, and pressing play, also on a Squeezebox in the group, picks up where it left off. A player on its own, or in a [Universal Group](/faq/groups/#universal-groups), plays over Squeezelite

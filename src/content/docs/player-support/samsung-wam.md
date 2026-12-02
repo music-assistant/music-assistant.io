@@ -32,13 +32,13 @@ In addition to the [Player Support Settings](/settings/player-provider/) when se
 
 Samsung WAM players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols).
 
-WAM speakers always play the queue as one continuous stream, because they cannot queue the next track themselves. The stream starts at the first track's sample rate and only resamples later tracks upward, and there is no setting to change that. There is also no sample rates setting, as WAM speakers report their own support of 44.1kHz through to 192kHz at 16 or 24 bits.
+WAM speakers always play the queue as one continuous stream, because they cannot queue the next track themselves, so **Continuous stream** is the only option of their [Playback method](/settings/individual-player/#playback-method). The stream starts at the first track's sample rate and only resamples later tracks upward, and there is no setting to change that. There is also no sample rates setting, as WAM speakers report their own support of 44.1kHz through to 192kHz at 16 or 24 bits.
 
 The metadata injection setting is set by Music Assistant and hidden, so it does not appear on WAM players.
 
 ## Known Issues / Notes
 
-- Flow mode is always active for WAM players as the WAM API does not support native URL enqueuing. All tracks are sent as a continuous stream, which is what enables gapless playback and crossfade.
+- WAM players always play a continuous stream, as the WAM API does not support native URL enqueuing. All tracks are sent as one stream, which is what enables gapless playback and crossfade.
 - MA cannot display track metadata for audio it didn't initiate. Bluetooth, AUX, Optical, TV SoundConnect, and externally-initiated Wi-Fi streams appear as active but without now-playing information. Volume and mute state are tracked normally for all sources.
 - The WAM API has no discrete stop command for URL playback. Stop is implemented as pause, so the player appears paused rather than idle after a stop command.
 - After pausing or stopping playback, MA shows the player as muted. Resuming playback unmutes automatically.
