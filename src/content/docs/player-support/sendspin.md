@@ -73,7 +73,7 @@ Speaker sync lines up the timing of speakers that play over Sendspin. Each speak
 > [!CAUTION]
 > **Experimental**
 >
-> Speaker sync is experimental. Expect it to change, and check the result by ear.
+> Speaker sync is experimental. It works, but expect it to change.
 
 You need:
 
@@ -137,7 +137,7 @@ When the readings can't be trusted there is no **Apply delays** button, and a me
 
 Music Assistant can't change the delay of every speaker. An ESPHome speaker without `static_delay_adjustable: true` is one example. These are marked **Set by hand**. Include them anyway, so the others line up with them.
 
-Their result is an amount to add on the device itself, on top of the delay it already has. A speaker that is at 20 ms and shows **add 43 ms by hand** needs 63 ms.
+Their result is an amount to add on the device itself, on top of the delay it already has. A speaker that is at 20 ms and shows **add 43 ms by hand** needs 63 ms. On an ESPHome speaker, turn on `static_delay_adjustable` and Music Assistant sets the delay for you next time.
 
 ### Notes
 
