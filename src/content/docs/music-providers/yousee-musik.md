@@ -54,4 +54,4 @@ Refer also to the [Library Import Control](/music-providers/#library-import-cont
 
 ## Known Issues / Notes
 
-Support for YouSee Musik is still experimental, please report if you experience any issues or unexpected behaviour.
+Support for YouSee Musik is still experimental, please <a href="https://contributors.music-assistant.io/without-code/report-a-bug/" target="_blank" rel="noopener noreferrer">report</a> if you experience any issues or unexpected behaviour.

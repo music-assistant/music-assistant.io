@@ -53,6 +53,8 @@ The final part in the chain is that MA needs to send the audio to the player. Ho
 
 The [**Settings → Players → Playback**](/settings/playback/#volume-normalization) settings contain the normalization method and the target level, both of which apply to all playback. Turning normalization on and off is done there too and can be overridden on an [individual queue basis](/usage/#the-queue).
 
+The contributors site explains <a href="https://contributors.music-assistant.io/architecture/playback/" target="_blank" rel="noopener noreferrer">how playback works inside the server</a> in more detail.
+
 ## Stream Selection
 
 When the same track is available from more than one source — say a Spotify stream and a FLAC file on disk — Music Assistant picks one automatically when you press play. By default it plays the highest quality copy, but an album plays all of its tracks from one source, and a playlist or folder plays from the source it comes from. [Which Source Plays](/source-selection/) explains how the choice is made and the settings that change it.

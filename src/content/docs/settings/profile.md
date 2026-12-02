@@ -11,7 +11,7 @@ This page relates to the currently logged in user, and every user has it. At the
 Both are saved to your user straight away.
 
 - <b>Theme.</b> Allow selection of a light or dark theme. Options are `Automatic [default]`, `Light`, and `Dark`
-- <b>Language.</b> Allow selection of the language used by the user interface. Options are `Auto (follow system configuration) [default]`, or a wide variety of languages. Translations are [contributed by the community](/help/lokalise/). Note that the AUTO setting takes the language from the Browser's settings. Changing it reloads the app
+- <b>Language.</b> Allow selection of the language used by the user interface. Options are `Auto (follow system configuration) [default]`, or a wide variety of languages. Translations are <a href="https://contributors.music-assistant.io/without-code/translate/" target="_blank" rel="noopener noreferrer">contributed by the community</a>. Note that the AUTO setting takes the language from the Browser's settings. Changing it reloads the app
 
 ## Interface
 

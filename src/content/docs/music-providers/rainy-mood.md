@@ -59,7 +59,7 @@ Note that enabling the overlay forces the queue into flow mode, because the over
 
 ## Known Issues / Notes
 
-- Support for Rainy Mood is still experimental, please report if you experience any issues or unexpected behaviour
+- Support for Rainy Mood is still experimental, please <a href="https://contributors.music-assistant.io/without-code/report-a-bug/" target="_blank" rel="noopener noreferrer">report</a> if you experience any issues or unexpected behaviour
 - An internet connection to rainymood.com is required, the sound is not available offline
 - The rain sound cannot be favorited or added to a playlist
 - While the audio overlay is active, the queue always plays in flow mode. Players that rely on per-item playback features will behave accordingly
