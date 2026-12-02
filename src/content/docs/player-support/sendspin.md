@@ -73,7 +73,7 @@ Speaker sync lines up the timing of speakers that play over Sendspin. Each speak
 > [!CAUTION]
 > **Experimental**
 >
-> Speaker sync is experimental. It works, but expect it to change.
+> Speaker sync is experimental. Expect it to change.
 
 You need:
 
