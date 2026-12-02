@@ -7,7 +7,7 @@ description: Common Problems and Fixes
 
 ## The troubleshooter
 
-Music Assistant has a troubleshooter for the most common problems with players, music sources and plugins. Pick what you notice, and it suggests the setting that helps, fixes what it can, or helps you report the problem. Try it before the rest of this page.
+Music Assistant has a troubleshooter for the most common problems with players, music sources and plugins. Pick what you notice, and it suggests the setting that helps, fixes what it can, or helps you report the problem. With an AI engine, it can also look into a problem you describe in your own words. Try it before the rest of this page.
 
 Open it with **Troubleshoot** in any of these places:
 
@@ -28,6 +28,7 @@ Pick the player, then what you notice. **Via** at the top names the [protocol](/
 - <b>A pause or stop between tracks.</b> Suggests **Enable queue flow mode**. Only offered for players that have that setting
 - <b>Out of sync with other players or the TV.</b> Shows the delay setting of the protocol for you to set, such as **Audio synchronization delay correction** for AirPlay and Squeezelite or **Static playback delay (ms)** for Sendspin. A speaker connected to a TV, AV receiver or amplifier usually plays behind the rest: start from the delay of that device, such as 100 milliseconds, and adjust it until the speaker plays in sync. Only offered for players that have such a setting
 - <b>Silent or drops out while Music Assistant shows it playing.</b> For AirPlay speakers. Suggests the next step up for **Audio buffer depth**, which keeps more audio queued on the speaker. Pausing, seeking and skipping then take a little longer to be heard
+- <b>Troubleshoot with the help of AI.</b> Describe the problem in your own words and an AI engine looks into it, see [Troubleshoot with the help of AI](#troubleshoot-with-the-help-of-ai). Only offered when Music Assistant has an AI engine
 - <b>My problem is not listed, or nothing helped.</b> Goes on to [reporting the problem](#reporting-a-problem)
 
 Saving can reload the player, so playback stops for a moment. Play a track or two to check.
@@ -41,7 +42,26 @@ Pick the music source or plugin, then what you notice.
 - <b>It shows an error or does not work.</b> Only offered while it has a problem. When it needs you to sign in again, it goes straight on to **Reconfigure**. When the service asked Music Assistant to wait because of too many requests, it explains that this clears by itself. Otherwise it starts it again, and goes on to reporting the problem when that does not help
 - <b>Something is missing from my library.</b> For music sources that import into your library. Pick what is missing, such as albums or playlists. When importing those is switched off, it offers to switch it on, and the next library sync imports them. When the last sync ran into problems, it shows them with **Sync again now**. While a sync runs, the missing items can still show up, so look again once it is done
 - <b>Problems of its own.</b> Some music sources add problems that are particular to them. On [YouTube Music](/music-providers/youtube-music/), **Tracks do not start, or take long to start** suggests **Stable** for its **Stream resolver profile**. On [Local files](/music-providers/local-files/) and other sources that read your music files, **An album is split up, or shows under the wrong artist** shows **Action when a track has no album artist tag** for you to pick. It applies to files as they are read again, so an album already in your library keeps its artist until its files change. [Tagging the files](/music-providers/local-files/#tagging-files) with their album artist is the most reliable fix
+- <b>Troubleshoot with the help of AI.</b> Describe the problem in your own words and an AI engine looks into it, see [Troubleshoot with the help of AI](#troubleshoot-with-the-help-of-ai). Only offered when Music Assistant has an AI engine
 - <b>My problem is not listed, or nothing helped.</b> Goes on to [reporting the problem](#reporting-a-problem)
+
+### Troubleshoot with the help of AI
+
+When Music Assistant has an AI engine, set up under [**Settings → AI**](/settings/ai/), the troubleshooter offers **Troubleshoot with the help of AI** among the problems of a player, a music source or a plugin. After **Something else**, it asks whether you want its help or to report the problem right away. It always asks the default AI engine.
+
+Describe in your own words what you do, what happens and what you expected instead, then pick **Next**. Below the text, the step names the AI engine your description goes to. The answer can take a minute. It says what most likely causes the problem and what you can try, in the language you wrote in. An AI engine can be wrong, so check what it says before you change anything. Then pick:
+
+- <b>Change the settings it suggests.</b> Only offered when it suggests settings. Saving can restart the player, music source or plugin, so playback can stop for a moment
+- <b>Report the problem.</b> Goes on to [reporting the problem](#reporting-a-problem), with your description and what the AI engine made of it in the report
+- <b>That helps.</b> Closes the troubleshooter
+
+When the AI engine gives no answer, pick **Try again** or **Report the problem**.
+
+#### What the AI engine gets
+
+Along with your description, the AI engine gets the version of Music Assistant and what the problem is about. For a player, that is the make and model of the device, the protocol it plays through and its state. For a music source or plugin, it is its kind, such as Spotify, with its status and error. It also gets those of their settings that are a switch, a number or a fixed choice, and the recent errors of that protocol, music source or plugin. For **Something else**, it only gets the kinds of music sources, players and plugins you use, such as Spotify and AirPlay.
+
+It never gets passwords, addresses, settings you type text into, or the names of your players, music sources and accounts, which are also taken out of the errors. Whether the AI engine runs on your own hardware or in the cloud depends on how you set it up.
 
 ### Reporting a problem
 
@@ -49,7 +69,7 @@ When the troubleshooter has no fix, or you pick **Something else**, it helps you
 
 Administrators also get **Download diagnostics**. Download the file first, then drag it into your report.
 
-The report on GitHub starts out filled in with the version of Music Assistant and, for a player or music source, a title and the details the team needs, such as the make and model of the player and its playback settings, or the error of the music source. It never holds the names you gave your players or music sources. Describe what happened in your own words. A music source or plugin from the community catalog can send you to its own issue tracker instead.
+The report on GitHub starts out filled in with the version of Music Assistant and, for a player or music source, a title and the details the team needs, such as the make and model of the player and its playback settings, or the error of the music source. It never holds the names you gave your players or music sources. Describe what happened in your own words. After **Troubleshoot with the help of AI** that is filled in already: your description under **What happened?**, and what the AI engine made of it under **AI analysis**. A music source or plugin from the community catalog can send you to its own issue tracker instead.
 
 ## First things to try
 
