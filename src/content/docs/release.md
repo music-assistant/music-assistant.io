@@ -27,7 +27,7 @@ Each night, if there are at least two PRs merged, an automated Nightly Release w
 
 ### DEV Channel
 
-The **Music Assistant DEV SERVER** app runs code from a branch, a pull request or a fork that you name, to test a change before it is merged. It is not for daily use, and it shows up only when [Advanced mode](https://www.youtube.com/watch?v=JPSDVPChjm0&t=115s) is on in your Home Assistant user profile. <a href="https://contributors.music-assistant.io/without-code/test-betas/#try-a-pull-request-before-it-is-merged" target="_blank" rel="noopener noreferrer">Try a pull request before it is merged</a> on the contributors site explains how to use it.
+The **Music Assistant DEV SERVER** app runs code from a branch, a pull request or a fork that you name, to test a change before it is merged. It is not for daily use. <a href="https://contributors.music-assistant.io/without-code/test-betas/#try-a-pull-request-before-it-is-merged" target="_blank" rel="noopener noreferrer">Try a pull request before it is merged</a> on the contributors site explains how to use it.
 
 ## Running Parallel Server Versions
 
