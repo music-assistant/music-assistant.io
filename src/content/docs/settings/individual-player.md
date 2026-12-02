@@ -131,7 +131,7 @@ The player then shows the real length of the track, and you can pause, resume an
 
 Sonos and Google Cast players start with both settings like this, and so do DLNA players that can be handed their next track ahead of time. A DLNA player that cannot always plays a continuous stream.
 
-**Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. So are radio stations, podcasts and audiobooks, a track played at another speed, and everything in a continuous stream. Google Cast players always get a continuous stream while crossfade is enabled.
+**Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. So are radio stations, podcasts and audiobooks, a track played at another speed, and everything in a continuous stream.
 
 A few things to know:
 
@@ -157,7 +157,7 @@ Players that can be handed their next track, such as Sonos, Google Cast and Sque
 
 Set it to **Continuous stream** if the player leaves a gap between tracks, fails to move on to the next track, or cannot do gapless playback at all. The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference in more detail.
 
-Music Assistant also plays a continuous stream by itself, whatever this setting says, when crossfade is in use *and* the player cannot do gapless playback on its own, such as Google Cast, and while an [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) plays. Both need one continuous stream. Radio stations and live sources always play as a stream of their own, whatever this setting says.
+Crossfade and the [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) follow this setting. Crossfade plays with **Continuous stream**, and with **Track by track, queued on the player** on a player that plays gapless by itself, such as Sonos or Squeezelite. A player that does not, such as Google Cast, plays its tracks without crossfade until it is set to **Continuous stream**. The audio overlay needs **Continuous stream** on every player. Switching crossfade or the overlay on where the playback method cannot play it shows a message that names this setting. Radio stations and live sources always play as a stream of their own, whatever this setting says.
 
 A [group player](/faq/groups/#group-players) has no **Playback method** of its own: it plays the way the speaker that leads it does. A [Universal Group](/faq/groups/#universal-groups) always plays a continuous stream.
 
