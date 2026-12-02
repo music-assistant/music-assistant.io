@@ -72,7 +72,71 @@ Two things to know about them:
 
 Not every player shows every setting, and that is normal. A provider can set its own default, or hide a setting where it does not apply. Some also depend on what the player can do, so a player that always streams the queue in one go has no flow mode setting, and a player that reports its own capabilities has no **Sample rates supported by this player** setting. Where a player differs from the defaults below, its own page says so.
 
-AirPlay, Sendspin and Snapcast do not stream over HTTP, so those players show only **Output channel mode** from this list, and AirPlay players also **Playback quality**. Sendspin players also have their own version of **Flow mode sample rate**, called **Sample rate selection**. The [Sendspin](/player-support/sendspin/#settings) page describes it.
+AirPlay, Sendspin and Snapcast do not stream over HTTP, so those players show only **Output channel mode** and **Playback quality** from this list. Sendspin players also have their own version of **Flow mode sample rate**, called **Sample rate selection**. The [Sendspin](/player-support/sendspin/#settings) and [Snapcast](/player-support/snapcast/#player) pages describe how **Playback quality** works there.
+
+#### Playback quality
+
+How Music Assistant sends audio to this player, in one of three levels. Each kind of player starts on the level that works best for it, and a player you have not changed follows that level. A level the player cannot play is greyed out with the reason.
+
+**Lossless, uncompressed** is the lossless level that works on the most players. **High quality, compressed** is the most reliable one when a player or the network struggles: pick it on weak Wi-Fi or when playback stutters or stops.
+
+<details>
+<summary>What each level does</summary>
+
+| Level | Behaviour |
+| --- | --- |
+| **Lossless, uncompressed** | Full quality without compression, sent as WAV (PCM on Sendspin and Snapcast). Needs the most bandwidth, so best on a wired connection or good Wi-Fi |
+| **Lossless, compressed** | Full quality in a smaller size, sent as FLAC (ALAC on AirPlay). Easier on Wi-Fi, but not every player plays it reliably |
+| **High quality, compressed** | Much smaller, with a quality loss that is hard to hear, sent as MP3 (AAC on Fully Kiosk, Opus on Sendspin, OGG or Opus on Snapcast) |
+
+</details>
+
+It is the first setting of each protocol, with the settings for radio and live sources right below it. On Sonos, DLNA and Google Cast players the playback quality also decides whether you can pause and seek on the player itself, see [Pausing and seeking on the player itself](#pausing-and-seeking-on-the-player-itself).
+
+#### Playback quality for radio
+
+How Music Assistant sends radio stations to this player. Only shown on players that offer more than one playback quality level.
+
+**Follow the station** is the default and the right choice for almost everyone. A station that sends compressed audio, such as MP3 or AAC, gains nothing from a lossless level, so it is sent compressed. Pick another option if a player does not play radio well this way.
+
+<details>
+<summary>What each option does</summary>
+
+| Option | Behaviour |
+| --- | --- |
+| **Follow the station** *(default)* | A station that is known to send compressed audio is sent compressed. Any other station, lossless or unknown, plays at the level set under **Playback quality** |
+| **Same as playback quality** | Every station plays at the level set under **Playback quality** |
+| **Lossless, uncompressed**, **Lossless, compressed** or **High quality, compressed** | Every station plays at that level |
+
+</details>
+
+#### Playback quality for live sources
+
+How Music Assistant sends live sources, such as [Spotify Connect](/plugins/spotify-connect/) and the [AirPlay Receiver](/plugins/airplay-receiver/), to this player: **Same as playback quality** or one of the three levels. **Lossless, uncompressed** gives the shortest delay before you hear them.
+
+Most players start on **Same as playback quality**; providers that start on **Lossless, uncompressed** say so on their own page. Pick another level if live sources do not play reliably on your player. A level your player cannot play live sources at is greyed out, with the reason next to it.
+
+#### Pausing and seeking on the player itself
+
+This is not a setting of its own. It follows from **Playback quality** and **Enable queue flow mode**, and applies to Sonos (S2), DLNA and Google Cast players.
+
+Normally Music Assistant sends a track as a stream without a known length, which every player can play. A player cannot jump around in such a stream, so a seek made in the player's own app or on its display does nothing, and the player may not show how long the track is. Pausing, seeking and skipping from Music Assistant always work.
+
+With both of the following set, each track is sent as a file with a known length instead:
+
+- **Enable queue flow mode** is off
+- **Playback quality** is **Lossless, uncompressed** or **High quality, compressed**
+
+The player then shows the real length of the track, and you can pause, resume and seek on the player itself: in the Sonos app, on the progress bar of a Cast display, or with the app, remote or buttons of a DLNA player. Music Assistant follows what the player does.
+
+Sonos and Google Cast players start with both settings like this, and so do DLNA players that can be handed their next track ahead of time. A DLNA player that cannot always plays in flow mode.
+
+**Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. So are radio stations, podcasts and audiobooks, a track played at another speed, and everything in flow mode. Google Cast players always use flow mode while crossfade is enabled.
+
+A few things to know:
+
+- A pause made on the player counts as a pause in Music Assistant. Once it lasts longer than **Stop a paused player after (seconds)** in the [playback settings](/settings/playback/), 30 seconds by default, the queue is stopped. Press play in Music Assistant to carry on
+- A player that fails on a stream without a length may play fine this way. If a DLNA player stops, restarts or loops part way through a track, try it
 
 #### Enable queue flow mode
 
@@ -116,47 +180,6 @@ Turn it on if your player shows nothing useful while flow mode is running. Start
 
 </details>
 
-#### Playback quality
-
-How Music Assistant sends audio to this player, in one of three levels. Each kind of player starts on the level that works best for it, and a player you have not changed follows that level. A level the player cannot play is greyed out with the reason.
-
-**Lossless, uncompressed** is the lossless level that works on the most players. **High quality, compressed** is the most reliable one when a player or the network struggles: pick it on weak Wi-Fi or when playback stutters or stops.
-
-<details>
-<summary>What each level does</summary>
-
-| Level | Behaviour |
-| --- | --- |
-| **Lossless, uncompressed** | Full quality without compression, sent as WAV. Needs the most bandwidth, so best on a wired connection or good Wi-Fi |
-| **Lossless, compressed** | Full quality in a smaller size, sent as FLAC (ALAC on AirPlay). Easier on Wi-Fi, but not every player plays it reliably |
-| **High quality, compressed** | Much smaller, with a quality loss that is hard to hear, sent as MP3 (AAC on some players) |
-
-</details>
-
-On Sonos, DLNA and Google Cast players the playback quality also decides whether you can pause and seek on the player itself, see below.
-
-#### Pausing and seeking on the player itself
-
-This is not a setting of its own. It follows from **Playback quality** and **Enable queue flow mode**, and applies to Sonos (S2), DLNA and Google Cast players.
-
-Normally Music Assistant sends a track as a stream without a known length, which every player can play. A player cannot jump around in such a stream, so a seek made in the player's own app or on its display does nothing, and the player may not show how long the track is. Pausing, seeking and skipping from Music Assistant always work.
-
-With both of the following set, each track is sent as a file with a known length instead:
-
-- **Enable queue flow mode** is off
-- **Playback quality** is **Lossless, uncompressed** or **High quality, compressed**
-
-The player then shows the real length of the track, and you can pause, resume and seek on the player itself: in the Sonos app, on the progress bar of a Cast display, or with the app, remote or buttons of a DLNA player. Music Assistant follows what the player does.
-
-Sonos and Google Cast players start with both settings like this. DLNA players start with flow mode on, so switch it off on a DLNA player that you want to pause and seek on.
-
-**Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. So are radio stations, podcasts and audiobooks, a track played at another speed, and everything in flow mode. Google Cast players always use flow mode while crossfade is enabled.
-
-A few things to know:
-
-- A pause made on the player counts as a pause in Music Assistant. Once it lasts longer than **Stop a paused player after (seconds)** in the [playback settings](/settings/playback/), 30 seconds by default, the queue is stopped. Press play in Music Assistant to carry on
-- A player that fails on a stream without a length may play fine this way. If a DLNA player stops, restarts or loops part way through a track, try it
-
 #### Sample rates supported by this player
 
 The sample rates and bit depths this player can be sent without resampling. Anything higher is resampled down to fit. `44.1 kHz / 16 bit` and `48 kHz / 16 bit` are selected by default.
@@ -170,12 +193,6 @@ Rates go up to 384 kHz / 24 bit, though most providers narrow that list to what 
 Whether the player receives both channels, one channel, or a mono mix of the two. `Stereo` by default.
 
 The usual reason to change it is building a stereo pair from two players. Set one to `Left channel only` and the other to `Right channel only`, then group them.
-
-#### Prefer low-latency WAV for live sources
-
-Sends live sources such as [Spotify Connect](/plugins/spotify-connect/) and the [AirPlay Receiver](/plugins/airplay-receiver/) as uncompressed audio, so there is less delay before you hear them. Off by default on most players; providers that turn it on say so on their own page.
-
-Turn it off if those sources are unreliable on your player; they then follow the **Playback quality** set above.
 
 ## Group Player Settings
 

@@ -49,7 +49,7 @@ All tracks are processed internally as raw pcm by Music Assistant. So everything
 
 All further processing in MA is done at PCM raw audio level, such as the DSP Settings - if "flow mode" is enabled crossfading is also done on the raw pcm chunks but that will resample all audio into one static sample rate and bit depth to create one "flow" of audio to send to the player.
 
-The final part in the chain is that MA needs to send the audio to the player. How MA encodes the raw PCM is set per player by its [Playback quality](/settings/individual-player/#playback-quality): lossless as WAV or FLAC, or compressed as MP3 to save bandwidth.
+The final part in the chain is that MA needs to send the audio to the player. How MA encodes the raw PCM is set per player by its [Playback quality](/settings/individual-player/#playback-quality): lossless as WAV or FLAC, or compressed as MP3 to save bandwidth. Radio stations and live sources each have a setting of their own next to it: [Playback quality for radio](/settings/individual-player/#playback-quality-for-radio) and [Playback quality for live sources](/settings/individual-player/#playback-quality-for-live-sources).
 
 The [**Settings → Players → Playback**](/settings/playback/#volume-normalization) settings contain the normalization method and the target level, both of which apply to all playback. Turning normalization on and off is done there too and can be overridden on an [individual queue basis](/usage/#the-queue).
 
@@ -64,7 +64,7 @@ You can see which sources hold a given item, and how they are linked together, i
 MA has 2 ways of enqueuing tracks to players:
 
 **NATIVE ENQUEUE SUPPORT**
-The player has native enqueue support so MA tells it what the next track will be right before the current one ends. This is a special feature that not all players support. Its supported (and by default enabled) for example on Squeezelite, Google Cast and Sonos players. Some DLNA players support it but others don't so MA offers a player setting to enable it so a user can try and see if the player accepts it. The benefit of this is full support gapless playback and, in the case of Squeezelite and Sonos, also crossfade. Full metadata will also be sent to the player which is currently playing.
+The player has native enqueue support so MA tells it what the next track will be right before the current one ends. This is a special feature that not all players support. Its supported (and by default enabled) for example on Squeezelite, Google Cast and Sonos players. Some DLNA players support it but others don't: MA uses it on the players that say they do, and starts the next track itself when such a player still stops at the end of a track. The benefit of this is full support gapless playback and, in the case of Squeezelite and Sonos, also crossfade. Full metadata will also be sent to the player which is currently playing.
 
 **FLOW MODE**
 As an alternative to native enqueuing, one stream of audio can be sent to the player and Music Assistant can stitch the songs together (with gapless or crossfade). This mode is used by default for AirPlay, Snapcast and any mediaplayers imported from Home Assistant, and flow mode will also be used by DLNA and Cast if crossfade gets enabled. The downside of this approach is that most players lose metadata display (on the speaker itself). Some DLNA players however support "ICY metadata" which is what MA will send to inform what is playing. 
