@@ -129,7 +129,7 @@ With both of the following set, each track is sent as a file with a known length
 
 The player then shows the real length of the track, and you can pause, resume and seek on the player itself: in the Sonos app, on the progress bar of a Cast display, or with the app, remote or buttons of a DLNA player. Music Assistant follows what the player does.
 
-Sonos and Google Cast players start with both settings like this. DLNA players start with flow mode on, so switch it off on a DLNA player that you want to pause and seek on.
+Sonos and Google Cast players start with both settings like this, and so do DLNA players that can be handed their next track ahead of time. A DLNA player that cannot always plays in flow mode.
 
 **Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. So are radio stations, podcasts and audiobooks, a track played at another speed, and everything in flow mode. Google Cast players always use flow mode while crossfade is enabled.
 
