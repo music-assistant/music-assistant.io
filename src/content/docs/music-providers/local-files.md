@@ -264,8 +264,6 @@ Artwork embedded in your audio files is supported and will be extracted. Artwork
 
 ![image](/assets/screenshots/no-disc-tag.png)
 
-- A disc can have its own title, such as `Act I` on an opera or `Live at Wembley` on a deluxe edition. Put it in the Disc Subtitle tag and the album's track list shows it next to the disc number, as `Disc 2 - Live at Wembley`. Discs without one are shown as `Disc 2`. Picard fills this tag in from MusicBrainz where the release has disc titles. For an album split by a CUE sheet, set it on the audio file the CUE sheet points to, the same as the disc number
-
 - To minimise the chance of problems with MA the <a href="https://kodi.wiki/view/Music_tagging" target="_blank" rel="noopener noreferrer">Kodi guidelines</a> should be followed. Just about all the tips, tricks and suggestions on that page are applicable to MA and if it is followed to the letter the UX will be much better
 
 ### Multi-Artist Tracks
@@ -490,7 +488,7 @@ Track duration is computed from the next track's `INDEX 01` minus this track's `
 
 Tags on the referenced audio file supply everything that applies to the album as a whole, plus the technical format used for playback:
 
-- **Format** (shared by every CUE track) - sample rate, bit depth, channels, bit rate, container/codec, embedded cover art, disc number.
+- **Format** (shared by every CUE track) - sample rate, bit depth, channels, bit rate, container/codec, embedded cover art, disc number, disc subtitle.
 - **Album metadata** (used unless overridden by the CUE sheet) - album, albumsort, albumartist/albumartists, albumartistsort, musicbrainzalbumartistid, album_type, date/year, genre, barcode, musicbrainzalbumid, musicbrainzreleasegroupid.
 - **Loudness normalisation** - run a ReplayGain scanner against the audio file (e.g. `metaflac --add-replay-gain album.flac` or `rsgain easy album.flac`). Music Assistant reads `REPLAYGAIN_ALBUM_GAIN` from the audio file tags automatically; for a single-file CUE rip, file gain *is* album gain.
 
