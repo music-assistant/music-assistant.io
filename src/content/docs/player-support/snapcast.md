@@ -43,7 +43,7 @@ The Built-in Snapserver Settings appear while the built-in server is in use and 
 - <b>Snapserver chunk size.</b> How much audio the server reads from the source at a time before passing it to the encoder and sending it to the clients. The default is 26 ms and it can be set between 10 and 100. Some codecs need more data than others, FLAC needs around 26 ms, which is where the default comes from
 - <b>Snapserver initial volume.</b> The volume new clients start at. The default is 25
 - <b>Send audio to muted clients.</b> Off by default. Keeps a stream running to clients that are muted
-- <b>Snapserver default transport codec.</b> Options are FLAC (the default), OGG, OPUS and PCM
+- <b>Snapserver default transport codec.</b> Options are FLAC (the default), OGG, OPUS and PCM. It decides the [Playback quality](#player) of every Snapcast player
 
 One setting applies whichever server you use:
 
@@ -51,7 +51,9 @@ One setting applies whichever server you use:
 
 ### Player
 
-Snapcast players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols).
+Snapcast players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols). Snapcast does not stream over HTTP, so of those these players show only **Output channel mode** and **Playback quality**:
+
+- <b>[Playback quality](/settings/individual-player/#playback-quality).</b> With the built-in Snapserver this has one fixed level, the one of the **Snapserver default transport codec**: FLAC is **Lossless, compressed**, PCM is **Lossless, uncompressed**, and OGG and OPUS are **High quality, compressed**. The other levels are greyed out with a note that the codec is set in the Snapcast provider settings. With an existing Snapserver there is no **Playback quality** setting
 
 ## Known Issues / Notes
 

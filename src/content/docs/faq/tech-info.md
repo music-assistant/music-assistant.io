@@ -49,7 +49,7 @@ All tracks are processed internally as raw pcm by Music Assistant. So everything
 
 All further processing in MA is done at PCM raw audio level, such as the DSP Settings - if "flow mode" is enabled crossfading is also done on the raw pcm chunks but that will resample all audio into one static sample rate and bit depth to create one "flow" of audio to send to the player.
 
-The final part in the chain is that MA needs to send the audio to the player. How MA encodes the raw PCM is set per player by its [Playback quality](/settings/individual-player/#playback-quality): lossless as WAV or FLAC, or compressed as MP3 to save bandwidth.
+The final part in the chain is that MA needs to send the audio to the player. How MA encodes the raw PCM is set per player by its [Playback quality](/settings/individual-player/#playback-quality): lossless as WAV or FLAC, or compressed as MP3 to save bandwidth. Radio stations and live sources each have a setting of their own next to it: [Playback quality for radio](/settings/individual-player/#playback-quality-for-radio) and [Playback quality for live sources](/settings/individual-player/#playback-quality-for-live-sources).
 
 The [**Settings → Players → Playback**](/settings/playback/#volume-normalization) settings contain the normalization method and the target level, both of which apply to all playback. Turning normalization on and off is done there too and can be overridden on an [individual queue basis](/usage/#the-queue).
 

@@ -100,7 +100,9 @@ Once it is added, the Add group dialog shows a **Kind of group** choice: **Sync 
 
 ### Settings
 
-- <b>Output format for Universal Group playback.</b> Universal Groups deliver the exact same encoded stream to every member, regardless of each member's capabilities. Pick the format that all members can play. MP3 is the safest default. The options are `MP3 (320 kbps)`, `FLAC 44.1 kHz / 16-bit` and `FLAC 48 kHz / 24-bit`. Use the FLAC options only when every member supports FLAC playback
+A Universal Group has the [group player settings](/settings/individual-player/#group-player-settings), such as its members, but no audio format setting of its own. Each member gets the group's audio in its own [Playback quality](/settings/individual-player/#playback-quality), the level of the protocol it plays through. The group's audio is made at 44.1 kHz.
+
+Earlier versions had an **Output format for Universal Group playback** setting. A value stored for it is cleaned up by itself.
 
 ### Known Issues / Notes
 

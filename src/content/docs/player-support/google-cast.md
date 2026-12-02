@@ -33,7 +33,7 @@ In addition to the [Individual Player Settings](/settings/individual-player/) an
 
 - <b>Use Music Assistant Cast App.</b> On by default and enables the use of a special MA Cast Receiver app to play media on cast devices. It has been optimised to provide better metadata and for future expansion. If issues are experienced with playback then try disabling this option.
 - <b>[Sample rates supported by this player](/settings/individual-player/#sample-rates-supported-by-this-player).</b> Rates go up to 192 kHz / 24 bit for a single player, and up to 96 kHz for a Cast group. Only 44.1 kHz / 16 bit and 48 kHz / 16 bit are selected by default, because the higher ones are unreliable on some devices despite being officially supported. Add them and test rather than assume
-- <b>[Prefer low-latency WAV for live sources](/settings/individual-player/#prefer-low-latency-wav-for-live-sources).</b> On by default for Cast devices. Turn it off if the device cannot play continuous WAV streams
+- <b>[Playback quality for live sources](/settings/individual-player/#playback-quality-for-live-sources).</b> Starts on **Lossless, uncompressed** for Cast devices. Pick another level if the device cannot play continuous WAV streams
 - <b>[Enable queue flow mode](/settings/individual-player/#enable-queue-flow-mode).</b> Off by default. Together with **High quality, compressed**, where Cast speakers start, each track is then sent as a file of its own, so the device shows the progress of the track and you can pause and seek on it
 
 ## Sendspin on Cast devices
