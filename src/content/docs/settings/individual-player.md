@@ -72,7 +72,7 @@ Two things to know about them:
 
 Not every player shows every setting, and that is normal. A provider can set its own default, or hide a setting where it does not apply. Some also depend on what the player can do, so a player that always streams the queue in one go offers only **Continuous stream** as its **Playback method**, and a player that reports its own capabilities has no **Sample rates supported by this player** setting. Where a player differs from the defaults below, its own page says so.
 
-AirPlay, Sendspin and Snapcast do not stream over HTTP, so those players show only **Output channel mode**, **Playback quality** and **Playback method** from this list. Sendspin players also have their own version of **Flow mode sample rate**, called **Sample rate selection**. The [Sendspin](/player-support/sendspin/#settings) and [Snapcast](/player-support/snapcast/#player) pages describe how **Playback quality** works there.
+AirPlay, Sendspin and Snapcast do not stream over HTTP, so those players show only **Output channel mode**, **Playback quality** and **Playback method** from this list. The [Sendspin](/player-support/sendspin/#settings) and [Snapcast](/player-support/snapcast/#player) pages describe how **Playback quality** works there.
 
 #### Playback quality
 
@@ -149,7 +149,7 @@ How Music Assistant hands the tracks of a queue to this player. It is shown belo
 | --- | --- |
 | **Track by track, started by Music Assistant** | Music Assistant starts each track when the previous one has ended. There is a short silence between tracks and no crossfade. Each track plays in its own sample rate |
 | **Track by track, queued on the player** | The player gets its next track ahead of time and moves on by itself. The player shows each track and its progress. Gapless and crossfade where the player supports them |
-| **Continuous stream** | The whole queue as one stream, also known as flow mode. Gapless and crossfade on every player, and needed for the audio overlay. The player itself may not show which track plays |
+| **Continuous stream** | The whole queue as one stream, also known as flow mode, in the sample rate of its first track. Gapless and crossfade on every player, and needed for the audio overlay. The player itself may not show which track plays |
 
 </details>
 
@@ -157,26 +157,11 @@ Players that can be handed their next track, such as Sonos, Google Cast and Sque
 
 Set it to **Continuous stream** if the player leaves a gap between tracks, fails to move on to the next track, or cannot do gapless playback at all. The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference in more detail.
 
-Crossfade and the [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) follow this setting. Crossfade plays with **Continuous stream**, and with **Track by track, queued on the player** on a player that plays gapless by itself, such as Sonos or Squeezelite. A player that does not, such as Google Cast, plays its tracks without crossfade until it is set to **Continuous stream**. The audio overlay needs **Continuous stream** on every player. Switching crossfade or the overlay on where the playback method cannot play it shows a message that names this setting. Radio stations and live sources always play as a stream of their own, whatever this setting says.
+A continuous stream plays in the sample rate of its first track, or the closest rate the player supports, and later tracks are converted to it. Pick one of the track by track methods to play every track in its own sample rate.
+
+Crossfade and the [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) follow this setting. Crossfade plays with **Continuous stream**, and with **Track by track, queued on the player** on a player that plays gapless by itself, such as Sonos or Squeezelite. A player that does not, such as Google Cast, plays its tracks without crossfade until it is set to **Continuous stream**. The audio overlay needs **Continuous stream** on every player. Where the playback method cannot crossfade, the crossfade button of the [Now Playing view](/ui/#now-playing-view) is greyed out with the reason. Switching the overlay on where the playback method cannot play it shows a message that names this setting. Radio stations and live sources always play as a stream of their own, whatever this setting says.
 
 A [group player](/faq/groups/#group-players) has no **Playback method** of its own: it plays the way the speaker that leads it does. A [Universal Group](/faq/groups/#universal-groups) always plays a continuous stream.
-
-#### Flow mode sample rate
-
-Only applies to a continuous stream, so it is greyed out unless **Playback method** is **Continuous stream**. A continuous stream uses a single sample rate from start to finish, and this decides which one. `Smart` is the default and the right choice for almost everyone.
-
-<details>
-<summary>What each option does</summary>
-
-| Option | Behaviour |
-| --- | --- |
-| **Smart** *(default)* | Starts at the first track's rate, upsamples lower-rate tracks to match, and restarts the stream only when a track has a higher rate. The best balance of quality and seamless playback |
-| **Bit-perfect** | Never resamples. Playback restarts between tracks of differing sample rates, which disables gapless and crossfade across those transitions |
-| **48 kHz** | Resamples everything to a fixed 48 kHz, or the closest rate the player supports. A good compromise of quality and bandwidth |
-| **96 kHz** | Resamples everything to a fixed 96 kHz, or the closest rate the player supports |
-| **Highest supported by player** | Resamples everything to the highest rate the player supports. Best quality, but can waste a lot of bandwidth |
-
-</details>
 
 #### Try to inject metadata into stream (ICY)
 
