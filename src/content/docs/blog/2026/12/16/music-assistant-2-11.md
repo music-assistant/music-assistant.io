@@ -15,7 +15,7 @@ head:
   - tag: meta
     attrs:
       property: "og:image:title1"
-      content: "What's new in"
+      content: "What’s new in"
   - tag: meta
     attrs:
       property: "og:image:title2"
