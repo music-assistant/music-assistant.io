@@ -27,6 +27,7 @@ A Sendspin device with a line-in, a microphone or another audio input can also b
 - **Control from the device**: play, pause and skip can be driven from the player as well as from Music Assistant
 - **Audio inputs**: a line-in, turntable or microphone on a Sendspin device can play on any player, see [Audio Inputs](#audio-inputs)
 - **Track information**: title, artwork and progress appear on every device
+- **Announcements over the music**: the music goes quiet while an announcement plays and comes back afterwards, see [Announcements](/integration/announcements/#sendspin-speakers)
 - **Stereo pairs and subwoofers**: Sendspin speakers can play as one player, as a stereo pair or together with a subwoofer, see [Stereo Pairs](#stereo-pairs)
 
 ## Configuration

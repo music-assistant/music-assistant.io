@@ -36,7 +36,15 @@ If an announcement is sent to a single player that supports native announcements
 
 Native announcement support usually means that the player can "overlay" the announcement on top of any music that is playing. It will "duck" the volume of the music (or silence it completely), play the announcement with a volume boost and then revert the music volume. Music keeps playing and the entire announcement will be handled by the player itself.
 
-Player types that support native announcements include Sonos S2 speakers, AirPlay speakers (also with **Sendspin (over AirPlay)** as their preferred output protocol) and ESPHome-based Sendspin devices. ESPHome-based Sendspin devices must also be added to Home Assistant, and Music Assistant must be connected to Home Assistant.
+Player types that support native announcements include Sonos S2 speakers, AirPlay speakers (also with **Sendspin (over AirPlay)** as their preferred output protocol) and Sendspin speakers.
+
+### Sendspin Speakers
+
+When a [Sendspin](/player-support/sendspin/) speaker is playing music, the music goes quiet, the announcement plays over it at the [announcement volume](/settings/individual-player/#announcements-configuration) and then the music comes back. An announcement sent to a group player of Sendspin speakers plays on all of them together, in sync. This works the same for every Sendspin speaker, including the Home Assistant Voice PE and other speakers built with ESPHome.
+
+A Sendspin speaker that is not playing anything plays the announcement the usual way, as described in [MA Player Support](#ma-player-support). A speaker that is sent an announcement on its own while it plays in a group with other players, or that cannot take the announcement at that moment, plays it that way too: the music stops for the announcement and then resumes.
+
+ESPHome speakers on a version before 2026.12, the Music Assistant mobile app before version 0.18.0 and the desktop app can skip a moment of music, less than a second, when the announcement starts.
 
 ## MA Player Support
 
