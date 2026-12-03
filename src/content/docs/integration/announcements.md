@@ -40,9 +40,9 @@ Player types that support native announcements include Sonos S2 speakers, AirPla
 
 ### Sendspin Speakers
 
-When a [Sendspin](/player-support/sendspin/) speaker is playing music, the music goes quiet, the announcement plays over it at the [announcement volume](/settings/individual-player/#announcements-configuration) and then the music comes back. An announcement sent to a group player of Sendspin speakers plays on all of them together, in sync. This works the same for every Sendspin speaker, including the Home Assistant Voice PE and other speakers built with ESPHome.
+If a [Sendspin](/player-support/sendspin/) speaker is playing music when an announcement comes in, the music is turned down, the announcement plays over the top at the [announcement volume](/settings/individual-player/#announcements-configuration), and then the music comes back up. If you send an announcement to a group player of Sendspin speakers, it plays on all of them at the same time. This works on every Sendspin speaker, including the Home Assistant Voice PE and other speakers built with ESPHome.
 
-A Sendspin speaker that is not playing anything plays the announcement the usual way, as described in [MA Player Support](#ma-player-support). A speaker that is sent an announcement on its own while it plays in a group with other players, or that cannot take the announcement at that moment, plays it that way too: the music stops for the announcement and then resumes.
+If a Sendspin speaker isn't playing anything, the announcement plays the usual way, as described in [MA Player Support](#ma-player-support). In two other cases the music stops for the announcement and then starts again. The first is when you send an announcement to just one speaker while it's playing as part of a group. The second is when the speaker can't take the announcement at that moment.
 
 ESPHome speakers on a version before 2026.12, the Music Assistant mobile app before version 0.18.0 and the desktop app can skip a moment of music, less than a second, when the announcement starts.
 
