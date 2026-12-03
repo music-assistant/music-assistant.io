@@ -38,10 +38,10 @@ MPD players use the standard [Individual Player Settings](/settings/individual-p
 
 - <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Starts on **High quality, compressed** here, with **Lossless, uncompressed** also available. **Lossless, compressed** is not offered for MPD
 - <b>[Playback quality for live sources](/settings/individual-player/#playback-quality-for-live-sources).</b> Starts on **Lossless, uncompressed** for MPD. Pick another level if the server cannot play continuous WAV streams
+- <b>[Playback method](/settings/individual-player/#playback-method).</b> Starts on **Continuous stream**, and can be set to **Track by track, started by Music Assistant**. Each track then plays in its own sample rate, with a silence of about one and a half seconds between tracks and no crossfade
 
 ## Known Issues / Notes
 
 - FLAC cannot be used here. MPD needs to look through the whole file before it will play FLAC, which it cannot do with a continuous stream
-- MPD players always play the queue as one continuous stream, so **Continuous stream** is the only option of their [Playback method](/settings/individual-player/#playback-method). It is the only way Music Assistant can feed audio to MPD
 - Volume control only appears if a mixer has been set up in MPD. Without one, there is nothing for Music Assistant to control
 - MPD passes on whatever it is given without limiting the quality, so what you get depends on your sound hardware and on the playback quality chosen above. **Lossless, uncompressed** sounds best but uses far more of your network
