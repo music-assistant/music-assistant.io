@@ -101,7 +101,7 @@ A speaker that is playing is marked **Playing**. With one of those ticked, the b
 
 ### What Happens to Your Speakers
 
-While a run is going, the speakers you picked are grouped together and whatever they played stops. Only the speaker you are measuring plays the test sound, and the others are silent.
+While a run is going, the speakers you picked are grouped together and whatever they were playing is stopped. Only the speaker you are measuring plays the test sound, and the others are silent.
 
 Everything goes back to how it was when you select **Finish** or **Stop**, or leave the page. If the phone goes out of reach, the run ends by itself after three minutes and the speakers are given back.
 
