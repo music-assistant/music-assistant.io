@@ -50,9 +50,9 @@ In addition to the [Individual Player Settings](/settings/individual-player/) an
 
 You can pause, resume and skip around in a song from the Sonos app or the buttons on the speaker, not just from Music Assistant. For this to work, **Playback method** must be **Track by track, queued on the player**, which is the default for Sonos. It works at every level of [Playback quality](/settings/individual-player/#playback-quality).
 
-With that playback method, a group also carries on playing when the speaker that leads it leaves the group.
+With that playback method, a [group player](/faq/groups/#group-players) also plays on when the speaker that leads it leaves the group. With **Continuous stream**, the music stops for a moment and then carries on where it was.
 
-If you use **Continuous stream** with **Lossless, compressed**, pausing and resuming from the Sonos app still works, but you can only skip around in a song from Music Assistant.
+If you use **Continuous stream**, pausing and resuming from the Sonos app still works at the lossless levels, but you can only skip around in a song from Music Assistant.
 
 This applies to the Sonos (S2) provider. See [Pausing and seeking on the player itself](/settings/individual-player/#pausing-and-seeking-on-the-player-itself) for more.
 

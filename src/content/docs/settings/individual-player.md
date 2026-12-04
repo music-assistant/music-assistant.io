@@ -95,7 +95,7 @@ How Music Assistant sends audio to this player, in one of three levels. Each kin
 
 </details>
 
-It is the first setting of each protocol, with the settings for radio and live sources right below it. On DLNA players the playback quality also decides whether you can pause and seek on the player itself, see [Pausing and seeking on the player itself](#pausing-and-seeking-on-the-player-itself).
+It is the first setting of each protocol, with the settings for radio and live sources right below it. On some players, such as DLNA players, the playback quality also decides whether you can pause and seek on the player itself, see [Pausing and seeking on the player itself](#pausing-and-seeking-on-the-player-itself).
 
 #### Playback quality for radio
 
