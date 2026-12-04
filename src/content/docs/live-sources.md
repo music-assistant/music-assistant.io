@@ -29,7 +29,8 @@ You can also start a live source from:
 
 - **Browse**, which has a **Live sources** folder with the live sources the selected player can play. The inputs of a speaker are not in it
 - [Search](/ui/#global-search), which finds a live source by its name. Matches show under **Live sources** while **All** is selected, and selecting one starts it on the selected player
-- **Select source** in the menu of a player, which lists the sources of that player, with its own live sources and the inputs it can switch to among them
+- **Select source** in a player's menu. This lists everything that player can play, including its live sources and inputs.
+
 
 ## Which Players Can Play What
 
