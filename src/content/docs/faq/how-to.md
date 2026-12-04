@@ -26,7 +26,7 @@ There are three options.
 
 ## Shuffle Spotify/Playlist/YouTube etc
 
-You don't shuffle the music sources; you [enable shuffle on the queue](/usage/#shuffle) for the player, and whatever gets added to the queue then plays shuffled. Enable shuffle from within MA by selecting the Shuffle Icon on the [Player Bar](/ui/#player-bar).
+You don't shuffle the music sources; you [enable shuffle on the queue](/usage/#shuffle) for the player, and whatever gets added to the queue then plays shuffled. What you pick with **Play next (keep queue)** still plays right after the current track, in its own order. Enable shuffle from within MA by selecting the Shuffle Icon on the [Player Bar](/ui/#player-bar).
 
 For Home Assistant automations you can also do it with YAML:
 ``` yaml
@@ -307,23 +307,16 @@ script:
 
 ### Play an album shuffled
 
-[Shuffle is turned off automatically](/usage/#shuffle) when selecting `play` or `replace` and the item is an album (or other ordered item) so `add` needs to be used. For example:
+[Shuffle is turned off automatically](/usage/#shuffle) when selecting `play` or `replace` and the item is an album (or other ordered item). To play it shuffled anyway, set `shuffle: true` on the `music_assistant.play_media` action, which also leaves shuffle on for the queue. For example:
 
 ```
 actions:
-  - action: media_player.shuffle_set
+  - action: music_assistant.play_media
     target:
       entity_id: media_player.home_assistant_voice
     data:
-      shuffle: true
-  - data:
-      enqueue: add
       media_type: album
       media_id: Dark Side of the Moon
-    target:
-      entity_id: media_player.home_assistant_voice
-    action: music_assistant.play_media
-  - action: media_player.media_play
-    target:
-      entity_id: media_player.home_assistant_voice
+      enqueue: replace
+      shuffle: true
 ```
