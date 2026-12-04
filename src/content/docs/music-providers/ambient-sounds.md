@@ -67,5 +67,5 @@ Note that the overlay needs **Continuous stream** as the [Playback method](/sett
 - The first time a sound is played it is rendered with ffmpeg, which can take a few seconds. The result is stored in Music Assistant's cache directory (a few MB per sound) and reused from then on, so subsequent plays start immediately
 - Removing the cache directory is harmless — the sounds are simply rendered again on next use
 - Ambient sounds cannot be favourited or added to a playlist
-- The audio overlay can only be enabled for a player that plays a continuous stream, so the player itself may not show which track plays
+- The audio overlay only works on a player set to a continuous stream, so the player's own app or screen may not show which song is playing
 - If the overlay source cannot be resolved or its stream fails, playback continues without the overlay rather than stopping the music

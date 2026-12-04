@@ -2,6 +2,7 @@ import { defineRouteMiddleware } from "@astrojs/starlight/route-data";
 import { MUSIC_SOURCES_PAGE } from "./data/music-sources";
 import { PLAYERS_PAGE } from "./data/players";
 import type { TilePage } from "./data/tile-page";
+import { ogImageUrl } from "./utils/og-image";
 
 // The tile pages build most of their headings inside a component, and Starlight
 // only sees headings written in the page itself, so they never reach the "On
@@ -17,6 +18,15 @@ const TILE_PAGES: Record<string, TilePage> = {
 
 export const onRequest = defineRouteMiddleware((context) => {
   const route = context.locals.starlightRoute;
+
+  // Point preview images made by the OHF generator at the beta site on beta.
+  // See utils/og-image.ts.
+  for (const tag of route.head) {
+    if (tag.tag === "meta" && typeof tag.attrs?.content === "string") {
+      tag.attrs.content = ogImageUrl(tag.attrs.content);
+    }
+  }
+
   const page = TILE_PAGES[route.entry.id];
   if (!page || !route.toc) return;
 

@@ -252,6 +252,8 @@ The Radio view shows streaming radio stations that are available in the MA libra
 
 Entering the Browse view will present a list of the installed [Music Sources](/music-providers/) that have a browse capability. Selecting one of those will show a relevant list of the items from that source that can be browsed. 
 
+When the selected player can play a live source, the list also has a **Live sources** folder, see [Live Sources](/live-sources/).
+
 When viewing a source which has a native library then only what is in that library will be seen. For the local sources and other sources that do not have a native library, you will see all items available from the source. For local sources, if a folder is visited that is not already in the MA Library it will be automatically added even if it has been previously removed.
 
 > [!CAUTION]

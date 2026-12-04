@@ -5,6 +5,72 @@ description: Common Problems and Fixes
 
 # Troubleshooting
 
+## The troubleshooter
+
+Music Assistant has a troubleshooter for the most common problems with players, music sources and plugins. Pick what you notice, and it suggests the setting that helps, fixes what it can, or helps you report the problem. With an AI engine, it can also look into a problem you describe in your own words. Try it before the rest of this page.
+
+Open it with **Troubleshoot** in any of these places:
+
+- The **Troubleshoot** card in the settings
+- The top of **Settings → Players**
+- The top of a player's settings, or the ⋮ menu of a player
+- The ⋮ menu of a music source or plugin, or the message it shows when it has a problem
+
+It first asks what the problem is about: **A player**, **A music source or plugin** or **Something else**. Opened from a player, a music source or a plugin, it starts there. Players are offered when your role may change player settings, and music sources and plugins when you may manage them, such as the ones you added yourself.
+
+A setting it suggests is filled in for you to check, and only changes when you save it.
+
+### A player
+
+Pick the player, then what you notice. **Via** at the top names the [protocol](/settings/individual-player/#output-protocols) the suggestions are for, such as **Via AirPlay**: the one the player plays through now, or played through last.
+
+- <b>Playback stutters, drops out or stops after a few seconds.</b> Suggests **Playback quality** on **High quality, compressed**, and the same for radio and live sources where they would otherwise stay lossless. A player in a group plays the audio its group leader fetches, so the leader gets the same change
+- <b>A pause or stop between tracks.</b> Suggests **Enable queue flow mode**. Only offered for players that have that setting
+- <b>Out of sync with other players or the TV.</b> Shows the delay setting of the protocol for you to set, such as **Audio synchronization delay correction** for AirPlay and Squeezelite or **Static playback delay (ms)** for Sendspin. A speaker connected to a TV, AV receiver or amplifier usually plays behind the rest: start from the delay of that device, such as 100 milliseconds, and adjust it until the speaker plays in sync. For a Sendspin player with at least one more Sendspin speaker to measure against, it first asks how you want to fix it: **Measure it with Speaker sync**, which opens that page, or **Set the delay by hand**. That question is left out where your browser cannot use the microphone, such as on a connection without HTTPS. Only offered for players that have such a setting
+- <b>Silent or drops out while Music Assistant shows it playing.</b> For AirPlay speakers. Suggests the next step up for **Audio buffer depth**, which keeps more audio queued on the speaker. Pausing, seeking and skipping then take a little longer to be heard
+- <b>Troubleshoot with the help of AI.</b> Describe the problem in your own words and an AI engine looks into it, see [Troubleshoot with the help of AI](#troubleshoot-with-the-help-of-ai). Only offered when Music Assistant has an AI engine
+- <b>My problem is not listed, or nothing helped.</b> Goes on to [reporting the problem](#reporting-a-problem)
+
+Saving can reload the player, so playback stops for a moment. Play a track or two to check.
+
+Missing from the list of players? Pick **My player is not listed**. When something under **Player support** failed to start, which can keep a player from being found, it offers to look into that. Otherwise it points to the [checklist for players that are not found](/faq/networking/#checklist-my-players-are-not-being-discovered), and then to reporting the problem.
+
+### A music source or plugin
+
+Pick the music source or plugin, then what you notice.
+
+- <b>It shows an error or does not work.</b> Only offered while it has a problem. When it needs you to sign in again, it goes straight on to **Reconfigure**. When the service asked Music Assistant to wait because of too many requests, it explains that this clears by itself. Otherwise it starts it again, and goes on to reporting the problem when that does not help
+- <b>Something is missing from my library.</b> For music sources that import into your library. Pick what is missing, such as albums or playlists. When importing those is switched off, it offers to switch it on, and the next library sync imports them. When the last sync ran into problems, it shows them with **Sync again now**. While a sync runs, the missing items can still show up, so look again once it is done
+- <b>Problems of its own.</b> Some music sources add problems that are particular to them. On [YouTube Music](/music-providers/youtube-music/), **Tracks do not start, or take long to start** suggests **Stable** for its **Stream resolver profile**. On [Local files](/music-providers/local-files/) and other sources that read your music files, **An album is split up, or shows under the wrong artist** shows **Action when a track has no album artist tag** for you to pick. It applies to files as they are read again, so an album already in your library keeps its artist until its files change. [Tagging the files](/music-providers/local-files/#tagging-files) with their album artist is the most reliable fix
+- <b>Troubleshoot with the help of AI.</b> Describe the problem in your own words and an AI engine looks into it, see [Troubleshoot with the help of AI](#troubleshoot-with-the-help-of-ai). Only offered when Music Assistant has an AI engine
+- <b>My problem is not listed, or nothing helped.</b> Goes on to [reporting the problem](#reporting-a-problem)
+
+### Troubleshoot with the help of AI
+
+When Music Assistant has an AI engine, set up under [**Settings → AI**](/settings/ai/), the troubleshooter offers **Troubleshoot with the help of AI** among the problems of a player, a music source or a plugin. After **Something else**, it asks whether you want its help or to report the problem right away. It always asks the default AI engine.
+
+Describe in your own words what you do, what happens and what you expected instead, then pick **Next**. Below the text, the step names the AI engine your description goes to. The answer can take a minute. It says what most likely causes the problem and what you can try, in the language you wrote in. An AI engine can be wrong, so check what it says before you change anything. Then pick:
+
+- <b>Change the settings it suggests.</b> Only offered when it suggests settings. Saving can restart the player, music source or plugin, so playback can stop for a moment
+- <b>Report the problem.</b> Goes on to [reporting the problem](#reporting-a-problem), with your description and what the AI engine made of it in the report
+- <b>That helps.</b> Closes the troubleshooter
+
+When the AI engine gives no answer, pick **Try again** or **Report the problem**.
+
+#### What the AI engine gets
+
+Along with your description, the AI engine gets the version of Music Assistant and what the problem is about. For a player, that is the make and model of the device, the protocol it plays through and its state. For a music source or plugin, it is its kind, such as Spotify, with its status and error. It also gets those of their settings that are a switch, a number or a fixed choice, and the recent errors of that protocol, music source or plugin. For **Something else**, it only gets the kinds of music sources, players and plugins you use, such as Spotify and AirPlay.
+
+It never gets passwords, addresses, settings you type text into, or the names of your players, music sources and accounts, which are also taken out of the errors. Whether the AI engine runs on your own hardware or in the cloud depends on how you set it up.
+
+### Reporting a problem
+
+When the troubleshooter has no fix, or you pick **Something else**, it helps you report the problem to the Music Assistant team. Reports go through GitHub, which needs a free GitHub account.
+
+Administrators also get **Download diagnostics**. Download the file first, then drag it into your report.
+
+The report on GitHub starts out filled in with the version of Music Assistant and, for a player or music source, a title and the details the team needs, such as the make and model of the player and its playback settings, or the error of the music source. It never holds the names you gave your players or music sources. Describe what happened in your own words. After **Troubleshoot with the help of AI** that is filled in already: your description under **What happened?**, and what the AI engine made of it under **AI analysis**. A music source or plugin from the community catalog can send you to its own issue tracker instead.
+
 ## First things to try
 
 **Logs.** Look in the logs and try and resolve any errors you see there particularly those related to [tagging](/music-providers/local-files/#tagging-files). Connection errors are symptomatic of networking problems (including Adguard or pi-hole blocking) or container misconfiguration.
@@ -49,6 +115,8 @@ These configurations may work, but they are not officially supported and can int
 
 ## How to report an issue
 
+The quickest route is the troubleshooter, which starts the report for you with the details it knows, see [Reporting a problem](#reporting-a-problem).
+
 Before you raise an issue [read this first](/support/). Report issues using the template with as much detail as possible. Often posts aren’t clear about exactly what is typed where, how something is configured or what series of menus are selected. Screenshots can be helpful. 
 
 DOWNLOAD and ATTACH the diagnostics report from [**Settings → System → Diagnostics**](/settings/core/#diagnostics). This is the single most useful thing you can give us and it should be included in every report.
@@ -57,11 +125,15 @@ DOWNLOAD and ATTACH complete logs from [**Settings → System → Diagnostics**]
 
 You can also look in the Browser console when you have front end issues which in Chrome browser is --> F12 for developer tools --> console. 
 
+<a href="https://contributors.music-assistant.io/without-code/report-a-bug/" target="_blank" rel="noopener noreferrer">Report a bug well</a> on the contributors site shows what makes a good report and where it goes.
+
 ## A provider or source isn't working
 
 Navigate to MA settings and inspect the provider or source entry. If there is a red circle with an exclamation mark next to it then hover over that icon to see the error message.
 
 ![image](/assets/screenshots/setup_error.png)
+
+Pick **Troubleshoot** in the message on its page, or in its ⋮ menu. The [troubleshooter](#a-music-source-or-plugin) has you sign in again, starts it again, or helps you report the problem.
 
 The error often makes more sense alongside the setup notes for that provider, so check its own page under [music sources](/music-providers/) or [player providers](/player-support/) as well. Those pages list known issues, and for anything that needs an account or a key they usually explain what a rejected sign in points to.
 
@@ -79,7 +151,7 @@ For a player that is missing or will not start at all, read on.
 
 First check if the player has been discovered but just isn't appearing in the [Player List](/ui/#player-list). Do this by navigating to [**Settings → Players**](/settings/individual-player/). If the player is there then look for an hourglass ⧖ beside the entry which indicates that, for some reason, the player is unavailable. A reason such as **Pairing required** with a **Start setup** button means the player needs setting up first; [A player that is unavailable or needs setup](/settings/individual-player/#a-player-that-is-unavailable-or-needs-setup) explains both. Also review the **General Settings** for the individual player to determine under what circumstances the player will be hidden in the UI. If the player is not in the settings list either, open the ⋮ menu at the top right of that page and check that **Hide unavailable players** is not switched on.
 
-If the player is not shown in the list of players in the MA settings then review the list of player providers. If your device doesn't support one of the listed protocols then it won't currently work. Review the <a href="https://github.com/orgs/music-assistant/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a> to see if others have requested support and join in the conversation.
+If the player is not shown in the list of players in the MA settings, the troubleshooter can help: pick **My player is not listed**, see [A player](#a-player). Also review the list of player providers. If your device doesn't support one of the listed protocols then it won't currently work. Review the <a href="https://github.com/orgs/music-assistant/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a> to see if others have requested support and join in the conversation.
 
 If your device does support one of the supported protocols then review the [documentation for that player provider](/player-support/) for known issues and troubleshooting tips specific to it.
 
@@ -88,6 +160,8 @@ If your device still doesn't work and you think it should then review the full l
 ## The player plays, but not properly
 
 A player that is found and starts playing, but stutters, cuts out, leaves gaps between tracks or shows nothing on its display, can usually be fixed with one of the protocol settings. They all live on the **Output protocols** page of that player's settings and most are only visible with the `Show advanced settings` toggle on. [Output Protocols](/settings/individual-player/#output-protocols) explains what each one does. The symptoms below say which one to reach for.
+
+The quickest route is the troubleshooter: pick **Troubleshoot** at the top of the player's settings, see [A player](#a-player). It suggests the setting for the most common problems and saves it for you. The symptoms below cover the same settings and a few more.
 
 Change one thing at a time, and give it a track or two before deciding it did not help. Changing any of them reloads the player, so playback stops briefly each time.
 
@@ -131,6 +205,8 @@ Only report this if the Audio Pipeline view shows a measured loudness value in u
 
 Ensure the favourites filter is OFF. At the top of each view is a ❤️. Ensure it is hollow.
 
+If the items of one music source are missing, pick **Something is missing from my library** in the [troubleshooter](#a-music-source-or-plugin) for that source. It checks whether importing them is switched on and whether the last library sync ran into problems.
+
 If you are trying to view playlists through the HA media view then you should note that only favourited playlists will show up and additionally you need to have a MA player selected to see the MA Library. HA's media browser doesn't have any filter or sorting options like MA's frontend has.
 
 ## I don't see any tracks or albums for an Artist on a streaming source
@@ -146,6 +222,23 @@ If there is no local artwork then online providers will be queried very slowly i
 ## There isn't any metadata for my music
 
 For local files, you can either fully tag your music (this is preferred and it is recommended to use <a href="https://picard.musicbrainz.org/" target="_blank" rel="noopener noreferrer">Picard</a>) or have an <a href="https://kodi.wiki/view/NFO_files" target="_blank" rel="noopener noreferrer">artist folder with the artist.nfo</a> in there (just like the images) and that will be preferred. Online metadata providers are only queried when there is no local data.
+
+## An artist shows the biography or photos of another artist
+
+Music Assistant has mixed up your artist with another one. The biography, life dates and most photos come from the artist's MusicBrainz ID, so a wrong one shows another artist's details. This can happen when a streaming link is on the wrong artist's page on MusicBrainz, or when the artist has no link there and Music Assistant had to match it by name alone. The log can point to the link involved, with a line starting with `MusicBrainz relates` or `Artist "..." is not on MusicBrainz through`. For local files, check the MusicBrainz IDs in the file tags instead.
+
+To fix it for a streaming artist:
+
+1. Correct the links on MusicBrainz, see <a href="https://contributors.music-assistant.io/without-code/improve-musicbrainz-data/#move-a-link-to-the-right-artist" target="_blank" rel="noopener noreferrer">Move a link to the right artist</a> on the contributors site
+2. Wait until Music Assistant can see your edit, see <a href="https://contributors.music-assistant.io/without-code/improve-musicbrainz-data/#when-music-assistant-sees-your-edit" target="_blank" rel="noopener noreferrer">When Music Assistant sees your edit</a> on the contributors site
+3. Select **Refresh item** from the artist's ⋮ menu
+
+**Refresh item** checks the links of your artist that the stored MusicBrainz artist does not list. When MusicBrainz now places them on a different artist, Music Assistant moves your artist to it, drops the biography, photos and links of the old artist and removes the links to your other services that came from it. If the right artist is already in your library, the two are merged.
+
+> [!NOTE]
+> If you also have the other artist in your library, Music Assistant may have merged the two into one artist, and **Refresh item** then leaves it as it is. Fix the links on MusicBrainz first, then remove the artist from your library and let the next sync add both artists back. The favourites and play history of that artist are lost.
+
+Photos can also come from a music service the artist was matched to by name. If the artist page shows another service with the wrong artist, that match is the cause.
 
 ## Some of the playlists are missing
 
