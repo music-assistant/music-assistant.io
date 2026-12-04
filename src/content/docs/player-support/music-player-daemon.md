@@ -42,6 +42,6 @@ MPD players use the standard [Individual Player Settings](/settings/individual-p
 ## Known Issues / Notes
 
 - FLAC cannot be used here. MPD needs to look through the whole file before it will play FLAC, which it cannot do with a continuous stream
-- Flow mode is always on for MPD players and cannot be turned off. It is the only way Music Assistant can feed audio to MPD
+- MPD players always play the queue as one continuous stream, so **Continuous stream** is the only option of their [Playback method](/settings/individual-player/#playback-method). It is the only way Music Assistant can feed audio to MPD
 - Volume control only appears if a mixer has been set up in MPD. Without one, there is nothing for Music Assistant to control
 - MPD passes on whatever it is given without limiting the quality, so what you get depends on your sound hardware and on the playback quality chosen above. **Lossless, uncompressed** sounds best but uses far more of your network

@@ -165,7 +165,7 @@ With **Talk over the intro** on, a segment's break does not have to finish befor
 
 Music Assistant only does this when it knows where the singing starts. It takes that from the [Smart Fades](/audio-analysis/smart-fades/#how-analysis-runs) analysis of a song it has played before, or from the song's [synced lyrics](/metadata/lyrics/). Without either, or when the intro or the break is too short to fit, the break plays whole and the song starts after it, as usual.
 
-The host talks over the intro on players that play gapless, such as Sonos, and on players that stream in [flow mode](/settings/individual-player/#enable-queue-flow-mode). A show with such a segment switches any other player, such as a Chromecast, to flow mode while it is on air. The AI DJ on a queue leaves the player's settings alone, so on those players it only happens when they already stream in flow mode.
+The host talks over the intro on players that play gapless, such as Sonos, and on players that play a [continuous stream](/settings/individual-player/#playback-method). A show with such a segment switches any other player, such as a Chromecast, to a continuous stream while it is on air. The AI DJ on a queue leaves the player's settings alone, so on those players it only happens when their **Playback method** is already **Continuous stream**.
 
 While the host is talking over the intro, the [Audio Pipeline](/audiopipeline/) label on the player shows the transition as **Voice-over**.
 
@@ -274,7 +274,7 @@ Check the queue is actually playing. The DJ fills the gaps between tracks, so it
 
 ### The host never talks over the intro
 
-**Talk over the intro** is off by default, so check it is on for the segment. When it is, Music Assistant still plays the break whole when it does not know where the singing starts. That happens with a song it has not played before and that has no synced lyrics. It also plays the break whole when the intro or the break itself is too short. On a player that neither plays gapless nor streams in [flow mode](/settings/individual-player/#enable-queue-flow-mode), such as a Chromecast, the AI DJ on a queue plays the break whole. A show switches such a player to flow mode itself.
+**Talk over the intro** is off by default, so check it is on for the segment. When it is, Music Assistant still plays the break whole when it does not know where the singing starts. That happens with a song it has not played before and that has no synced lyrics. It also plays the break whole when the intro or the break itself is too short. On a player that neither plays gapless nor plays a [continuous stream](/settings/individual-player/#playback-method), such as a Chromecast, the AI DJ on a queue plays the break whole. A show switches such a player to a continuous stream itself.
 
 ### Weather segments are empty or skipped
 

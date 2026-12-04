@@ -71,12 +71,12 @@ The settings below appear under most protocols and mean the same thing wherever 
 
 Two things to know about them:
 
-- Apart from **Playback quality**, they are only visible when the `Show advanced settings` toggle is on
+- Apart from **Playback quality** and **Playback method**, they are only visible when the `Show advanced settings` toggle is on
 - Changing one reloads the player, so anything currently playing stops briefly
 
-Not every player shows every setting, and that is normal. A provider can set its own default, or hide a setting where it does not apply. Some also depend on what the player can do, so a player that always streams the queue in one go has no flow mode setting, and a player that reports its own capabilities has no **Sample rates supported by this player** setting. Where a player differs from the defaults below, its own page says so.
+Not every player shows every setting, and that is normal. A provider can set its own default, or hide a setting where it does not apply. Some also depend on what the player can do, so a player that always streams the queue in one go offers only **Continuous stream** as its **Playback method**, and a player that reports its own capabilities has no **Sample rates supported by this player** setting. Where a player differs from the defaults below, its own page says so.
 
-AirPlay, Sendspin and Snapcast do not stream over HTTP, so those players show only **Output channel mode** and **Playback quality** from this list. Sendspin players also have their own version of **Flow mode sample rate**, called **Sample rate selection**. The [Sendspin](/player-support/sendspin/#settings) and [Snapcast](/player-support/snapcast/#player) pages describe how **Playback quality** works there.
+AirPlay, Sendspin and Snapcast do not stream over HTTP, so those players show only **Output channel mode**, **Playback quality** and **Playback method** from this list. Sendspin players also have their own version of **Flow mode sample rate**, called **Sample rate selection**. The [Sendspin](/player-support/sendspin/#settings) and [Snapcast](/player-support/snapcast/#player) pages describe how **Playback quality** works there.
 
 #### Playback quality
 
@@ -122,37 +122,53 @@ Most players start on **Same as playback quality**; providers that start on **Lo
 
 #### Pausing and seeking on the player itself
 
-This is not a setting of its own. It follows from **Playback quality** and **Enable queue flow mode**, and applies to Sonos (S2), DLNA and Google Cast players.
+This is not a setting of its own. It follows from **Playback quality** and **Playback method**, and applies to Sonos (S2), DLNA and Google Cast players.
 
 Normally Music Assistant sends a track as a stream without a known length, which every player can play. A player cannot jump around in such a stream, so a seek made in the player's own app or on its display does nothing, and the player may not show how long the track is. Pausing, seeking and skipping from Music Assistant always work.
 
 With both of the following set, each track is sent as a file with a known length instead:
 
-- **Enable queue flow mode** is off
+- **Playback method** is **Track by track, queued on the player**
 - **Playback quality** is **Lossless, uncompressed** or **High quality, compressed**
 
 The player then shows the real length of the track, and you can pause, resume and seek on the player itself: in the Sonos app, on the progress bar of a Cast display, or with the app, remote or buttons of a DLNA player. Music Assistant follows what the player does.
 
-Sonos and Google Cast players start with both settings like this, and so do DLNA players that can be handed their next track ahead of time. A DLNA player that cannot always plays in flow mode.
+Sonos and Google Cast players start with both settings like this, and so do DLNA players that can be handed their next track ahead of time. A DLNA player that cannot always plays a continuous stream.
 
-**Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. So are radio stations, podcasts and audiobooks, a track played at another speed, and everything in flow mode. Google Cast players always use flow mode while crossfade is enabled.
+**Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. So are radio stations, podcasts and audiobooks, a track played at another speed, and everything in a continuous stream. Google Cast players always get a continuous stream while crossfade is enabled.
 
 A few things to know:
 
 - A pause made on the player counts as a pause in Music Assistant. Once it lasts longer than **Stop a paused player after (seconds)** in the [playback settings](/settings/playback/), 30 seconds by default, the queue is stopped. Press play in Music Assistant to carry on
 - A player that fails on a stream without a length may play fine this way. If a DLNA player stops, restarts or loops part way through a track, try it
 
-#### Enable queue flow mode
+#### Playback method
 
-Sends the whole queue to the player as one continuous stream, instead of one track at a time. Off by default on most players, though several providers turn it on because their devices work better that way; those pages say so.
+Decides how Music Assistant sends the songs in your queue to this player, either one at a time or joined together as one stream. You'll find it below the playback quality settings. Each player starts on the option that suits it best. Options your player can't use are greyed out, with a short note saying why
 
-Turn it on if the player leaves a gap between tracks, fails to transition to the next track, or cannot do gapless playback at all. Music Assistant also switches it on by itself when crossfade is in use *and* the player cannot do gapless playback on its own, since stitching those tracks together needs one continuous stream.
+<details>
+<summary>What each method does</summary>
 
-The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains how this differs from letting the player queue the next track itself.
+| Method | Behaviour |
+| --- | --- |
+| **Track by track, started by Music Assistant** | Music Assistant starts each track when the previous one has ended. There is a short silence between tracks and no crossfade. Each track plays in its own sample rate |
+| **Track by track, queued on the player** | The player gets its next track ahead of time and moves on by itself. The player shows each track and its progress. Gapless and crossfade where the player supports them |
+| **Continuous stream** | The whole queue as one stream, also known as flow mode. Gapless and crossfade on every player, and needed for the audio overlay. The player itself may not show which track plays |
+
+</details>
+
+Players that can be handed their next track, such as Sonos, Google Cast and Squeezelite, start on **Track by track, queued on the player** and can be set to **Continuous stream**. Players that cannot, such as AirPlay, Snapcast and Home Assistant players, always play a continuous stream, so **Continuous stream** is the only method they offer. A few players start on a different option, such as [Raumfeld](/player-support/raumfeld/) on Continuous stream and the [MSX bridge](/player-support/msx-bridge/) on Track by track, started by Music Assistant. Check the page for your player to see which option it starts on.
+
+Set it to **Continuous stream** if the player leaves a gap between tracks, fails to move on to the next track, or cannot do gapless playback at all. The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference in more detail.
+
+Sometimes Music Assistant uses a continuous stream even if you've picked something else. This happens when crossfade is on and the player can't play gapless by itself, which is the case for Google Cast. It also happens while an [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) is playing.
+Radio stations and other live streams ignore this setting and always play as their own stream.
+
+A [group player](/faq/groups/#group-players) doesn't have its own **Playback method**. It uses the setting of the speaker that leads the group. A [Universal Group](/faq/groups/#universal-groups) always plays a continuous stream.
 
 #### Flow mode sample rate
 
-Only applies when flow mode is on. A flow stream uses a single sample rate from start to finish, and this decides which one. `Smart` is the default and the right choice for almost everyone.
+Only applies to a continuous stream, so it is greyed out unless **Playback method** is **Continuous stream**. A continuous stream uses a single sample rate from start to finish, and this decides which one. `Smart` is the default and the right choice for almost everyone.
 
 <details>
 <summary>What each option does</summary>
@@ -169,16 +185,16 @@ Only applies when flow mode is on. A flow stream uses a single sample rate from 
 
 #### Try to inject metadata into stream (ICY)
 
-Only applies when flow mode is on. Puts the track title and artist into the audio stream itself so the player can display them, in the same way internet radio stations do. Disabled by default.
+Only applies to a continuous stream, so it is greyed out unless **Playback method** is **Continuous stream**. Puts the track title and artist into the audio stream itself so the player can display them, in the same way internet radio stations do. Disabled by default.
 
-Turn it on if your player shows nothing useful while flow mode is running. Start with Profile 1, and move to Profile 2 if you want album art as well. Not every player handles it correctly, so if playback becomes unreliable, step back down or turn it off again.
+Turn it on if your player shows nothing useful while it plays a continuous stream. Start with Profile 1, and move to Profile 2 if you want album art as well. Not every player handles it correctly, so if playback becomes unreliable, step back down or turn it off again.
 
 <details>
 <summary>What each option does</summary>
 
 | Option | Behaviour |
 | --- | --- |
-| **Disabled - do not send ICY metadata** *(default)* | No metadata is injected; the player will not show track info during flow mode |
+| **Disabled - do not send ICY metadata** *(default)* | No metadata is injected; the player will not show track info during a continuous stream |
 | **Profile 1 - basic info** | Title and artist only. Lightweight and widely compatible |
 | **Profile 2 - full info (including image)** | Also sends the album name and cover art. Richer, but some players mishandle it, so use Profile 1 if you see playback issues |
 

@@ -157,7 +157,7 @@ If your device still doesn't work and you think it should then review the full l
 
 ## The player plays, but not properly
 
-A player that is found and starts playing, but stutters, cuts out, leaves gaps between tracks or shows nothing on its display, can usually be fixed with one of the protocol settings. They all live on the **Output protocols** page of that player's settings and are only visible with the `Show advanced settings` toggle on. [Output Protocols](/settings/individual-player/#output-protocols) explains what each one does. The symptoms below say which one to reach for.
+A player that is found and starts playing, but stutters, cuts out, leaves gaps between tracks or shows nothing on its display, can usually be fixed with one of the protocol settings. They all live on the **Output protocols** page of that player's settings and most are only visible with the `Show advanced settings` toggle on. [Output Protocols](/settings/individual-player/#output-protocols) explains what each one does. The symptoms below say which one to reach for.
 
 The quickest route is the troubleshooter: pick **Troubleshoot** at the top of the player's settings, see [A player](#a-player). It suggests the setting for the most common problems and saves it for you. The symptoms below cover the same settings and a few more.
 
@@ -165,11 +165,11 @@ Change one thing at a time, and give it a track or two before deciding it did no
 
 **Stuttering or dropouts, mainly on Wi-Fi.** Most players get lossless audio by default, which is the most demanding thing you can put on a weak wireless link. Set **Playback quality** to **High quality, compressed**, which needs far less bandwidth. If a wired player on the same network is fine, the network is the cause rather than Music Assistant, so work through the [dropout checklist](/faq/networking/#checklist-my-players-drop-out-or-stop-after-a-while). Strong signal strength is not proof that the network is healthy. Where you have more than one access point, settings such as transmit power, band steering and channel width matter more than the signal bars, and the checklist covers them.
 
-**Pause or seek on the speaker itself does nothing.** On Sonos, DLNA and Google Cast players that needs flow mode off and **Playback quality** on **Lossless, uncompressed** or **High quality, compressed**, see [Pausing and seeking on the player itself](/settings/individual-player/#pausing-and-seeking-on-the-player-itself). From Music Assistant they always work.
+**Pause or seek on the speaker itself does nothing.** On Sonos, DLNA and Google Cast players that needs **Playback method** on **Track by track, queued on the player** and **Playback quality** on **Lossless, uncompressed** or **High quality, compressed**, see [Pausing and seeking on the player itself](/settings/individual-player/#pausing-and-seeking-on-the-player-itself). From Music Assistant they always work.
 
-**A gap between tracks, or playback stopping on the track transition.** Turn on **Enable queue flow mode**, which sends the whole queue as one continuous stream instead of one track at a time. The trade-off is that most players then stop showing track information. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference.
+**A gap between tracks, or playback stopping on the track transition.** Set **Playback method** to **Continuous stream**, which sends the whole queue as one stream instead of one track at a time. The trade-off is that most players then stop showing track information. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference.
 
-**The player shows no track name or artist.** This happens in flow mode, because the player receives one long stream rather than separate tracks. Set **Try to inject metadata into stream (ICY)** to Profile 1, or to Profile 2 if you want album art as well. Some players mishandle Profile 2, so step back down if playback becomes unreliable.
+**The player shows no track name or artist.** This happens with a continuous stream, because the player receives one long stream rather than separate tracks. Set **Try to inject metadata into stream (ICY)** to Profile 1, or to Profile 2 if you want album art as well. Some players mishandle Profile 2, so step back down if playback becomes unreliable.
 
 **Silence, or a refusal to play higher quality files.** Remove the higher rates from **Sample rates supported by this player**. The rates selected by default are deliberately safe on most players, and anything above them is there for you to try rather than promised to work.
 

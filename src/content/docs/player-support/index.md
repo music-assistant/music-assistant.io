@@ -28,7 +28,7 @@ If you know what you want to play on but not which player support drives it, sta
 A player stays in Music Assistant while its device is switched off or away, and shows as unavailable until it is back. Any player can be deleted from its ⋮ menu in **Settings → Players**, which can be useful to reset a problematic player's configuration. A deleted player that is still on the network comes back as a new player with its default settings. [Disabling and deleting players](/settings/individual-player/#disabling-and-deleting-players) has the details, including how to remove every player whose device is gone.
 
 > [!NOTE]
-> If any player is not transitioning between songs then check if the player has the option [QUEUE FLOW MODE](/faq/tech-info/#track-queueing). Try enabling it if it does.
+> If any player is not transitioning between songs then set its [Playback method](/settings/individual-player/#playback-method) to **Continuous stream**, if it is not on that already.
 
 ## Audio Quality
 

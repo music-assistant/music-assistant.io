@@ -45,9 +45,9 @@ Album loudness only ever comes from file tags or a music provider. MA's own meas
 
 ### More technical details
 
-All tracks are processed internally as raw pcm by Music Assistant. So everything that is played will be first decoded to raw pcm of 32 bits floating point in the sample rate of the origin (unless explicit resampling is enabled/needed, such as when flow mode is enabled), and the gain adjustment is done while extracting the raw source media so the pcm chunks passed into the streaming engine have the gain adjustment applied. In this way there should be enough headroom within the (final) 16 or 24 bits bit depth. If a playback target does not support bit depths higher than 16 bits, dithering will be applied to bring the signal down again to 16 bits without quality loss.
+All tracks are processed internally as raw pcm by Music Assistant. So everything that is played will be first decoded to raw pcm of 32 bits floating point in the sample rate of the origin (unless explicit resampling is enabled/needed, such as in a continuous stream), and the gain adjustment is done while extracting the raw source media so the pcm chunks passed into the streaming engine have the gain adjustment applied. In this way there should be enough headroom within the (final) 16 or 24 bits bit depth. If a playback target does not support bit depths higher than 16 bits, dithering will be applied to bring the signal down again to 16 bits without quality loss.
 
-All further processing in MA is done at PCM raw audio level, such as the DSP Settings - if "flow mode" is enabled crossfading is also done on the raw pcm chunks but that will resample all audio into one static sample rate and bit depth to create one "flow" of audio to send to the player.
+All further processing in MA is done at PCM raw audio level, such as the DSP Settings - in a continuous stream crossfading is also done on the raw pcm chunks but that will resample all audio into one static sample rate and bit depth to create one "flow" of audio to send to the player.
 
 The final part in the chain is that MA needs to send the audio to the player. How MA encodes the raw PCM is set per player by its [Playback quality](/settings/individual-player/#playback-quality): lossless as WAV or FLAC, or compressed as MP3 to save bandwidth. Radio stations and live sources each have a setting of their own next to it: [Playback quality for radio](/settings/individual-player/#playback-quality-for-radio) and [Playback quality for live sources](/settings/individual-player/#playback-quality-for-live-sources).
 
@@ -61,13 +61,16 @@ You can see which sources hold a given item, and how they are linked together, i
 
 ## Track Queueing
 
-MA has 2 ways of enqueuing tracks to players:
+MA has three ways of handing the tracks of a queue to a player, set per player with [Playback method](/settings/individual-player/#playback-method). A way the player cannot do is greyed out there.
 
-**NATIVE ENQUEUE SUPPORT**
-The player has native enqueue support so MA tells it what the next track will be right before the current one ends. This is a special feature that not all players support. Its supported (and by default enabled) for example on Squeezelite, Google Cast and Sonos players. Some DLNA players support it but others don't: MA uses it on the players that say they do, and starts the next track itself when such a player still stops at the end of a track. The benefit of this is full support gapless playback and, in the case of Squeezelite and Sonos, also crossfade. Full metadata will also be sent to the player which is currently playing.
+**Track by track, queued on the player**
+The player has native enqueue support so MA tells it what the next track will be right before the current one ends. This is a special feature that not all players support. Squeezelite, Google Cast and Sonos players, for example, support it and start on it. Some DLNA players support it but others don't: MA uses it on the players that say they do, and starts the next track itself when such a player still stops at the end of a track. The benefit is gapless playback where the player supports it and, on Squeezelite and Sonos, also crossfade. Full metadata will also be sent to the player which is currently playing.
 
-**FLOW MODE**
-As an alternative to native enqueuing, one stream of audio can be sent to the player and Music Assistant can stitch the songs together (with gapless or crossfade). This mode is used by default for AirPlay, Snapcast and any mediaplayers imported from Home Assistant, and flow mode will also be used by DLNA and Cast if crossfade gets enabled. The downside of this approach is that most players lose metadata display (on the speaker itself). Some DLNA players however support "ICY metadata" which is what MA will send to inform what is playing. 
+**Track by track, started by Music Assistant**
+MA starts each track when the previous one has ended. There is a short silence between tracks and no crossfade, and each track plays in its own sample rate. The [MSX bridge](/player-support/msx-bridge/) starts on this, which keeps the progress of each track on the TV.
+
+**Continuous stream**
+Also known as flow mode. As an alternative to native enqueuing, one stream of audio can be sent to the player and Music Assistant can stitch the songs together (with gapless or crossfade). This is the only way for players that cannot be handed their next track, such as AirPlay, Snapcast and any mediaplayers imported from Home Assistant, and MA also uses it by itself while crossfade is enabled on a player that cannot play gapless, such as Google Cast. The downside of this approach is that most players lose metadata display (on the speaker itself). Some DLNA players however support "ICY metadata" which is what MA will send to inform what is playing. 
 
 NOTE on player support: Always prefer a native Player provider within Music Assistant over a generic imported player from Home Assistant!
 The media players within Home Assistant are designed with automation of the player/music in mind, not to provide an optimal streaming experience itself.
