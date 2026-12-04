@@ -44,7 +44,8 @@ What the page lists depends on the selected player:
 When a speaker is grouped with another speaker, it plays whatever the group plays. Its own inputs aren't listed until it leaves the group.
 
 
-A user who may only use some players sees the live sources of those players, and the live sources that belong to no player.
+If a user only has access to some players, they see the live sources for those players, plus any live sources that don't belong to a player.
+
 
 ## Names
 
