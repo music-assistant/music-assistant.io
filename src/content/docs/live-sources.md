@@ -11,7 +11,7 @@ A live source is audio that comes into Music Assistant in real time from a devic
 - [Spotify Connect](/plugins/spotify-connect/) and the [AirPlay Receiver](/plugins/airplay-receiver/), which let the Spotify app or an Apple device play on your players
 - A stream from a PC, through the [VBAN Receiver](/plugins/vban-receiver/)
 
-Speakers can also have inputs of their own, such as the TV input and the line-in of a Sonos speaker. Music Assistant does not play those itself but switches the speaker to them. You find and start them in the same places as the live sources.
+Some speakers also have their own inputs, such as the TV input or line-in on a Sonos speaker. Music Assistant doesn't play these itself. It tells the speaker to switch to them. You'll find them in the same places as live sources.
 
 Radio stations are not live sources. They are items in your library, on the **Radio** page.
 
