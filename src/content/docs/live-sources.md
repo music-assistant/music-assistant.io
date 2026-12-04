@@ -62,7 +62,7 @@ Where the names come from:
 
 ## In Home Assistant
 
-A Music Assistant player in Home Assistant lists the same sources as **Select source** does for that player, with its own live sources and the inputs it can switch to among them. Home Assistant selects a source by its name, so an automation or script uses the name as that player shows it:
+In Home Assistant, a Music Assistant player lists the same sources you see under **Select source** in Music Assistant. Home Assistant picks a source by its name, so use the name exactly as that player shows it in your automations and scripts. Here's an example.:
 
 ```yaml
 action: media_player.select_source
