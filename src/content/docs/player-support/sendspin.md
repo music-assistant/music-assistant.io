@@ -76,7 +76,7 @@ A Sendspin device with a line-in or AUX connection, a turntable preamp, a microp
 
 ### Playing an Input
 
-Select the player, stereo pair or group where you want to hear the input, open **Browse** and then **Live sources**, and press **Play** on the input. A device that is also a player lists its own input among the sources of that player too.
+Select the player, stereo pair or group where you want to hear the input, open **Live sources** in the menu and select the input. It is also in the **Live sources** folder in **Browse**, see [Live Sources](/live-sources/). A device that is also a player lists its own input among the sources of that player too.
 
 Each input can play on only one target at a time. Starting the same input on another target moves it there. The inputs of different devices can play on different targets at the same time.
 
