@@ -37,7 +37,7 @@ Every user has a role, and the role controls what they can do. A new user gets t
 
 - <b>Administrator.</b> Has access to everything, including users, roles, every music source, the whole library, the server settings and system maintenance
 - <b>User.</b> Can browse and play, add and remove items in the library and favorites, and add music sources of their own. A user can also show dashboards, host a music quiz, and see the music source and server settings and the background tasks
-- <b>Guest.</b> Can browse and play only
+- <b>Guest.</b> Can browse the library and see what is playing, but cannot play music, control the players or change the queue. It is meant for temporary sessions: the guests of the [Party](/plugins/party/) and [Music Quiz](/plugins/music-quiz/) plugins, who can still do what their guest page offers, and [dashboards](/dashboards/) on a TV. For someone in your household, pick User or a [role of your own](#roles-of-your-own)
 - <b>Service.</b> The role of the [Home Assistant account](#the-home-assistant-account), which no other user is given
 
 Select a built-in role to see what it allows. Built-in roles cannot be changed.
@@ -52,7 +52,7 @@ Select **Create role** to make one. Give it a name, start from **Guest** or **Us
 - <b>Users.</b> See the other users, and show dashboards and host a music quiz
 - <b>Server.</b> See the server settings, and see the background tasks and their logs
 
-Browsing the library, playing music, controlling the players and the queue, seeing the music sources and seeing the player settings are always allowed, and are listed under **Always allowed**. Managing users, the whole library, every music source, the server settings and system maintenance stay with administrators, so you cannot hand those to a role of your own.
+Browsing the library, playing music, controlling the players and the queue, seeing the music sources and seeing the player settings are always allowed in a role of your own, also when it starts from Guest, and are listed under **Always allowed**. Managing users, the whole library, every music source, the server settings and system maintenance stay with administrators, so you cannot hand those to a role of your own.
 
 Some permissions need another one. Switching on **Add and manage their own music sources** also switches on **See the settings of the music sources** and holds it there.
 
