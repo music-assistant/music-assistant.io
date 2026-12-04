@@ -17,7 +17,8 @@ Radio stations are not live sources. They are items in your library, on the **Ra
 
 ## Finding and Starting a Live Source
 
-**Live sources** in the menu, below **Radio**, opens a page with what you can play live on the selected player: the live sources, and the inputs that player can switch to. Each row shows the name, with the player it belongs to, or where it comes from, on a second line.
+Open **Live sources** in the menu, just below **Radio**. It lists the live sources and inputs you can play on the selected player. Each row shows the source's name, and underneath it the player it belongs to or where it comes from.
+
 
 Select a row to play it on the selected player, or to switch that speaker to the input. The ⋮ menu of a row has **Play Now**, and for a user who may change settings also **Settings**, which opens the settings of the player the source belongs to, or those of the source itself.
 
