@@ -32,7 +32,7 @@ In addition to the [Player Support Settings](/settings/player-provider/) when se
 
 Samsung WAM players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols).
 
-WAM speakers always play the queue as one continuous stream, because they cannot queue the next track themselves, so **Continuous stream** is the only option of their [Playback method](/settings/individual-player/#playback-method). The stream starts at the first track's sample rate and only resamples later tracks upward, and there is no setting to change that. There is also no sample rates setting, as WAM speakers report their own support of 44.1kHz through to 192kHz at 16 or 24 bits.
+WAM speakers always play the queue as one continuous stream, because they cannot queue the next track themselves, so **Continuous stream** is the only option of their [Playback method](/settings/individual-player/#playback-method). The stream plays in the sample rate of its first track, and later tracks are converted to it. There is also no sample rates setting, as WAM speakers report their own support of 44.1kHz through to 192kHz at 16 or 24 bits.
 
 The metadata injection setting is set by Music Assistant and hidden, so it does not appear on WAM players.
 
