@@ -251,7 +251,7 @@ Artwork embedded in your audio files is supported and will be extracted. Artwork
     - Universal Tag Support: Music Assistant reads tags from all the common file formats
     - Your tags win: Embedded tags are treated as the definitive source for artist, album, and track names. External metadata providers (like MusicBrainz or Fanart.tv) are only used to supplement missing info, such as high-resolution artwork or artist bios
     - Cross-Platform Linking: MA uses identifier tags such as MusicBrainz IDs (MBID) and ISRC codes to seamlessly link local files with matching tracks on streaming services like Spotify or Tidal
-    - Recommended Tagger: For the best results in Music Assistant, it is strongly recommended to use <a href="https://picard.musicbrainz.org" target="_blank" rel="noopener noreferrer">MusicBrainz Picard</a> to ensure the files contain the specific IDs needed for library linking. Other programs such as <a href="https://www.mp3tag.de/en/" target="_blank" rel="noopener noreferrer">Mp3Tag</a> are often also based on the Musicbrainz catalog and can work as well provided they include the tags shown in the [Tags used by MA](#tags-used-by-ma) table. If Picard cannot find an album, see [Improve MusicBrainz Data](/help/musicbrainz/)
+    - Recommended Tagger: For the best results in Music Assistant, it is strongly recommended to use <a href="https://picard.musicbrainz.org" target="_blank" rel="noopener noreferrer">MusicBrainz Picard</a> to ensure the files contain the specific IDs needed for library linking. Other programs such as <a href="https://www.mp3tag.de/en/" target="_blank" rel="noopener noreferrer">Mp3Tag</a> are often also based on the Musicbrainz catalog and can work as well provided they include the tags shown in the [Tags used by MA](#tags-used-by-ma) table. If Picard cannot find an album, see <a href="https://contributors.music-assistant.io/without-code/improve-musicbrainz-data/" target="_blank" rel="noopener noreferrer">Improve MusicBrainz data</a> on the contributors site.
 
 - Fields with multiple values can be handled as follows:
     - For ID3v2.3 and MP4 tags, multiple items should be separated by a semi-colon (this is the only tag splitter supported). In Picard this is an option in OPTIONS >> TAGS >> ID3.
@@ -316,6 +316,7 @@ Whether or not MBIDs are present, the artist names themselves need to be encoded
 | MusicBrainz Artist ID<br />MusicBrainz Recording ID<br />MusicBrainz Release Artist ID<br />MusicBrainz Release Group ID<br />MusicBrainz Release ID<br />MusicBrainz Track ID | Strongly recommended | Required to link identical tracks across local providers. Eliminates same named tracks, artists or albums from being incorrectly linked together |
 | Release Type | Strongly recommended | Used as a filter and displayed in the UI |
 | Disc Number<br />Total Discs | Strongly recommended | Used in the UI |
+| Disc Subtitle | Optional | Shown next to the disc number in the album's track list |
 | Date | Recommended | Used as the album date and fallback for track date and used in the UI |
 | Original Release Date<br />Original Release Year | Recommended | Used as the track date and fallback for album date and used in the UI |
 | Record label<br />Release country<br />Release status | Optional | Can be used in future UI updates as sorting or search options |
@@ -407,6 +408,8 @@ The sheet requires:
 
 - `FILE` - can be omitted if the CUE Sheet shares the audio file's stem (e.g. `album.cue` alongside `album.flac`).
 
+Only CUE Sheets that describe a single audio file are supported. A CUE Sheet with more than one `FILE` line (for example one left behind by a rip to one file per track) is ignored, and its audio files are imported as regular tracks using their own tags.
+
 Everything else (album title, artist, year, genre, cover art, MBIDs) is inherited from the audio file's own tags.
 
 If the audio file also has no album/artist tags, the minimum grows to:
@@ -487,7 +490,7 @@ Track duration is computed from the next track's `INDEX 01` minus this track's `
 
 Tags on the referenced audio file supply everything that applies to the album as a whole, plus the technical format used for playback:
 
-- **Format** (shared by every CUE track) - sample rate, bit depth, channels, bit rate, container/codec, embedded cover art, disc number.
+- **Format** (shared by every CUE track) - sample rate, bit depth, channels, bit rate, container/codec, embedded cover art, disc number, disc subtitle.
 - **Album metadata** (used unless overridden by the CUE sheet) - album, albumsort, albumartist/albumartists, albumartistsort, musicbrainzalbumartistid, album_type, date/year, genre, barcode, musicbrainzalbumid, musicbrainzreleasegroupid.
 - **Loudness normalisation** - run a ReplayGain scanner against the audio file (e.g. `metaflac --add-replay-gain album.flac` or `rsgain easy album.flac`). Music Assistant reads `REPLAYGAIN_ALBUM_GAIN` from the audio file tags automatically; for a single-file CUE rip, file gain *is* album gain.
 
