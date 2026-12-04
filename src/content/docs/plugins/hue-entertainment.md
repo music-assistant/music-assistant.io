@@ -63,7 +63,7 @@ Zigbee2MQTT does not stream to Hue lamps on its own, so Music Assistant reaches 
 - Check the Zigbee2MQTT log: it shows `[hue-entertainment] listening on ws://0.0.0.0:9999`
 - Make sure Music Assistant can reach port `9999` on the machine that runs Zigbee2MQTT
 
-The extension only sends to Philips Hue (Signify) lamps, and only the light sync frames. To let only Music Assistant connect, put its IP address, or a subnet such as 192.168.1.0/24, in ALLOWED_CLIENTS at the top of the file. Other hosts are disconnected before anything they send is read, and the extension logs a warning while the list is empty.
+The extension only sends to Philips Hue (Signify) lamps, and only the light sync frames. To let only Music Assistant connect, put its IP address, or a subnet such as `192.168.1.0/24`, in `ALLOWED_CLIENTS` at the top of the file. Other hosts are disconnected before anything they send is read, and the extension logs a warning while the list is empty.
 
 Then:
 
