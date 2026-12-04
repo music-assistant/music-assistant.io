@@ -160,7 +160,7 @@ Set it to **Continuous stream** if the player leaves a gap between tracks, fails
 Sometimes Music Assistant uses a continuous stream even if you've picked something else. This happens when crossfade is on and the player can't play gapless by itself, which is the case for Google Cast. It also happens while an [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) is playing.
 Radio stations and other live streams ignore this setting and always play as their own stream.
 
-A [group player](/faq/groups/#group-players) has no **Playback method** of its own: it plays the way the speaker that leads it does. A [Universal Group](/faq/groups/#universal-groups) always plays a continuous stream.
+A [group player](/faq/groups/#group-players) doesn't have its own **Playback method**. It uses the setting of the speaker that leads the group. A [Universal Group](/faq/groups/#universal-groups) always plays a continuous stream.
 
 #### Flow mode sample rate
 
