@@ -20,6 +20,10 @@ A player stays in Music Assistant while its device is switched off or off the ne
 
 In **Settings → Players** an unavailable player has an hourglass ⧖ beside it. A player that can not play until you set something up says why, such as **Pairing required** or **Password required**, with a **Start setup** button that takes you through it. A player that can still play over another of its protocols stays available meanwhile, and the protocol that waits for setup shows as unavailable on the [Output protocols](#output-protocols) page.
 
+## Troubleshooting a player
+
+When a player stutters, pauses between tracks or plays out of sync, pick **Troubleshoot** at the top of its settings, or in its ⋮ menu. The [troubleshooter](/faq/troubleshooting/#a-player) asks what you notice, suggests the setting that helps and saves it for you. **Troubleshoot** at the top of **Settings → Players** starts by asking which player, and also helps when a player is not found.
+
 ## Disabling and deleting players
 
 The ⋮ menu of a player, in the players list or at the top right of its settings, has **Disable** and **Delete**.
