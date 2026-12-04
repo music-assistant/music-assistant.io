@@ -32,12 +32,12 @@ Each controller can be set up only once: adding a controller that is already con
 
 Each zone on the controller becomes its own player. AmpliPi zones use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols).
 
-AmpliPi zones always play the queue as one continuous stream, so there is no flow mode setting to change.
+AmpliPi zones always play the queue as one continuous stream, so **Continuous stream** is the only option of their [Playback method](/settings/individual-player/#playback-method).
 
 ## Known Issues / Notes
 
 - An AmpliPi controller has 4 audio sources shared across all of its zones (which can number 6 or more). This means a maximum of 4 independent streams (or groups) can play at the same time. If all sources are in use, additional playback will fail with an "All AmpliPi sources are currently in use" error
 - AmpliPi has no native pause for streamed audio, so pause is emulated by stopping the stream. On resume, Music Assistant continues from the saved position
-- AmpliPi does not report playback position and plays a single stream URL, so these players always use queue flow mode
+- AmpliPi does not report playback position and plays a single stream URL, so these players always play a continuous stream
 - Selecting one of the controller's own sources (a native stream or a physical RCA/Aux input) is routing only — the wired input or the owning app drives the audio, so Music Assistant does not provide transport controls for those sources
 - Announcement / text-to-speech playback to AmpliPi zones is not yet supported

@@ -53,7 +53,7 @@ From there it can be played directly on any player, just like a track.
 
 The audio overlay mixes a looping sound effect into the audio of a queue while the music keeps playing. It is enabled by an option in the settings of the Now Playing view. Pick the Rainy Mood rain sound as the overlay source for a queue and set the overlay volume (relative to the music) to taste. Changes take effect immediately. When the queue is playing, playback restarts from the current position so the change is heard right away instead of after the player's buffer has drained.
 
-Note that enabling the overlay forces the queue into flow mode, because the overlay has to keep playing across track boundaries.
+Note that the overlay needs **Continuous stream** as the [Playback method](/settings/individual-player/#playback-method) of the player, because the overlay has to keep playing across track boundaries.
 
 <img src="/assets/screenshots/audio-overlay.png" alt="Preview image" loading="lazy" />
 
@@ -62,6 +62,6 @@ Note that enabling the overlay forces the queue into flow mode, because the over
 - Support for Rainy Mood is still experimental, please <a href="https://contributors.music-assistant.io/without-code/report-a-bug/" target="_blank" rel="noopener noreferrer">report</a> if you experience any issues or unexpected behaviour
 - An internet connection to rainymood.com is required, the sound is not available offline
 - The rain sound cannot be favorited or added to a playlist
-- While the audio overlay is active, the queue always plays in flow mode. Players that rely on per-item playback features will behave accordingly
+- The audio overlay only works on a player set to a continuous stream, so the player's own app or screen may not show which song is playing
 - If the overlay source cannot be resolved or its stream fails, playback continues without the overlay rather than stopping the music
 - For locally generated noise and ocean wave loops, see [Ambient Sounds](/music-providers/ambient-sounds/)

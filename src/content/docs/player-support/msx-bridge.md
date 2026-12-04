@@ -61,7 +61,7 @@ In addition to the [Player Support Settings](/settings/player-provider/) when se
 MSX players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols). Two of those are worth knowing about on a TV:
 
 - <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Set per TV, and starts on **High quality, compressed** here. **Lossless, uncompressed** is not offered
-- <b>[Enable queue flow mode](/settings/individual-player/#enable-queue-flow-mode).</b> Turning this on stops the TV reporting track progress correctly, so leave it off unless you have a reason to change it
+- <b>[Playback method](/settings/individual-player/#playback-method).</b> Starts on **Track by track, started by Music Assistant**, which keeps the progress of each track on the TV. **Continuous stream** stops the TV reporting track progress correctly, so leave it unless you have a reason to change it
 
 ## How It Works
 

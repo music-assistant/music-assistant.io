@@ -57,7 +57,7 @@ From there a sound can be played directly on any player, just like a track.
 
 The audio overlay mixes a looping sound effect into the audio of a queue while the music keeps playing. It is enabled by an option in the settings of the Now Playing view. Pick one of the ambient sounds as the overlay source for a queue and set the overlay volume (relative to the music) to taste. Changes take effect immediately. When the queue is playing, playback restarts from the current position so the change is heard right away instead of after the player's buffer has drained.
 
-Note that enabling the overlay forces the queue into flow mode, because the overlay has to keep playing across track boundaries.
+Note that the overlay needs **Continuous stream** as the [Playback method](/settings/individual-player/#playback-method) of the player, because the overlay has to keep playing across track boundaries.
 
 <img src="/assets/screenshots/audio-overlay.png" alt="Preview image" loading="lazy" />
 
@@ -67,5 +67,5 @@ Note that enabling the overlay forces the queue into flow mode, because the over
 - The first time a sound is played it is rendered with ffmpeg, which can take a few seconds. The result is stored in Music Assistant's cache directory (a few MB per sound) and reused from then on, so subsequent plays start immediately
 - Removing the cache directory is harmless — the sounds are simply rendered again on next use
 - Ambient sounds cannot be favourited or added to a playlist
-- While the audio overlay is active, the queue always plays in flow mode. Players that rely on per-item playback features will behave accordingly
+- The audio overlay only works on a player set to a continuous stream, so the player's own app or screen may not show which song is playing
 - If the overlay source cannot be resolved or its stream fails, playback continues without the overlay rather than stopping the music
