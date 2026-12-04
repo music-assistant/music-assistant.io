@@ -52,7 +52,7 @@ A live source has a name that says what it is, such as Record player or Spotify 
 - **On the Live sources page and in search**, the name of the player is on the second line instead
 - **A live source that doesn’t belong to a player**, such as the VBAN Receiver, always shows just it’s name. So does a Sendspin device that only has an input and no speaker.
 
-The input that one speaker offers from another follows the same rule: Line-in on the speaker itself, Line-in (Den) on the others.
+The same goes for inputs one speaker offers from another. It shows as Line-in on its own speaker and, for example, Line-in (Den) everywhere else.
 
 Where the names come from:
 
