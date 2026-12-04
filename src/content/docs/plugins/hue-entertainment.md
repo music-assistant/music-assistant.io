@@ -8,10 +8,10 @@ pluginGroup: visuals
 
 This plugin makes your <a href="https://www.philips-hue.com/" target="_blank" rel="noopener noreferrer">Philips Hue</a> lights react to whatever is playing, changing colour in time with the music. The lights turn up in Music Assistant as if they were a speaker, and you group them with the player the music is coming from.
 
-It reaches the lights in one of two ways. Through a Hue bridge, where each entertainment area you have set up becomes a light player. Or without a Hue bridge, straight to Hue lamps connected to Home Assistant's <a href="https://www.home-assistant.io/integrations/zha/" target="_blank" rel="noopener noreferrer">Zigbee integration (ZHA)</a> running on Ziggurat, where the lamps you choose together become a light player.
+It reaches the lights in one of three ways. Through a Hue bridge, where each entertainment area you have set up becomes a light player. Or without a Hue bridge, straight to Hue lamps connected to Home Assistant's <a href="https://www.home-assistant.io/integrations/zha/" target="_blank" rel="noopener noreferrer">Zigbee integration (ZHA)</a> running on Ziggurat, or to Hue lamps paired with <a href="https://www.zigbee2mqtt.io/" target="_blank" rel="noopener noreferrer">Zigbee2MQTT</a>, where the lamps you choose together become a light player.
 
 > [!CAUTION]
-> This plugin is marked experimental. It has been tested on Hue Bridge V2, Hue Bridge Pro and Hue lamps in ZHA, but functionality may change and bugs may occur.
+> This plugin is marked experimental. It has been tested on Hue Bridge V2, Hue Bridge Pro, Hue lamps in ZHA and Hue lamps on Zigbee2MQTT with a Z-Stack coordinator, but functionality may change and bugs may occur.
 
 ## Features
 
@@ -21,13 +21,13 @@ It reaches the lights in one of two ways. Through a Hue bridge, where each enter
 - Hue bridges on your network are found on their own
 - More than one bridge is supported. Add the plugin again for each
 - Every entertainment area on a bridge becomes its own light player in Music Assistant
-- No Hue bridge needed for Hue lamps in ZHA. Add the plugin again for each set of lamps you want to sync separately, such as one per room
+- No Hue bridge needed for Hue lamps in ZHA or on Zigbee2MQTT. Add the plugin again for each set of lamps you want to sync separately, such as one per room
 
 ## Configuration
 
 - The lights can only follow a [Sendspin](/player-support/sendspin/) player, so you need at least one of those. Sendspin is built into Music Assistant, and the web player in your browser is one
 - In Music Assistant, go to **Settings → Plugins → Add a plugin** and select **Hue Lights Sync**
-- Choose where your Hue lights are connected: **Hue Bridge**, or **ZHA via Ziggurat (experimental)**, then follow the steps for that choice below
+- Choose where your Hue lights are connected: **Hue Bridge**, **ZHA via Ziggurat (experimental)** or **Zigbee2MQTT (experimental)**, then follow the steps for that choice below
 - Join a Hue light player to any active Sendspin player or group and the lights will start reacting to the music
 
 ### With a Hue bridge
@@ -54,6 +54,26 @@ Then:
 - Music Assistant checks the lamps, and they appear together as one light player
 - A gradient lamp, such as a Signe or a gradient lightstrip, shows up to three colours at once
 
+### With Zigbee2MQTT
+
+Zigbee2MQTT does not stream to Hue lamps on its own, so Music Assistant reaches them through a small Zigbee2MQTT extension that ships with the plugin. Before you start:
+
+- Get `hue-entertainment-bridge.mjs` from the plugin's folder in the Music Assistant server repository, under <a href="https://github.com/music-assistant/server/tree/dev/music_assistant/providers/hue_entertainment/zigbee2mqtt_extension" target="_blank" rel="noopener noreferrer">`zigbee2mqtt_extension`</a>
+- Copy it to the `external_extensions` folder in Zigbee2MQTT's data folder (create the folder if it is missing), then restart Zigbee2MQTT. You can also paste it as a new external extension from the Zigbee2MQTT frontend
+- Check the Zigbee2MQTT log: it shows `[hue-entertainment] listening on ws://0.0.0.0:9999`
+- Make sure Music Assistant can reach port `9999` on the machine that runs Zigbee2MQTT
+
+The extension only sends to Philips Hue (Signify) lamps, and only the light sync frames. To let only Music Assistant connect, put its IP address in `ALLOWED_CLIENTS` at the top of the file.
+
+Then:
+
+- Enter the address of the machine that runs Zigbee2MQTT, for example `192.168.1.37`. The port `9999` is added for you
+- Tick the lamps to sync. Only the Hue lamps that support light sync are listed. As with ZHA, choose lamps within radio range of each other, such as the lamps in one room
+- Give the light player a name, or leave it empty to name it after the lamps
+- Music Assistant checks the lamps, and they appear together as one light player
+
+The extension has been tested with a Z-Stack coordinator, such as the Sonoff ZBDongle-P. Other coordinators go through a path that has not been tested yet.
+
 ### Settings
 
 - <b>Brightness.</b> Overall light brightness (0-100). Default `100`.
@@ -73,6 +93,7 @@ Then:
 - Beat effects use the track's beat analysis from the [Smart Fades](/audio-analysis/smart-fades) provider when available, otherwise the lights fall back to peak and onset detection. Beats may be unavailable when the analysis hasn't been computed yet, or on lower-powered devices that can't compute beats in time
 - Entertainment areas are discovered when the plugin (re)loads, so adding a new entertainment area in the Hue app requires reloading the plugin before it will appear as an MA player
 - The Hue bridge only allows one entertainment area to stream at a time, so only one Hue light player per bridge can be active at any given moment
-- With ZHA, one Hue light player syncs at a time. Starting music on a second one moves the sync to it, and the first stops syncing until its own music is stopped and started again
-- With ZHA, a lamp follows one light sync at a time. While another app syncs one of the chosen lamps, the light player waits until the lamp is free, then starts on its own
-- With ZHA, the lamps go back to how they were when the music stops
+- With ZHA or Zigbee2MQTT, one Hue light player syncs at a time. Starting music on a second one moves the sync to it, and the first stops syncing until its own music is stopped and started again
+- With ZHA or Zigbee2MQTT, a lamp follows one light sync at a time. While another app syncs one of the chosen lamps, the light player waits until the lamp is free, then starts on its own
+- With ZHA or Zigbee2MQTT, the lamps go back to how they were when the music stops
+- With Zigbee2MQTT, the light sync adds traffic to the Zigbee network while music plays. If other Zigbee devices respond slowly during a sync, sync fewer lamps or lamps closer to the coordinator
