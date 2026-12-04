@@ -36,7 +36,15 @@ If an announcement is sent to a single player that supports native announcements
 
 Native announcement support usually means that the player can "overlay" the announcement on top of any music that is playing. It will "duck" the volume of the music (or silence it completely), play the announcement with a volume boost and then revert the music volume. Music keeps playing and the entire announcement will be handled by the player itself.
 
-Player types that support native announcements include Sonos S2 speakers, AirPlay speakers (also with **Sendspin (over AirPlay)** as their preferred output protocol) and ESPHome-based Sendspin devices. ESPHome-based Sendspin devices must also be added to Home Assistant, and Music Assistant must be connected to Home Assistant.
+Player types that support native announcements include Sonos S2 speakers, AirPlay speakers (also with **Sendspin (over AirPlay)** as their preferred output protocol) and Sendspin speakers.
+
+### Sendspin Speakers
+
+If a [Sendspin](/player-support/sendspin/) speaker is playing music when an announcement comes in, the music is turned down, the announcement plays over the top at the [announcement volume](/settings/individual-player/#announcements-configuration), and then the music comes back up. If you send an announcement to a group player of Sendspin speakers, it plays on all of them at the same time. This works on every Sendspin speaker, including the Home Assistant Voice PE and other speakers built with ESPHome.
+
+If a Sendspin speaker isn't playing anything, the announcement plays the usual way, as described in [MA Player Support](#ma-player-support). In two other cases the music stops for the announcement and then starts again. The first is when you send an announcement to just one speaker while it's playing as part of a group. The second is when the speaker can't take the announcement at that moment.
+
+ESPHome speakers on a version before 2026.12, the Music Assistant mobile app before version 0.18.0 and the desktop app can skip a moment of music, less than a second, when the announcement starts.
 
 ## MA Player Support
 
