@@ -33,7 +33,7 @@ Home Assistant Media Players use the standard [Individual Player Settings](/sett
 
 - <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Starts on **High quality, compressed** here, as it has the broadest compatibility across Home Assistant player integrations
 
-HA media players always play the queue as one continuous stream rather than individual tracks, which avoids gaps between tracks. The wide variation in HA player capabilities makes it the most reliable way to play, so **Continuous stream** is the only option of their [Playback method](/settings/individual-player/#playback-method).
+Home Assistant media players use **Continuous stream** as their [Playback method](/settings/individual-player/#playback-method) by default. This plays the queue as one long stream, so there are no gaps between songs. Home Assistant players vary a lot in what they can do, and this is the option that works on the most of them. You can change it to **Track by track, started by Music Assistant**.
 
 ### ESPHome Media Players
 

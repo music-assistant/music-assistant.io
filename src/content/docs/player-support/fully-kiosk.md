@@ -38,5 +38,5 @@ In addition to the [Individual Player Settings](/settings/individual-player/) an
 - A <a href="https://www.fully-kiosk.com/#pricing" target="_blank" rel="noopener noreferrer">paid license</a> for Fully Kiosk is required
 - These players are never found automatically, so each tablet has to be added by hand with its IP address and Fully Kiosk password
 - Once added the device name can be changed, if required, in the specific player configuration
-- Fully Kiosk players always stream the queue as one [continuous stream](/faq/tech-info/#track-queueing), so **Continuous stream** is the only option of their [Playback method](/settings/individual-player/#playback-method). Crossfade works as a result, but the device may not show track metadata and its physical buttons may not respond
+- Fully Kiosk players use **Continuous stream** as their [Playback method](/settings/individual-player/#playback-method) by default. You can change it to **Track by track, started by Music Assistant**. With a [continuous stream](/faq/tech-info/#track-queueing) crossfade works, but the device may not show what's playing and its buttons may not work
 - This player can be grouped via a [Universal Group](/faq/groups/#universal-groups) but perfect sync is not possible.

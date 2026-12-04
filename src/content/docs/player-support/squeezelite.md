@@ -40,7 +40,7 @@ In addition to the [Individual Player Settings](/settings/individual-player/) an
 - <b>Visualization type.</b> The visualisation shown on the display during playback. It only becomes available once display support is enabled
 - <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Starts on **Lossless, uncompressed** for Squeezelite
 - <b>[Playback quality for live sources](/settings/individual-player/#playback-quality-for-live-sources).</b> Starts on **Lossless, uncompressed** for Squeezelite. If the player cannot play continuous WAV streams, pick another level
-- <b>Allow crossfades between tracks of different sample rates.</b> Only enable this if the player supports it. It applies while the player plays track by track, so it is greyed out while **Playback method** is **Continuous stream**
+- <b>Allow crossfades between tracks of different sample rates.</b> Only enable this if the player supports it. It applies while **Playback method** is **Track by track, queued on the player**, so it is greyed out on the other methods
 
 There is no sample rates setting for Squeezelite players, as each one reports the highest rate it can take and Music Assistant works from that.
 

@@ -128,12 +128,12 @@ Normally Music Assistant sends a track as a stream without a known length, which
 
 With both of the following set, each track is sent as a file with a known length instead:
 
-- **Playback method** is **Track by track, queued on the player**
+- **Playback method** is anything except **Continuous stream**
 - **Playback quality** is **Lossless, uncompressed** or **High quality, compressed**
 
 The player then shows the real length of the track, and you can pause, resume and seek on the player itself: in the Sonos app, on the progress bar of a Cast display, or with the app, remote or buttons of a DLNA player. Music Assistant follows what the player does.
 
-Sonos and Google Cast players start with both settings like this, and so do DLNA players that can be handed their next track ahead of time. A DLNA player that cannot always plays a continuous stream.
+Sonos and Google Cast players are set up like this by default, and so are DLNA players that can queue up the next song themselves. Other DLNA players use **Continuous stream** by default.
 
 **Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. So are radio stations, podcasts and audiobooks, a track played at another speed, and everything in a continuous stream.
 
@@ -151,13 +151,22 @@ Decides how Music Assistant sends the songs in your queue to this player, either
 
 | Method | Behaviour |
 | --- | --- |
-| **Track by track, started by Music Assistant** | Music Assistant starts each track when the previous one has ended. There is a short silence between tracks and no crossfade. Each track plays in its own sample rate |
+| **Track by track, started by Music Assistant** | Music Assistant starts each song when the last one ends. There's a pause between songs and no crossfade. Each song plays at its own sample rate |
 | **Track by track, queued on the player** | The player gets its next track ahead of time and moves on by itself. The player shows each track and its progress. Gapless and crossfade where the player supports them |
 | **Continuous stream** | Music Assistant joins the whole queue into one long stream. This is also known as flow mode. Every song plays at the sample rate of the first song. Gapless playback and crossfade work on every player |
 
 </details>
 
-Players that can be handed their next track, such as Sonos, Google Cast and Squeezelite, start on **Track by track, queued on the player** and can be set to **Continuous stream**. Most players that cannot, such as AirPlay, Snapcast and Home Assistant players, always play a continuous stream, so **Continuous stream** is the only method they offer. A few players start on a different option, such as [Raumfeld](/player-support/raumfeld/) on **Continuous stream** and the [MSX bridge](/player-support/msx-bridge/) on **Track by track, started by Music Assistant**. [MPD](/player-support/music-player-daemon/) players start on **Continuous stream** and can be set to **Track by track, started by Music Assistant**. Check the page for your player to see which option it starts on.
+Each player uses the option that suits it best by default:
+
+- Players that can queue up the next song themselves, such as Sonos, Google Cast and Squeezelite, use **Track by track, queued on the player**.
+- Most players that can't, such as Home Assistant players, use **Continuous stream**.
+- A few players use something else, such as [Raumfeld](/player-support/raumfeld/) on **Continuous stream** and the [MSX bridge](/player-support/msx-bridge/) on **Track by track, started by Music Assistant**. Check the page for your player to see which option it uses.
+
+Most players can also be set to **Track by track, started by Music Assistant**. Two kinds of player can't use it:
+
+- Players that always play everything as one long stream, such as AirPlay and Snapcast, have **Continuous stream** as their only option.
+- Sonos (S2) speakers always move on to the next song by themselves.
 
 Set it to **Continuous stream** if the player leaves a gap between tracks, fails to move on to the next track, or cannot do gapless playback at all. The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference in more detail.
 
