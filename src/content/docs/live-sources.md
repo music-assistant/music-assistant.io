@@ -36,7 +36,7 @@ You can also start a live source from:
 
 What the page lists depends on the selected player:
 
-- **The input of a device and a stream from a PC** play on any player, stereo pair or group, so every player lists them. Each plays in one place at a time: starting it on another player moves it there
+- **The input of a device and a stream from a PC** play on any player, stereo pair or group, so every player lists them. Each one can only play in one place at a time. If you start it on another player, it moves there.
 - **Spotify Connect and the AirPlay Receiver** are turned on per player, in the player's [Audio Sources](/settings/individual-player/#audio-sources) settings or in their own. Each plays on its own player, and only that player lists it. The AirPlay Receiver is started from the Apple device, and is listed only while that device plays to it
 - **The inputs of a speaker**, such as TV and Line-in, are listed on that speaker. Some systems also let a speaker play the input of another one: a Sonos (S2) speaker lists the line-in of your other Sonos speakers while something is connected to that line-in, and a HEOS device lists the inputs of your other HEOS devices. A TV input stays with its own speaker
 
