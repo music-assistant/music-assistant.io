@@ -165,7 +165,7 @@ With **Talk over the intro** on, a segment's break does not have to finish befor
 
 Music Assistant only does this when it knows where the singing starts. It takes that from the [Smart Fades](/audio-analysis/smart-fades/#how-analysis-runs) analysis of a song it has played before, or from the song's [synced lyrics](/metadata/lyrics/). Without either, or when the intro or the break is too short to fit, the break plays whole and the song starts after it, as usual.
 
-The host talks over the intro on players that play gapless and get their next track ahead of time, such as Sonos, and on players that play a [continuous stream](/settings/individual-player/#playback-method). On any other player, such as a Chromecast, a show plays the break whole and the song starts after it. Set the **Playback method** of that player to **Continuous stream** to have the host talk over the intro there. The AI DJ on a queue cannot be switched on for such a player with a host that talks over the intro: a message names the setting to change.
+The host talks over the start of the song on players that queue up the next song themselves and play songs back to back with no gap, such as Sonos. They also do it on players set to [Continuous stream](/settings/individual-player/#playback-method). On other players, such as Chromecast, the host finishes talking before the song starts. To have the host talk over the song there, set the player's **Playback method** to **Continuous stream**. If you try to turn on an AI DJ that talks over the song on one of those players, a message tells you which setting to change.
 
 While the host is talking over the intro, the [Audio Pipeline](/audiopipeline/) label on the player shows the transition as **Voice-over**.
 
@@ -274,7 +274,11 @@ Check the queue is actually playing. The DJ fills the gaps between tracks, so it
 
 ### The host never talks over the intro
 
-**Talk over the intro** is off by default, so check it is on for the segment. When it is, Music Assistant still plays the break whole when it does not know where the singing starts. That happens with a song it has not played before and that has no synced lyrics. It also plays the break whole when the intro or the break itself is too short. On a player that neither plays gapless with its next track handed over ahead of time nor plays a [continuous stream](/settings/individual-player/#playback-method), such as a Chromecast, the break always plays whole. Set the **Playback method** of that player to **Continuous stream** to change that.
+**Talk over the intro** is off by default, so check it's turned on for the segment. Even when it's on, the host finishes talking before the song starts if:
+
+- Music Assistant doesn't know where the singing starts, which happens with a song it hasn't played before and that has no synced lyrics
+- the song's intro or the host's break is too short
+- the player can't play songs back to back with no gap and isn't set to [Continuous stream](/settings/individual-player/#playback-method), such as Chromecast. Set its **Playback method** to **Continuous stream** to fix that
 
 ### Weather segments are empty or skipped
 

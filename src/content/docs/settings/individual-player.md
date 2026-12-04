@@ -20,6 +20,10 @@ A player stays in Music Assistant while its device is switched off or off the ne
 
 In **Settings → Players** an unavailable player has an hourglass ⧖ beside it. A player that can not play until you set something up says why, such as **Pairing required** or **Password required**, with a **Start setup** button that takes you through it. A player that can still play over another of its protocols stays available meanwhile, and the protocol that waits for setup shows as unavailable on the [Output protocols](#output-protocols) page.
 
+## Troubleshooting a player
+
+When a player stutters, pauses between tracks or plays out of sync, pick **Troubleshoot** at the top of its settings, or in its ⋮ menu. The [troubleshooter](/faq/troubleshooting/#a-player) asks what you notice, suggests the setting that helps and saves it for you. **Troubleshoot** at the top of **Settings → Players** starts by asking which player, and also helps when a player is not found.
+
 ## Disabling and deleting players
 
 The ⋮ menu of a player, in the players list or at the top right of its settings, has **Disable** and **Delete**.
@@ -124,12 +128,12 @@ Normally Music Assistant sends a track as a stream without a known length, which
 
 With both of the following set, each track is sent as a file with a known length instead:
 
-- **Playback method** is not **Continuous stream**
+- **Playback method** is anything except **Continuous stream**
 - **Playback quality** is **Lossless, uncompressed** or **High quality, compressed**
 
 The player then shows the real length of the track, and you can pause, resume and seek on the player itself: in the Sonos app, on the progress bar of a Cast display, or with the app, remote or buttons of a DLNA player. Music Assistant follows what the player does.
 
-Sonos and Google Cast players start with both settings like this, and so do DLNA players that can be handed their next track ahead of time. A DLNA player that cannot starts on **Continuous stream**.
+Sonos and Google Cast players are set up like this by default, and so are DLNA players that can queue up the next song themselves. Other DLNA players use **Continuous stream** by default.
 
 **Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. So are radio stations, podcasts and audiobooks, a track played at another speed, and everything in a continuous stream.
 
@@ -140,30 +144,44 @@ A few things to know:
 
 #### Playback method
 
-How Music Assistant hands the tracks of a queue to this player. It is shown below the playback quality settings. Each kind of player starts on the method that works best for it, and a method the player cannot do is greyed out with the reason, such as *This player cannot be handed its next track.*
+Decides how Music Assistant sends the songs in your queue to this player, either one at a time or joined together as one stream. You'll find it below the playback quality settings. Each player starts on the option that suits it best. Options your player can't use are greyed out, with a short note saying why
 
 <details>
 <summary>What each method does</summary>
 
 | Method | Behaviour |
 | --- | --- |
-| **Track by track, started by Music Assistant** | Music Assistant starts each track when the previous one has ended. There is a silence between tracks and no crossfade. Each track plays in its own sample rate |
+| **Track by track, started by Music Assistant** | Music Assistant starts each song when the last one ends. There's a pause between songs and no crossfade. Each song plays at its own sample rate |
 | **Track by track, queued on the player** | The player gets its next track ahead of time and moves on by itself. The player shows each track and its progress. Gapless and crossfade where the player supports them |
-| **Continuous stream** | The whole queue as one stream, also known as flow mode, in the sample rate of its first track. Gapless and crossfade on every player, and needed for the audio overlay. The player itself may not show which track plays |
+| **Continuous stream** | Music Assistant joins the whole queue into one long stream. This is also known as flow mode. Every song plays at the sample rate of the first song. Gapless playback and crossfade work on every player |
 
 </details>
 
-Players that can be handed their next track, such as Sonos, Google Cast and Squeezelite, start on **Track by track, queued on the player**, and most players that cannot, such as Home Assistant players, start on **Continuous stream**. A few start on another method, and their own pages say so, such as [Raumfeld](/player-support/raumfeld/) on **Continuous stream** and the [MSX bridge](/player-support/msx-bridge/) on **Track by track, started by Music Assistant**.
+Each player uses the option that suits it best by default:
 
-Most players can also be set to **Track by track, started by Music Assistant**. It is greyed out on a player that gets one stream carrying every track, such as AirPlay and Snapcast, which offer only **Continuous stream**, and on Sonos (S2) speakers, which move on to their next tracks by themselves.
+- Players that can queue up the next song themselves, such as Sonos, Google Cast and Squeezelite, use **Track by track, queued on the player**.
+- Most players that can't, such as Home Assistant players, use **Continuous stream**.
+- A few players use something else, such as [Raumfeld](/player-support/raumfeld/) on **Continuous stream** and the [MSX bridge](/player-support/msx-bridge/) on **Track by track, started by Music Assistant**. Check the page for your player to see which option it uses.
+
+Most players can also be set to **Track by track, started by Music Assistant**. Two kinds of player can't use it:
+
+- AirPlay and Snapcast players always play everything as one long stream, so **Continuous stream** is their only option.
+- Sonos (S2) speakers always move on to the next song by themselves.
 
 Set it to **Continuous stream** if the player leaves a gap between tracks, fails to move on to the next track, or cannot do gapless playback at all. The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference in more detail.
 
-A continuous stream plays in the sample rate of its first track, or the closest rate the player supports, and later tracks are converted to it. Pick one of the track by track methods to play every track in its own sample rate.
+With a continuous stream, every song plays at the same sample rate as the first song, or the closest one the player supports. Later songs are converted to match. If you want each song to play at its own sample rate, choose one of the Track by track options.
 
-Crossfade and the [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) follow this setting. Crossfade plays with **Continuous stream**, and with **Track by track, queued on the player** on a player that plays gapless by itself, such as Sonos or Squeezelite. A player that does not, such as Google Cast, plays its tracks without crossfade until it is set to **Continuous stream**. The audio overlay needs **Continuous stream** on every player. Where the playback method cannot crossfade, the crossfade button of the [Now Playing view](/ui/#now-playing-view) is greyed out with the reason. Switching the overlay on where the playback method cannot play it shows a message that names this setting. Radio stations and live sources always play as a stream of their own, whatever this setting says.
+This setting also decides whether crossfade and the [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) work:
 
-A [group player](/faq/groups/#group-players) has no **Playback method** of its own: it plays the way the speaker that leads it does. A [Universal Group](/faq/groups/#universal-groups) always plays a continuous stream.
+- Crossfade always works with **Continuous stream**. It also works with **Track by track, queued on the player**, but only on players that can play gapless by themselves, such as Sonos and Squeezelite. Other players, such as Google Cast, need **Continuous stream** to crossfade.
+- The audio overlay only works with **Continuous stream**, on every player.
+
+If this setting doesn't allow crossfade, the crossfade button in the [Now Playing view](/ui/#now-playing-view) is greyed out. Hover over it, or tap it, to see why. If you turn on the audio overlay and this setting doesn't allow it, you'll see a message telling you what to change. Players that already crossfaded or used the overlay before the update were switched to **Continuous stream** for you, so they keep playing the same way.
+
+Radio stations and other live streams ignore this setting and always play as their own stream.
+
+A [group player](/faq/groups/#group-players) doesn't have its own **Playback method**. It uses the setting of the speaker that leads the group. A [Universal Group](/faq/groups/#universal-groups) always plays a continuous stream.
 
 #### Try to inject metadata into stream (ICY)
 

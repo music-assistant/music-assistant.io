@@ -23,7 +23,7 @@ The plugin can run on two different playback engines. You choose one while addin
 
 - Any MA player can be exposed as a Spotify Connect device, including groups
 - Every connected player appears as its own device in the Spotify app, named after the player
-- Playback can also be started from Music Assistant itself (from the player's source menu, or by browsing to `Live Inputs`), which resumes your last Spotify session on the device
+- Playback can also be started from Music Assistant itself (from the player's source menu, or from [Live sources](/live-sources/) in the menu), which resumes your last Spotify session on the device
 - Stopping playback in Music Assistant releases the device in the Spotify app; moving playback to another device in the Spotify app stops the MA player
 - Crossfade and loudness normalization are configurable in the plugin settings
 - With the Soloist engine you can choose how volume behaves: `Player volume only` (default, the audio always arrives untouched) or syncing the Spotify app's volume slider with the player volume

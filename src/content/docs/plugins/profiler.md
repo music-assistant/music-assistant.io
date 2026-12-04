@@ -30,6 +30,8 @@ The Profiler plugin records what the Music Assistant server is actually doing â€
 
 Every report is also written to the `profiler` folder inside the server data directory as `report.json` and `report.md`, so you can collect it from there instead.
 
+<a href="https://contributors.music-assistant.io/without-code/report-a-bug/" target="_blank" rel="noopener noreferrer">Report a bug well</a> on the contributors site shows where to send the report and what else it needs.
+
 ## Settings
 
 The plugin is single-instance and works out of the box; the defaults suit most cases.

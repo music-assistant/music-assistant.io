@@ -4,7 +4,9 @@ title: "API"
 
 # API <img src="/assets/icons/api-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant provides a powerful API to control your music library, manage players, and stream audio. Whether you're building a custom interface, integrating with home automation, or creating a music app, the API gives you complete control.
+Music Assistant has an API to control your library, your players and their queues. The examples on this page work from a terminal with `curl`, or from Home Assistant automations with `rest_command`.
+
+Building a client, a dashboard or an integration of your own? <a href="https://contributors.music-assistant.io/api/" target="_blank" rel="noopener noreferrer">Build on the API</a> on the contributors site explains how to connect, sign in and keep up with changes to the API.
 
 The API documentation is automatically generated and available at http://YOUR_MA_SERVER_IP:8095/api-docs
 

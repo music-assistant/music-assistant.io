@@ -29,7 +29,7 @@ In addition to the [Player Support Settings](/settings/player-provider/) when se
 
 HEOS players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols). [Playback quality](/settings/individual-player/#playback-quality) starts on **Lossless, uncompressed** for HEOS.
 
-HEOS players start on **Continuous stream** as their [Playback method](/settings/individual-player/#playback-method), and can be set to **Track by track, started by Music Assistant**. There is no sample rates setting because HEOS players report their own capability. First generation HEOS hardware is limited to 48kHz / 16 bits, while HS2 and newer models handle up to 192kHz / 24 bits.
+HEOS players use **Continuous stream** as their [Playback method](/settings/individual-player/#playback-method) by default. You can change it to **Track by track, started by Music Assistant**. There's no sample rates setting, because HEOS players tell Music Assistant what they support. First generation HEOS players go up to 48kHz / 16 bits. HS2 and newer models go up to 192kHz / 24 bits.
 
 ## Known Issues / Notes
 
