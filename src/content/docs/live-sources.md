@@ -56,7 +56,7 @@ The same goes for inputs one speaker offers from another. It shows as Line-in on
 
 Where the names come from:
 
-- **The input of a Sendspin device** is called Line-in until you name it with **Name of the input** in the settings of its player, see [Sendspin settings](/player-support/sendspin/#settings). A device that is only an input is named by its player
+- **The input of a Sendspin device** is called Line-in until you name it with **Name of the input** in the settings of its player, see [Sendspin settings](/player-support/sendspin/#settings). A Sendspin device that only has an input takes the name of its player.
 - **Spotify Connect, the AirPlay Receiver and the VBAN Receiver** have the name of the source under **Settings → Music**, where the pencil next to its name sets a name of your own
 - **The inputs of a speaker** keep the names the speaker gives them
 
