@@ -40,7 +40,7 @@ Roku players use the standard [Individual Player Settings](/settings/individual-
 ## Known Issues / Notes
 
 - Physical buttons for skipping do not work
-- Roku's do not support crossfading or gapless playback of audio themselves. While crossfade is enabled, Music Assistant sends a Roku the queue as one continuous stream by itself. If full gapless support IS DESIRED, set [Playback method](/settings/individual-player/#playback-method) to **Continuous stream** in the player's settings. A continuous stream may solve playback issues too, however the displayed time remaining will be lost
+- Roku's do not support crossfading or gapless playback of audio themselves. To use crossfade or gapless playback on a Roku, set [Playback method](/settings/individual-player/#playback-method) to **Continuous stream** in the player's settings. A continuous stream may solve playback issues too, however the displayed time remaining will be lost
 
 
 ## Not Yet Supported
