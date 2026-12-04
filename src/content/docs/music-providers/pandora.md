@@ -20,7 +20,7 @@ Pandora is officially available in the United States only. This source brings th
 |:-----------------------|:---------------------:|
 | Subscription FREE | Yes |
 | Self-Hosted Local Media | No |
-| Media Types Supported | Radio, and Albums and Tracks with on-demand playback |
+| Media Types Supported | Radio, Albums, Tracks |
 | [Recommendations](/ui/#view---discover) Supported | No |
 | Lyrics Supported | No |
 | [Endless Mix](/ui/#track-menu) | No |
