@@ -153,7 +153,7 @@ Decides how Music Assistant sends the songs in your queue to this player, either
 
 </details>
 
-Players that can be handed their next track, such as Sonos, Google Cast and Squeezelite, start on **Track by track, queued on the player** and can be set to **Continuous stream**. Players that cannot, such as AirPlay, Snapcast and Home Assistant players, always play a continuous stream, so **Continuous stream** is the only method they offer. A few start on another method, and their own pages say so, such as [Raumfeld](/player-support/raumfeld/) on **Continuous stream** and the [MSX bridge](/player-support/msx-bridge/) on **Track by track, started by Music Assistant**.
+Players that can be handed their next track, such as Sonos, Google Cast and Squeezelite, start on **Track by track, queued on the player** and can be set to **Continuous stream**. Players that cannot, such as AirPlay, Snapcast and Home Assistant players, always play a continuous stream, so **Continuous stream** is the only method they offer. A few players start on a different option, such as [Raumfeld](/player-support/raumfeld/) on Continuous stream and the [MSX bridge](/player-support/msx-bridge/) on Track by track, started by Music Assistant. Check the page for your player to see which option it starts on.
 
 Set it to **Continuous stream** if the player leaves a gap between tracks, fails to move on to the next track, or cannot do gapless playback at all. The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference in more detail.
 
