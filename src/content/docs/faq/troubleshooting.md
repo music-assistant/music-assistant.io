@@ -125,6 +125,8 @@ DOWNLOAD and ATTACH complete logs from [**Settings → System → Diagnostics**]
 
 You can also look in the Browser console when you have front end issues which in Chrome browser is --> F12 for developer tools --> console. 
 
+<a href="https://contributors.music-assistant.io/without-code/report-a-bug/" target="_blank" rel="noopener noreferrer">Report a bug well</a> on the contributors site shows what makes a good report and where it goes.
+
 ## A provider or source isn't working
 
 Navigate to MA settings and inspect the provider or source entry. If there is a red circle with an exclamation mark next to it then hover over that icon to see the error message.

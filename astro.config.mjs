@@ -351,11 +351,15 @@ export default defineConfig({
           ],
         },
         {
-          label: "Community",
+          label: "Get involved",
           collapsed: true,
           items: [
+            {
+              label: "Contribute",
+              link: "https://contributors.music-assistant.io/",
+              attrs: { target: "_blank", rel: "noopener noreferrer" },
+            },
             { label: "I Want to Help / Donate", slug: "help" },
-            { label: "Translations", slug: "help/lokalise" },
             {
               label: "Community Extensions",
               slug: "community-extensions",

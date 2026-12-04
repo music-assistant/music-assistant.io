@@ -2,11 +2,27 @@
 import EditLink from "virtual:starlight/components/EditLink";
 import LastUpdated from "virtual:starlight/components/LastUpdated";
 import Pagination from "virtual:starlight/components/Pagination";
+
+const { editUrl } = Astro.locals.starlightRoute;
 ---
 
 <footer class="sl-flex">
   <div class="meta sl-flex">
-    <EditLink />
+    {
+      editUrl && (
+        <div class="edit sl-flex">
+          <EditLink />
+          <a
+            href="https://contributors.music-assistant.io/without-code/write-docs/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="edit-help print:hidden"
+          >
+            How to edit this page
+          </a>
+        </div>
+      )
+    }
     <LastUpdated />
   </div>
   <Pagination />
@@ -109,6 +125,19 @@ import Pagination from "virtual:starlight/components/Pagination";
     }
     .meta > :global(p:only-child) {
       margin-inline-start: auto;
+    }
+    .edit {
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.25rem 1rem;
+    }
+    .edit-help {
+      font-size: var(--sl-text-xs);
+      color: var(--sl-color-gray-3);
+
+      &:hover {
+        color: var(--sl-color-white);
+      }
     }
 
     .kudos {

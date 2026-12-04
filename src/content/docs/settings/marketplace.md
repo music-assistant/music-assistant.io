@@ -41,7 +41,7 @@ The card of an entry says who made it: **by the Music Assistant team**, or by it
 - <b>Beta.</b> It is complete, but not fully tested and may still have bugs
 - <b>Alpha.</b> It is early in its development and not ready for everyday use
 - <b>Experimental.</b> It may change at any time or break often, for example because the service it uses keeps changing. Not recommended for everyday use
-- <b>Unmaintained.</b> Nobody looks after it any more, so it gets no updates or support and may stop working. The Music Assistant team is looking for someone to take it over
+- <b>Unmaintained.</b> Nobody looks after it any more, so it gets no updates or support and may stop working. The Music Assistant team is looking for someone to <a href="https://contributors.music-assistant.io/start/how-the-project-is-organized/#become-a-maintainer" target="_blank" rel="noopener noreferrer">take it over</a>
 - <b>Added.</b> You have set it up already
 
 An entry without a stage badge is stable. A card also shows what the entry offers, such as **Library** or **Radio** for a music source and **Scrobbling** for a plugin.
