@@ -140,7 +140,7 @@ A few things to know:
 
 #### Playback method
 
-How Music Assistant hands the tracks of a queue to this player. It is shown below the playback quality settings. Each kind of player starts on the method that works best for it, and a method the player cannot do is greyed out with the reason, such as *This player cannot be handed its next track.*
+Decides how Music Assistant sends the songs in your queue to this player, either one at a time or joined together as one stream. You'll find it below the playback quality settings. Each player starts on the option that suits it best. Options your player can't use are greyed out, with a short note saying why
 
 <details>
 <summary>What each method does</summary>
