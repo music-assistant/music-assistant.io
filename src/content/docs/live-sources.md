@@ -41,7 +41,8 @@ What the page lists depends on the selected player:
 
 - **The inputs of a speaker**, such as TV and Line-in, are listed on that speaker. Some systems also let a speaker play the input of another one. A Sonos (S2) speaker lists the line-in of your other Sonos speakers, as long as something is plugged into it. A HEOS device lists the inputs of your other HEOS devices. A TV input can only be played on the speaker it belongs to.
 
-A speaker that has joined the group of another speaker plays what that speaker plays, so its own inputs are not listed until it leaves the group.
+When a speaker is grouped with another speaker, it plays whatever the group plays. Its own inputs aren't listed until it leaves the group.
+
 
 A user who may only use some players sees the live sources of those players, and the live sources that belong to no player.
 
