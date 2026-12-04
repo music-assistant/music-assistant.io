@@ -25,6 +25,8 @@ Settings that apply to all player support are described on the [Player Support S
 
 If you know what you want to play on but not which player support drives it, start at [I Want To Stream To](/faq/stream-to/). It groups them by whether you buy the device ready to use or set it up yourself, and carries the summary table comparing them side by side.
 
+Missing a device? <a href="https://contributors.music-assistant.io/without-code/feature-requests/" target="_blank" rel="noopener noreferrer">Suggest it</a>, or <a href="https://contributors.music-assistant.io/providers/" target="_blank" rel="noopener noreferrer">build support for it</a>.
+
 A player stays in Music Assistant while its device is switched off or away, and shows as unavailable until it is back. Any player can be deleted from its ⋮ menu in **Settings → Players**, which can be useful to reset a problematic player's configuration. A deleted player that is still on the network comes back as a new player with its default settings. [Disabling and deleting players](/settings/individual-player/#disabling-and-deleting-players) has the details, including how to remove every player whose device is gone.
 
 > [!NOTE]

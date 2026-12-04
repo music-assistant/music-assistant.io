@@ -40,6 +40,7 @@ Note that the embedded `genre` tag in audio files is applied to the track only, 
 | Metadata Type | Source(s) |
 | --- | --- |
 | Title, version, artists, album, disc / track number, duration, year | File tags, music providers |
+| Disc subtitle | File tags |
 | MusicBrainz Recording ID, ISRC, barcode | File tags, music providers |
 | Genres, mood, style, description | File tags, music providers, **The Audio DB** |
 | Explicit flag, copyright, grouping, comment | File tags, music providers |

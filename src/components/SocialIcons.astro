@@ -2,17 +2,23 @@
 import Default from "@astrojs/starlight/components/SocialIcons.astro";
 ---
 
-<a href="/blog/" class="blog-link">News</a>
+<a href="/blog/" class="header-link">News</a>
+<a
+  href="https://contributors.music-assistant.io/"
+  class="header-link"
+  target="_blank"
+  rel="noopener noreferrer">Contribute</a
+>
 <Default {...Astro.props}><slot /></Default>
 
 <style>
-  .blog-link {
+  .header-link {
     color: var(--sl-color-text-accent);
     font-weight: 600;
     text-decoration: none;
     white-space: nowrap;
   }
-  .blog-link:hover {
+  .header-link:hover {
     color: var(--sl-color-white);
   }
 </style>

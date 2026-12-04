@@ -12,7 +12,7 @@ Music Assistant 已支持 <a href="https://y.qq.com/" target="_blank" rel="noope
 由 <a href="https://github.com/xiasi0" target="_blank" rel="noopener noreferrer">xiasi0</a> 贡献。
 
 > [!WARNING]
-> QQ 音乐目前没有维护者，因此可能会停止工作。它来自[社区目录](/settings/marketplace/#the-community-catalog)，代码位于 <a href="https://github.com/music-assistant/unmaintained-providers" target="_blank" rel="noopener noreferrer">unmaintained providers</a> 仓库。已经设置了 QQ 音乐的服务器会[自动从社区目录安装它](/settings/marketplace/#something-moved-to-the-community-catalog)；要新添加它，请先[启用社区目录](/settings/marketplace/#enabling-it)。想接手维护？请查看 <a href="https://github.com/music-assistant/unmaintained-providers/issues/2" target="_blank" rel="noopener noreferrer">QQ Music is looking for a maintainer</a>。
+> QQ 音乐目前没有维护者，因此可能会停止工作。它来自[社区目录](/settings/marketplace/#the-community-catalog)，代码位于 <a href="https://github.com/music-assistant/unmaintained-providers" target="_blank" rel="noopener noreferrer">unmaintained providers</a> 仓库。已经设置了 QQ 音乐的服务器会[自动从社区目录安装它](/settings/marketplace/#something-moved-to-the-community-catalog)；要新添加它，请先[启用社区目录](/settings/marketplace/#enabling-it)。想接手维护？请查看 <a href="https://github.com/music-assistant/unmaintained-providers/issues/2" target="_blank" rel="noopener noreferrer">QQ Music is looking for a maintainer</a>；贡献者网站上的 <a href="https://contributors.music-assistant.io/start/how-the-project-is-organized/#become-a-maintainer" target="_blank" rel="noopener noreferrer">Become a maintainer</a> 介绍了维护者需要做些什么。
 
 QQ 音乐是中国大陆最常用的流媒体音乐平台之一，拥有较完整的中文与国际曲库、歌单与推荐能力。
 
