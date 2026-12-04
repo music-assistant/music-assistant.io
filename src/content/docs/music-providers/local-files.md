@@ -316,6 +316,7 @@ Whether or not MBIDs are present, the artist names themselves need to be encoded
 | MusicBrainz Artist ID<br />MusicBrainz Recording ID<br />MusicBrainz Release Artist ID<br />MusicBrainz Release Group ID<br />MusicBrainz Release ID<br />MusicBrainz Track ID | Strongly recommended | Required to link identical tracks across local providers. Eliminates same named tracks, artists or albums from being incorrectly linked together |
 | Release Type | Strongly recommended | Used as a filter and displayed in the UI |
 | Disc Number<br />Total Discs | Strongly recommended | Used in the UI |
+| Disc Subtitle | Optional | Shown next to the disc number in the album's track list |
 | Date | Recommended | Used as the album date and fallback for track date and used in the UI |
 | Original Release Date<br />Original Release Year | Recommended | Used as the track date and fallback for album date and used in the UI |
 | Record label<br />Release country<br />Release status | Optional | Can be used in future UI updates as sorting or search options |
@@ -489,7 +490,7 @@ Track duration is computed from the next track's `INDEX 01` minus this track's `
 
 Tags on the referenced audio file supply everything that applies to the album as a whole, plus the technical format used for playback:
 
-- **Format** (shared by every CUE track) - sample rate, bit depth, channels, bit rate, container/codec, embedded cover art, disc number.
+- **Format** (shared by every CUE track) - sample rate, bit depth, channels, bit rate, container/codec, embedded cover art, disc number, disc subtitle.
 - **Album metadata** (used unless overridden by the CUE sheet) - album, albumsort, albumartist/albumartists, albumartistsort, musicbrainzalbumartistid, album_type, date/year, genre, barcode, musicbrainzalbumid, musicbrainzreleasegroupid.
 - **Loudness normalisation** - run a ReplayGain scanner against the audio file (e.g. `metaflac --add-replay-gain album.flac` or `rsgain easy album.flac`). Music Assistant reads `REPLAYGAIN_ALBUM_GAIN` from the audio file tags automatically; for a single-file CUE rip, file gain *is* album gain.
 
