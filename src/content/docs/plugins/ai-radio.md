@@ -278,7 +278,7 @@ Check the queue is actually playing. The DJ fills the gaps between tracks, so it
 
 - Music Assistant doesn't know where the singing starts, which happens with a song it hasn't played before and that has no synced lyrics
 - the song's intro or the host's break is too short
-- the player can't play songs back to back with no gap and isn't set to [Continuous stream](/settings/individual-player/#playback-method), such as Chromecast. Set its **Playback method** to **Continuous stream** to fix that
+- the player isn't set to [Continuous stream](/settings/individual-player/#playback-method), and it either can't play songs back to back with no gap, such as Chromecast, or is set to **Track by track, started by Music Assistant**. Set its **Playback method** to **Continuous stream** to fix that
 
 ### Weather segments are empty or skipped
 

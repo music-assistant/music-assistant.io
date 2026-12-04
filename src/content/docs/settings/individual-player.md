@@ -165,7 +165,7 @@ Each player uses the option that suits it best by default:
 
 Most players can also be set to **Track by track, started by Music Assistant**. Two kinds of player can't use it:
 
-- AirPlay and Snapcast players always play everything as one long stream, so **Continuous stream** is their only option.
+- Players that always play everything as one long stream, such as AirPlay and Snapcast, have **Continuous stream** as their only option.
 - Sonos (S2) speakers always move on to the next song by themselves.
 
 Set it to **Continuous stream** if the player leaves a gap between tracks, fails to move on to the next track, or cannot do gapless playback at all. The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference in more detail.
