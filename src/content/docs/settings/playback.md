@@ -51,22 +51,23 @@ Crossfade can be enabled or disabled by default on all queues via a setting here
 
 <b>Volume normalization.</b> [Volume Normalization](/faq/how-to/#use-volume-normalization-how-does-it-work) is enabled by default and works to eliminate volume differences between media items and sources. It can be overridden on an [individual queue basis](/usage/#the-queue).
 
-How it is done is set with **Volume normalization method for tracks** and **Volume normalization method for radio streams**, which you set independently. Both are only visible when the advanced toggle is on.
+Two settings control how this works. **Volume normalization method for tracks** also covers podcast episodes and audiobooks, and **Volume normalization method for radio streams** covers radio. You set them separately, and both only show when the advanced toggle is on.
 
 The best result comes from a loudness measurement of the audio. Tracks tagged with ReplayGain or R128 loudness values supply one directly, and Music Assistant uses those in preference to measuring anything itself. Everything else it measures on its own: your local library automatically in a nightly background scan, and anything played, including streaming services, while it plays, so those are covered from the second play onwards. The options differ mainly in what happens before a value exists:
 
-- Fallback dynamic (default) — use the measurement when there is one, otherwise adjust loudness on the fly. Always evens things out; the on-the-fly path is slightly less precise and can be heard as [the volume drifting during a track](/faq/troubleshooting/#the-volume-rises-and-falls-during-a-track) the first time it is played
-- Fallback fixed gain — use the measurement when there is one, otherwise apply the fixed adjustment below
-- Measured loudness — only adjust when a measurement exists. Anything not yet analysed plays at its original loudness
-- Dynamic — always adjust on the fly, ignoring measurements
-- Fixed gain — never analyse; apply the same fixed adjustment to everything
-- Disabled — leave loudness untouched
+- **Automatic** (default). Uses the measurement if there is one. If not, it makes a best guess from similar things it has measured, such as the same album, artist, podcast or music service. If it has nothing to go on, it uses the fixed gain level below. The volume may then be [corrected once, slowly](/faq/troubleshooting/#the-volume-changes-during-a-track), the first time something plays
+- **Fallback fixed gain**. Uses the measurement if there is one, and the fixed gain level below if not
+- **Measured loudness**. Only changes the volume of things that have been measured. Anything else plays at its own volume
+- **Fixed gain**. Ignores measurements and changes the volume of everything by the fixed gain level below
+- **Disabled**. Leaves the volume of everything as it is
 
-Once a measurement exists it is used, whichever of the two fallback options is selected. Two other things are worth knowing: live radio is rarely measured, so the radio setting in practice runs on whichever fallback you choose, and volume normalization also has to be switched on for the player itself. These settings control how it's done, not whether. How the value is chosen, and when album gain is used instead of track gain, is covered on the [Technical Information](/faq/tech-info/#volume-normalization) page.
+Once something has been measured, **Automatic**, **Fallback fixed gain** and **Measured loudness** all use that measurement. They only differ in what happens before then.
+
+A radio station is only measured after you've listened to it for 10 minutes, so until then the radio setting decides its volume. And volume normalization also has to be turned on for each player. These settings control how it works, not whether it's on. [Technical Information](/faq/tech-info/#volume-normalization) explains how the value is chosen, and when the album's value is used instead of the track's.
 
 <b>Fixed/fallback gain for tracks / radio streams (dB).</b>
 
-How much to raise or lower the volume, in dB, whenever the fixed-gain path is used. That's either the Fixed gain method, or Fallback fixed gain when no measurement is available. Negative values make things quieter. The range is −20 to +10 dB and the default is −6. Other methods ignore it. Again, separate values exist for tracks and radio. Both are only visible when the advanced toggle is on.
+How much to turn the volume up or down, in dB, when a set volume is used. That happens with **Fixed gain**, with **Fallback fixed gain** when there's no measurement, and with **Automatic** when it has nothing to go on. Negative numbers make it quieter. You can pick from −20 to +10 dB, and the default is −6. **Measured loudness** and **Disabled** don't use it. Tracks and radio have separate values, and the tracks value also applies to podcast episodes and audiobooks. Both only show when the advanced toggle is on.
 
 ![image](/assets/screenshots/settings-streamserver-audio.png)
 

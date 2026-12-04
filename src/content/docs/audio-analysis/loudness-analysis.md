@@ -4,9 +4,9 @@ title: Loudness Analysis
 
 # Loudness Analysis Provider  <img src="/assets/icons/loudness-analysis-icon.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-The **Loudness Analysis** provider measures each track's loudness using FFmpeg's EBU R128 implementation, so Music Assistant can keep perceived volume consistent across tracks from very different sources.
+The **Loudness Analysis** provider measures how loud each track, radio station, podcast episode and audiobook is, so Music Assistant can play everything at a similar volume, whichever source it comes from. It uses FFmpeg's EBU R128 standard for this.
 
-It is built in, always on, and cannot be disabled. Measurements run automatically on tracks that do not yet have a loudness value stored. Scanning is done as a background task for tracks from [Local files](/music-providers/local-files/) sources, including those on a network share, and any track is measured while it plays.
+It's built in, always on and can't be turned off. Anything without a measurement is measured while it plays. Tracks from [Local files](/music-providers/local-files/) sources, including network shares, are also measured in the background.
 
 ## What is measured
 
@@ -22,7 +22,13 @@ Album level values come only from those tags or from a music provider. This prov
 
 Tracks shorter than 10 seconds, or whose measurement comes back near silence, are skipped to avoid unreliable values. A track longer than 10 minutes is still measured, using its first 10 minutes.
 
-A track measured during playback gets its value once the whole track has been read, so one that is skipped shortly after it starts, or resumed part way through, is measured on a later play instead. Until then the fallback chosen in the normalization settings applies, and with the default that can be heard as [the volume rising and falling during the track](/faq/troubleshooting/#the-volume-rises-and-falls-during-a-track).
+When something is measured while it plays, the measurement is only saved once enough of it has played:
+
+- A track is saved once the whole track, or its first 10 minutes, has played. If you skip it early or start part way through, it's measured on a later play.
+- A radio station is saved once you've listened to it for 10 minutes.
+- A podcast episode or audiobook is saved once 10 minutes of it have played, wherever you started, or once it has played from start to end.
+
+Until then, Music Assistant guesses the volume, and you might hear it [change once, slowly, the first time something plays](/faq/troubleshooting/#the-volume-changes-during-a-track).
 
 ## Measuring a track again
 
