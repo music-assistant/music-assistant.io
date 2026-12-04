@@ -20,7 +20,8 @@ Radio stations are not live sources. They are items in your library, on the **Ra
 Open **Live sources** in the menu, just below **Radio**. It lists the live sources and inputs you can play on the selected player. Each row shows the source's name, and underneath it the player it belongs to or where it comes from.
 
 
-Select a row to play it on the selected player, or to switch that speaker to the input. The ⋮ menu of a row has **Play Now**, and for a user who may change settings also **Settings**, which opens the settings of the player the source belongs to, or those of the source itself.
+Select a row to start playing it, or to switch the speaker to that input. Each row also has a ⋮ menu with **Play Now**. If you're allowed to change settings, that menu also has **Settings**, which opens the settings for the source or the player it belongs to.
+
 
 The menu item only shows when there is something to list. It can be moved or hidden like the other menu items, with **Edit menu**, see [Main Menu](/ui/#main-menu).
 
