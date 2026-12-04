@@ -52,7 +52,7 @@ If a user only has access to some players, they see the live sources for those p
 Each live source has a name that says what it is, such as Record player or Spotify Connect. Depending on where you see it, the player's name may be added too.
 
 
-- **On its own player** it shows by its name alone. The source list of Living Room shows Record player and Spotify Connect
+- **On its own player** it shows just its name. On the Living Room player, you see Record player and Spotify Connect.
 - **Elsewhere**, where one line has to say it all, the name of its player follows: Record player (Living Room). That is how it shows in the source list of another player, in now playing on another player or a group, and in Browse
 - **On the Live sources page and in search**, the name of the player is on the second line instead
 - **A live source that doesn’t belong to a player**, such as the VBAN Receiver, always shows just it’s name. So does a Sendspin device that only has an input and no speaker.
