@@ -23,7 +23,7 @@ Open **Live sources** in the menu, just below **Radio**. It lists the live sourc
 Select a row to start playing it, or to switch the speaker to that input. Each row also has a ⋮ menu with **Play Now**. If you're allowed to change settings, that menu also has **Settings**, which opens the settings for the source or the player it belongs to.
 
 
-The menu item only shows when there is something to list. It can be moved or hidden like the other menu items, with **Edit menu**, see [Main Menu](/ui/#main-menu).
+The **Live sources** menu item only appears when there's something to play. It can be moved or hidden like the other menu items, with **Edit menu**, see [Main Menu](/ui/#main-menu).
 
 You can also start a live source from:
 
