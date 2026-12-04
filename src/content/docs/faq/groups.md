@@ -100,7 +100,7 @@ Once it is added, the Add group dialog shows a **Kind of group** choice: **Sync 
 
 ### Settings
 
-A Universal Group has the [group player settings](/settings/individual-player/#group-player-settings), such as its members, but no audio format setting of its own. Each member gets the group's audio in its own [Playback quality](/settings/individual-player/#playback-quality), the level of the protocol it plays through. The group's audio is made at 44.1 kHz.
+A Universal Group has the [group player settings](/settings/individual-player/#group-player-settings), such as its members, but no audio format setting of its own. Each member gets the group's audio in its own [Playback quality](/settings/individual-player/#playback-quality), the level of the protocol it plays through. A Sonos (S2) or Google Cast speaker set to **Lossless, compressed** gets it uncompressed instead. The group's audio is made at 44.1 kHz.
 
 Earlier versions had an **Output format for Universal Group playback** setting. A value stored for it is cleaned up by itself.
 
