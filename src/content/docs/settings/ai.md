@@ -11,7 +11,7 @@ Some features need an engine to do their work: an **AI engine** writes text, a *
 
 ## Default engines
 
-- <b>Default AI engine.</b> The AI engine every feature uses unless it picks one of its own, for example to write playlist descriptions or AI Radio breaks
+- <b>Default AI engine.</b> The AI engine every feature uses unless it picks one of its own, for example to write playlist descriptions or AI Radio breaks, and the one the [troubleshooter](/faq/troubleshooting/#troubleshoot-with-the-help-of-ai) asks
 - <b>Default text-to-speech engine.</b> The text-to-speech engine every feature uses unless it picks one of its own, for example to speak announcements or AI Radio breaks
 - <b>Default image engine.</b> The image engine every feature uses unless it picks one of its own, for example to draw playlist covers
 

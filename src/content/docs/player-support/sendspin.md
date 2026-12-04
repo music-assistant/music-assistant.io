@@ -60,12 +60,90 @@ Sendspin does not stream over HTTP, so of the [settings shared by most protocols
 - <b>Turn on audio input / Turn off audio input.</b> Shown for a device with an audio input that is connected through guest access. Starts or stops sending its audio to Music Assistant, see [Audio Inputs](#audio-inputs)
 - <b>Automatically play line-in on.</b> Chooses where the line-in plays automatically: This device, another player, or Off. Only shown for devices with a line-in
 - <b>Name of the input.</b> The name of the audio input, such as Record player. It is Line-in until you change it. The source list of the player itself shows the name alone, while Browse and other players show it with the name of the player, such as Record player (Living Room). Only shown for a device that has an audio input and also plays; a device that only has an input is named by its player
-- <b>Static playback delay (ms).</b> Only shown for devices that support it. Shifts this player's audio to keep it in sync with the others, from 0 up to 5000 ms. Increase it if audio on this player is heard too late, for example to make up for delay added by an amplifier, active speakers or the device's own operating system
+- <b>Static playback delay (ms).</b> Only shown for devices that support it. Shifts this player's audio to keep it in sync with the others, from 0 up to 5000 ms. Increase it if audio on this player is heard too late, for example to make up for delay added by an amplifier, active speakers or the device's own operating system. [Speaker Sync](#speaker-sync) can measure and set it for you
 - <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Picks the codec out of the ones the player offers: **Lossless, uncompressed** sends PCM, **Lossless, compressed** FLAC and **High quality, compressed** Opus. A level the player does not offer is greyed out with the reason. It starts on the codec the player picks itself. A change applies to what is playing without a restart, once the audio already sent ahead to the player has played, which can take up to about 30 seconds. A format picked in the former <b>Preferred audio format</b> setting moves to the level of its codec
 - <b>[Playback method](/settings/individual-player/#playback-method).</b> With <b>Allow legacy clients</b> off, starts on **Track by track, queued on the player** and can be set to **Continuous stream**. With it on, **Continuous stream** is the only option
 - <b>Sample rate selection.</b> Decides the sample rate of the audio sent to this player, at every playback quality level. <b>Smart</b> is the default. It starts at the first track's rate and only restarts the stream when a later track needs a higher rate. The other options are Bit-perfect, 48 kHz, 96 kHz and Highest supported by player, and work the same as in [Flow mode sample rate](/settings/individual-player/#flow-mode-sample-rate). With **Playback method** on **Track by track, queued on the player**, the rate changes when the next track starts, without restarting the stream. Only rates the player supports in the codec of its playback quality are used, so a rate it cannot play is replaced by the closest one it can
 
 Sample rate selection and Unpair on a paired device only show while <b>Show advanced settings</b> is on.
+
+## Speaker Sync
+
+Speaker sync lines up the timing of speakers that play over Sendspin. Each speaker plays a short test sound while your phone listens, and Music Assistant sets the **Static playback delay (ms)** of each speaker from what the phone heard.
+
+> [!CAUTION]
+> **Experimental**
+>
+> Speaker sync is experimental. Expect it to change.
+
+You need:
+
+- A phone with a microphone, with Music Assistant open over a secure connection (HTTPS, or through Home Assistant). Browsers only allow the microphone on a secure connection, and the page says **Needs a secure connection** without one
+- An admin account
+- At least two speakers that play over Sendspin and are switched on. Speakers bridged from AirPlay, Squeezelite or Google Cast count too
+- Speakers at their normal volume. A muted speaker, or one at volume 0, is marked **Muted** and can't be picked until you turn it up
+
+> [!IMPORTANT]
+> **Sync all speakers that play together in one go.** The delays from a run only fit the speakers of that run. Syncing a new speaker with just one speaker of a group you synced before puts that group out of time.
+
+### Starting a Run
+
+Open the settings of the Sendspin provider and select **Sync speaker timing**.
+
+[![Sendspin provider settings with the Sync speaker timing button](/assets/screenshots/sendspin-sync/settings-entry.png)](/assets/screenshots/sendspin-sync/settings-entry.png)
+
+Under **Pick your speakers**, tick every speaker that should play in time and select **Start**. Your browser asks to use the microphone.
+
+[![Speaker sync page on a desktop with the list of speakers to pick](/assets/screenshots/sendspin-sync/speaker-picker-desktop.png)](/assets/screenshots/sendspin-sync/speaker-picker-desktop.png)
+
+<img src="/assets/screenshots/sendspin-sync/speaker-picker-phone.png" alt="Speaker sync page on a phone with two speakers ticked and the Start button" style="width: 300px;" loading="lazy" />
+
+A speaker that is playing is marked **Playing**. With one of those ticked, the button reads **Stop playback and start**, and the speaker resumes when you are done.
+
+### What Happens to Your Speakers
+
+While a run is going, the speakers you picked are grouped together and whatever they were playing is stopped. Only the speaker you are measuring plays the test sound, and the others are silent.
+
+Everything goes back to how it was when you select **Finish** or **Stop**, or leave the page. If the phone goes out of reach, the run ends by itself after three minutes and the speakers are given back.
+
+### Measuring
+
+Keep the room quiet and keep the page open with the screen on.
+
+1. Go to your first speaker, stand where you usually listen, and tap its button. Hold still for about ten seconds while the phone listens
+2. Do the same for every other speaker, in any order
+3. Go back to the first speaker and measure it again from the same spot
+
+<img src="/assets/screenshots/sendspin-sync/walk.png" alt="Measuring on a phone: two measured speakers marked Good, with the first speaker asked for again" style="width: 300px;" loading="lazy" />
+
+Each speaker shows how well it was heard: **Good**, **Weak** or **Poor**. After a weak or poor reading, turn the speaker up, move closer or make the room quieter, and measure it again. **Start over** clears all readings, and **Stop** ends the run.
+
+### Applying the Results
+
+**Results** shows the delay each speaker will get. The earliest speaker stays as it is and the others are moved to match it. Select **Apply delays** to save them.
+
+<img src="/assets/screenshots/sendspin-sync/results-ready-to-apply.png" alt="Results marked Checked and ready, with the delay each speaker will be set to and the Apply delays button" style="width: 300px;" loading="lazy" />
+
+Applying replaces the **Static playback delay (ms)** of each speaker, including a value you set by hand. The page then shows what each speaker had before as **was**. To undo, set the delay of each speaker back to that value in its player settings.
+
+<img src="/assets/screenshots/sendspin-sync/results-applied.png" alt="New delays saved, with each speaker's new delay, the delay it had before, and the Finish and Measure again to check buttons" style="width: 300px;" loading="lazy" />
+
+Select **Finish** to get your speakers back. To check the result first, select **Measure again to check** and walk past the speakers once more. A millisecond or two between them means they are in sync.
+
+When the readings can't be trusted there is no **Apply delays** button, and a message such as **The readings don't add up** says what went wrong. Follow its advice and take the readings again, which usually means **Start over** and holding still while the phone listens.
+
+<img src="/assets/screenshots/sendspin-sync/results-cant-apply.png" alt="Results that can't be applied, with the message The readings don't add up and no Apply delays button" style="width: 300px;" loading="lazy" />
+
+### Speakers Set by Hand
+
+Music Assistant can't change the delay of every speaker. An ESPHome speaker without `static_delay_adjustable: true` is one example. These are marked **Set by hand**. Include them anyway, so the others line up with them.
+
+Their result is an amount to add on the device itself, on top of the delay it already has. A speaker that is at 20 ms and shows **add 43 ms by hand** needs 63 ms. On an ESPHome speaker, turn on `static_delay_adjustable` and Music Assistant sets the delay for you next time.
+
+### Notes
+
+- For a speaker bridged from AirPlay, Squeezelite or Google Cast, only the protocol in use during the run is synced. Each protocol keeps its own delay, so run speaker sync again after the speaker moves to another one
+- A speaker that dropped off during a run may be left muted or at volume 0. Unmute it or turn it up yourself
 
 ## Audio Inputs
 
@@ -76,7 +154,7 @@ A Sendspin device with a line-in or AUX connection, a turntable preamp, a microp
 
 ### Playing an Input
 
-Select the player, stereo pair or group where you want to hear the input, open **Browse** and then **Live sources**, and press **Play** on the input. A device that is also a player lists its own input among the sources of that player too.
+Select the player, stereo pair or group where you want to hear the input, open **Live sources** in the menu and select the input. It is also in the **Live sources** folder in **Browse**, see [Live Sources](/live-sources/). A device that is also a player lists its own input among the sources of that player too.
 
 Each input can play on only one target at a time. Starting the same input on another target moves it there. The inputs of different devices can play on different targets at the same time.
 
@@ -151,7 +229,7 @@ While the subwoofer is offline, the other speakers play the full range. A subwoo
 Sendspin is still evolving, and some players and clients still use an older development version of it. Future versions of Music Assistant will stop supporting these, so update them when an update is available:
 
 - <b>Devices without encryption.</b> Play straight away without any setup, but cannot be paired and cannot use an audio input. Their security status shows that they are connected without encryption
-- <b>Devices with an older pairing version.</b> Pair and play like current devices. Once paired, their settings include <b>Manage device settings</b>, which opens the device's own pairing settings, where you can turn pairing with a static or a dynamic pairing code on or off. These switches only show while <b>Show advanced settings</b> is on. While this section is open the device refuses connections from other servers, so close it again with <b>Close device management</b> when you are finished
+- <b>Devices with an older pairing version.</b> Pair and play like current devices
 
 ## Known Issues / Notes
 

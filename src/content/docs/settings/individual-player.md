@@ -20,6 +20,10 @@ A player stays in Music Assistant while its device is switched off or off the ne
 
 In **Settings → Players** an unavailable player has an hourglass ⧖ beside it. A player that can not play until you set something up says why, such as **Pairing required** or **Password required**, with a **Start setup** button that takes you through it. A player that can still play over another of its protocols stays available meanwhile, and the protocol that waits for setup shows as unavailable on the [Output protocols](#output-protocols) page.
 
+## Troubleshooting a player
+
+When a player stutters, pauses between tracks or plays out of sync, pick **Troubleshoot** at the top of its settings, or in its ⋮ menu. The [troubleshooter](/faq/troubleshooting/#a-player) asks what you notice, suggests the setting that helps and saves it for you. **Troubleshoot** at the top of **Settings → Players** starts by asking which player, and also helps when a player is not found.
+
 ## Disabling and deleting players
 
 The ⋮ menu of a player, in the players list or at the top right of its settings, has **Disable** and **Delete**.
@@ -140,7 +144,7 @@ A few things to know:
 
 #### Playback method
 
-How Music Assistant hands the tracks of a queue to this player. It is shown below the playback quality settings. Each kind of player starts on the method that works best for it, and a method the player cannot do is greyed out with the reason, such as *This player cannot be handed its next track.*
+Decides how Music Assistant sends the songs in your queue to this player, either one at a time or joined together as one stream. You'll find it below the playback quality settings. Each player starts on the option that suits it best. Options your player can't use are greyed out, with a short note saying why
 
 <details>
 <summary>What each method does</summary>
@@ -153,14 +157,20 @@ How Music Assistant hands the tracks of a queue to this player. It is shown belo
 
 </details>
 
-Players that can be handed their next track, such as Sonos, Google Cast and Squeezelite, start on **Track by track, queued on the player** and can be set to **Continuous stream**. Players that cannot, such as AirPlay, Snapcast and Home Assistant players, always play a continuous stream, so **Continuous stream** is the only method they offer. A few start on another method, and their own pages say so, such as [Raumfeld](/player-support/raumfeld/) on **Continuous stream** and the [MSX bridge](/player-support/msx-bridge/) on **Track by track, started by Music Assistant**.
+Players that can be handed their next track, such as Sonos, Google Cast and Squeezelite, start on **Track by track, queued on the player** and can be set to **Continuous stream**. Players that cannot, such as AirPlay, Snapcast and Home Assistant players, always play a continuous stream, so **Continuous stream** is the only method they offer. A few players start on a different option, such as [Raumfeld](/player-support/raumfeld/) on Continuous stream and the [MSX bridge](/player-support/msx-bridge/) on Track by track, started by Music Assistant. Check the page for your player to see which option it starts on.
 
 Set it to **Continuous stream** if the player leaves a gap between tracks, fails to move on to the next track, or cannot do gapless playback at all. The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference in more detail.
 
-This setting also decides whether crossfade and the [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) work. Crossfade always works with **Continuous stream**. It also works with **Track by track, queued on the player**, but only on players that can play gapless by themselves, such as Sonos and Squeezelite. Other players, such as Google Cast, won't crossfade until you set them to **Continuous stream**. The audio overlay only works with **Continuous stream**, on every player. If you turn on crossfade or the overlay and the player's setting doesn't allow it, you'll see a message telling you to change this setting. Radio stations and other live streams ignore this setting and always play as their own stream.
+This setting also decides whether crossfade and the [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) work:
 
+- Crossfade always works with **Continuous stream**. It also works with **Track by track, queued on the player**, but only on players that can play gapless by themselves, such as Sonos and Squeezelite. Other players, such as Google Cast, need **Continuous stream** to crossfade.
+- The audio overlay only works with **Continuous stream**, on every player.
 
-A [group player](/faq/groups/#group-players) has no **Playback method** of its own: it plays the way the speaker that leads it does. A [Universal Group](/faq/groups/#universal-groups) always plays a continuous stream.
+If you turn on crossfade or the overlay and this setting doesn't allow it, you'll see a message telling you what to change. Players that already crossfaded or used the overlay before the update were switched to **Continuous stream** for you, so they keep playing the same way.
+
+Radio stations and other live streams ignore this setting and always play as their own stream.
+
+A [group player](/faq/groups/#group-players) doesn't have its own **Playback method**. It uses the setting of the speaker that leads the group. A [Universal Group](/faq/groups/#universal-groups) always plays a continuous stream.
 
 #### Flow mode sample rate
 

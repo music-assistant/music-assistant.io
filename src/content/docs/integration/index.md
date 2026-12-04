@@ -20,6 +20,9 @@ See also the <a href="https://www.home-assistant.io/integrations/music_assistant
 
 - With some additional setup [voice control of MA](/integration/voice/) via HA is also possible
 
+- Home Assistant can switch a player to one of its [live sources](/live-sources/#in-home-assistant), such as its line-in or Spotify Connect, using the source's name.
+
+
 - From Home Assistant 2026.11, [dashboards](/dashboards/#from-home-assistant) can be shown on your displays from automations and scripts
 
 ## How the pieces fit together

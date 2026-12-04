@@ -197,6 +197,7 @@ export default defineConfig({
             { label: "Dashboards", slug: "dashboards" },
             { label: "Groups", slug: "faq/groups" },
             { label: "Genres", slug: "genres" },
+            { label: "Live Sources", slug: "live-sources" },
             { label: "Which Source Plays", slug: "source-selection" },
           ],
         },
@@ -355,7 +356,6 @@ export default defineConfig({
           items: [
             { label: "I Want to Help / Donate", slug: "help" },
             { label: "Translations", slug: "help/lokalise" },
-			{ label: "Improve MusicBrainz Data", slug: "help/musicbrainz" },
             {
               label: "Community Extensions",
               slug: "community-extensions",
