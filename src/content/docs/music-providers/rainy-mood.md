@@ -62,6 +62,6 @@ Note that the overlay needs **Continuous stream** as the [Playback method](/sett
 - Support for Rainy Mood is still experimental, please report if you experience any issues or unexpected behaviour
 - An internet connection to rainymood.com is required, the sound is not available offline
 - The rain sound cannot be favorited or added to a playlist
-- The audio overlay can only be enabled for a player that plays a continuous stream, so the player itself may not show which track plays
+- The audio overlay only works on a player set to a continuous stream, so the player's own app or screen may not show which song is playing
 - If the overlay source cannot be resolved or its stream fails, playback continues without the overlay rather than stopping the music
 - For locally generated noise and ocean wave loops, see [Ambient Sounds](/music-providers/ambient-sounds/)
