@@ -48,7 +48,16 @@ In addition to the [Individual Player Settings](/settings/individual-player/) an
 - <b>[Playback quality for live sources](/settings/individual-player/#playback-quality-for-live-sources).</b> Starts on **Lossless, uncompressed**. On Sonos (S2) speakers that plays live sources such as Spotify Connect and the AirPlay Receiver about a second behind the source, where **High quality, compressed** is almost four seconds behind; **Lossless, compressed** and **Same as playback quality** cannot be picked there. Pick **High quality, compressed** if live sources do not play reliably
 - <b>Allow crossfades between tracks of different sample rates.</b> Should be disabled if audio glitches occur during track transitions. It applies while the speaker plays track by track, so it is greyed out while **Playback method** is **Continuous stream**
 
-You can pause and seek from the Sonos app while Music Assistant plays, as long as **Playback method** is **Track by track, queued on the player** and [Playback quality](/settings/individual-player/#playback-quality) is **Lossless, uncompressed**, where Sonos speakers start, or **High quality, compressed**.  With **Lossless, compressed**, you can only pause and seek from Music Assistant. Also, if the speaker leading a group leaves the group, the music stops for about three seconds and then carries on. With **Lossless, uncompressed** the music keeps playing without a break. This is for the Sonos (S2) provider, see [Pausing and seeking on the player itself](/settings/individual-player/#pausing-and-seeking-on-the-player-itself).
+You can pause, resume and skip around in a song from the Sonos app or the buttons on the speaker, not just from Music Assistant. For this to work, two settings on the speaker need to be right:
+
+- **Playback method** must be **Track by track, queued on the player**.
+- [Playback quality](/settings/individual-player/#playback-quality) must be **Lossless, uncompressed** (the default for Sonos) or **High quality, compressed**.
+
+If you use **Lossless, compressed**, pausing and resuming from the Sonos app still works, but you can only skip around in a song from Music Assistant.
+
+Grouped speakers also behave differently at **Lossless, compressed**. If the speaker that leads the group leaves it, the music stops for about three seconds and then carries on where it was. With **Lossless, uncompressed**, the music keeps playing without a break.
+
+This applies to the Sonos (S2) provider. See [Pausing and seeking on the player itself](/settings/individual-player/#pausing-and-seeking-on-the-player-itself) for more.
 
 Sonos (S2) players have a [sample rates setting](/settings/individual-player/#sample-rates-supported-by-this-player) with 44.1kHz and 48kHz at 16 or 24 bits, where older models are limited to 16 bits. Everything is selected by default. Sonos S1 players have no such setting and play 44.1kHz and 48kHz at 16 bits.
 
