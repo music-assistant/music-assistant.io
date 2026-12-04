@@ -16,7 +16,7 @@ It reaches the lights in one of two ways. Through a Hue bridge, where each enter
 ## Features
 
 - Lights change with the music, quickly enough to keep up with it
-- Four styles to choose from: Smooth, Ambient, Flashing and Energetic
+- Five styles to choose from: Smooth, Ambient, Flashing, Energetic and Party
 - Colours change on the beat where Music Assistant can work out where the beat is, and follow the loud moments in the music where it cannot
 - Hue bridges on your network are found on their own
 - More than one bridge is supported. Add the plugin again for each
@@ -62,6 +62,7 @@ Then:
     - <b>Ambient</b> - colour cycling on the beat with saturation reacting to the bass, no brightness modulation. Best for relaxed listening.
     - <b>Flashing</b> - strong brightness pulse on every beat, stronger on downbeats.
     - <b>Energetic</b> - large brightness swings on the beat plus fast palette and hue rotation.
+    - <b>Party</b> - ignores the album colours and fades between vivid colours every few beats, a different one on each light, with a pulse on the beat.
 - <b>Light latency (ms).</b> Milliseconds to render light updates ahead of the audio, to offset the delay of the Hue bridge or the Zigbee network (0-3000). Default `20`. Increase if the lights lag the music, decrease if they run ahead of it.
 
 > [!CAUTION]
