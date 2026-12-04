@@ -4,13 +4,13 @@ title: "Individual Player Settings"
 
 # Individual Player Settings <img src="/assets/icons/settings-individual-player-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-**Settings → Players** lists your players, with the lights, screens, audio inputs and controllers, such as remotes and volume knobs, in sections of their own below them. **Add group player** creates a [group player](/faq/groups/). The tiles at the top lead to [Playback](/settings/playback/), the defaults every player follows, and to [Player support](/settings/player-provider/). Selecting a player opens its settings, described on this page.
+**Settings → Players** lists your players, with the lights, screens, audio inputs and controllers, such as remotes and volume knobs, in sections of their own below them. **Add group player** creates a [group player](/faq/groups/). The tiles at the top lead to [Playback](/settings/playback/) and [Tap & play](/settings/tap-and-play/), the defaults every player follows, and to [Player support](/settings/player-provider/). Selecting a player opens its settings, described on this page.
 
-Individual Player Settings are usually quite extensive. The typical headings of the various sections are shown in the following image and subsections below will expand on them. The **Documentation** button at the top of a player's settings opens this page. Some items are hidden unless the **Show advanced settings** toggle is on. Groups have the same sections but less settings available. Not all players have all the settings listed. Reference can be made to the [Player Summary Table](/player-support/) to identify some of the functionality that should be available for a given player type otherwise visit the settings page for the player. 
+A player's settings start with rows that each open a page of their own: **Playback**, **DSP**, **Player options**, **Output protocols** and **Player controls**. Below them, the **Options** card holds the settings of the player itself, such as hiding it, exposing it to Home Assistant and announcements. A group player keeps the settings of the group, such as its members, in that card too, and has no **Output protocols** row. The sections below describe each of them. The **Documentation** button at the top of a player's settings opens this page. Some items are hidden unless the **Show advanced settings** toggle is on. Not all players have all the rows and settings listed. Reference can be made to the [Player Summary Table](/player-support/) to identify some of the functionality that should be available for a given player type otherwise visit the settings page for the player. 
 
 ![image](/assets/screenshots/individual-player-settings.png)
 
-Music Assistant makes one player of each device, however many ways it can reach it. A speaker that Music Assistant reaches through its own provider and also over AirPlay or Chromecast is one player, and each of those ways is a protocol of that player. The protocols show as chips at the top of the page and in the players list, and each has its own section under [Output Protocol(s)](#output-protocols). A chip is faded while its protocol can not be used.
+Music Assistant makes one player of each device, however many ways it can reach it. A speaker that Music Assistant reaches through its own provider and also over AirPlay or Chromecast is one player, and each of those ways is a protocol of that player. The protocols show as chips at the top of the page and in the players list, and each has its own section on the [Output protocols](#output-protocols) page. A chip is faded while its protocol can not be used.
 
 The **Configure player** button, which reads **Reconfigure player** once the player is set up, starts the setup of a player, such as pairing it. When more than one of its protocols can be set up, you pick which one from a drop down box.
 
@@ -18,7 +18,7 @@ The **Configure player** button, which reads **Reconfigure player** once the pla
 
 A player stays in Music Assistant while its device is switched off or off the network, with its settings and its queue. It shows as unavailable until the device is back, and its queue then still holds what it was playing, ready to resume. A player whose Power control is set to cut its power, such as a smart plug, shows as switched off instead, see [Switching the player itself on and off](/ha-plugin/#switching-the-player-itself-on-and-off). Its settings can be opened and changed meanwhile.
 
-In **Settings → Players** an unavailable player has an hourglass ⧖ beside it. A player that can not play until you set something up says why, such as **Pairing required** or **Password required**, with a **Start setup** button that takes you through it. A player that can still play over another of its protocols stays available meanwhile, and the protocol that waits for setup shows as unavailable under [Output Protocol(s)](#output-protocols).
+In **Settings → Players** an unavailable player has an hourglass ⧖ beside it. A player that can not play until you set something up says why, such as **Pairing required** or **Password required**, with a **Start setup** button that takes you through it. A player that can still play over another of its protocols stays available meanwhile, and the protocol that waits for setup shows as unavailable on the [Output protocols](#output-protocols) page.
 
 ## Disabling and deleting players
 
@@ -46,16 +46,18 @@ Full details of the DSP capabilities and the filters that are available can be f
 
 Some players (e.g. [MusicCast](/player-support/musiccast/) have [unique control features](/player-support/#player-options) which are fully described in the documentation for the relevant player provider 
 
-## Generic Settings
+## General Settings
 
 - <b>Hide this player in the UI.</b> This setting determines when the player will not be shown in the [Player List](/ui/#player-list) and other areas of the UI
 - <b>Expose this player to Home Assistant</b>. If disabled the player will not be imported into HA
 - <b>Icon.</b> A material design icon is used in some parts of the UI and this can be configured on a per player basis
-- <b>Play Media overrides active group.</b> When this player is currently captured by an active group or sync session, an explicit Play Media command (e.g. starting a new playlist or track from Home Assistant) will release this player from the group/sync and play the new media directly on this player. Disable this to keep the legacy behaviour where Play Media is redirected to the group leader. Other commands (next/prev/pause/resume) are always forwarded to the group leader as they act on the existing playback
+- <b>Play media overrides active group.</b> When this player is currently captured by an active group or sync session, an explicit Play Media command (e.g. starting a new playlist or track from Home Assistant) will release this player from the group/sync and play the new media directly on this player. Disable this to keep the legacy behaviour where Play Media is redirected to the group leader. Other commands (next/prev/pause/resume) are always forwarded to the group leader as they act on the existing playback
 
 ## Output Protocols
 
-- <b>Preferred Output Protocol.</b> The protocol the player plays through when you play to it. Only shown when the player has more than one. The device's own protocol is marked *(native)*, and the setting starts on it when it can play; a player without one starts on **Auto-select**, which picks the protocol that suits the device best. A protocol that can not be used right now is greyed out with the reason, such as *This output must be set up before it can be used.* When the player is grouped with other speakers, Music Assistant may play through another protocol that the whole group can use, see [Streaming Protocols](/usage/#streaming-protocols)
+The **Output protocols** row opens a page with the protocols the player plays through and their settings.
+
+- <b>Preferred output protocol.</b> The protocol the player plays through when you play to it. Only shown when the player has more than one. The device's own protocol is marked *(native)*, and the setting starts on it when it can play; a player without one starts on **Auto-select**, which picks the protocol that suits the device best. A protocol that can not be used right now is greyed out with the reason, such as *This output must be set up before it can be used.* When the player is grouped with other speakers, Music Assistant may play through another protocol that the whole group can use, see [Streaming Protocols](/usage/#streaming-protocols)
 
 Each protocol then has its own configuration section. Each one except the device's own protocol can be switched off for this player with **Enable this protocol on this player**. A protocol whose toggle says *(experimental)* is switched off until you turn it on yourself, with a warning above the toggle explaining what to expect. The [Audio Pipeline](/audiopipeline/) view shows which protocol a player is actually using and what the audio quality is at each stage.
 
@@ -63,14 +65,78 @@ Each protocol then has its own configuration section. Each one except the device
 
 The settings below appear under most protocols and mean the same thing wherever you see them. **Most people never need to change any of them.** The defaults are chosen to work on the widest range of hardware, and the usual reason to come here is that something is not playing properly.
 
-Two things are true of all of them:
+Two things to know about them:
 
-- They are only visible when the `Show advanced settings` toggle is on
+- Apart from **Playback quality**, they are only visible when the `Show advanced settings` toggle is on
 - Changing one reloads the player, so anything currently playing stops briefly
 
 Not every player shows every setting, and that is normal. A provider can set its own default, or hide a setting where it does not apply. Some also depend on what the player can do, so a player that always streams the queue in one go has no flow mode setting, and a player that reports its own capabilities has no **Sample rates supported by this player** setting. Where a player differs from the defaults below, its own page says so.
 
-AirPlay, Sendspin and Snapcast do not stream over HTTP, so those players show only **Output Channel Mode** from this list. Sendspin players also have their own version of **Flow Mode sample rate**, called **Sample rate selection**. The [Sendspin](/player-support/sendspin/#settings) page describes it.
+AirPlay, Sendspin and Snapcast do not stream over HTTP, so those players show only **Output channel mode** and **Playback quality** from this list. Sendspin players also have their own version of **Flow mode sample rate**, called **Sample rate selection**. The [Sendspin](/player-support/sendspin/#settings) and [Snapcast](/player-support/snapcast/#player) pages describe how **Playback quality** works there.
+
+#### Playback quality
+
+How Music Assistant sends audio to this player, in one of three levels. Each kind of player starts on the level that works best for it, and a player you have not changed follows that level. A level the player cannot play is greyed out with the reason.
+
+**Lossless, uncompressed** is the lossless level that works on the most players. **High quality, compressed** is the most reliable one when a player or the network struggles: pick it on weak Wi-Fi or when playback stutters or stops.
+
+<details>
+<summary>What each level does</summary>
+
+| Level | Behaviour |
+| --- | --- |
+| **Lossless, uncompressed** | Full quality without compression, sent as WAV (PCM on Sendspin and Snapcast). Needs the most bandwidth, so best on a wired connection or good Wi-Fi |
+| **Lossless, compressed** | Full quality in a smaller size, sent as FLAC (ALAC on AirPlay). Easier on Wi-Fi, but not every player plays it reliably |
+| **High quality, compressed** | Much smaller, with a quality loss that is hard to hear, sent as MP3 (AAC on Fully Kiosk, Opus on Sendspin, OGG or Opus on Snapcast) |
+
+</details>
+
+It is the first setting of each protocol, with the settings for radio and live sources right below it. On Sonos, DLNA and Google Cast players the playback quality also decides whether you can pause and seek on the player itself, see [Pausing and seeking on the player itself](#pausing-and-seeking-on-the-player-itself).
+
+#### Playback quality for radio
+
+How Music Assistant sends radio stations to this player. Only shown on players that offer more than one playback quality level.
+
+**Follow the station** is the default and the right choice for almost everyone. A station that sends compressed audio, such as MP3 or AAC, gains nothing from a lossless level, so it is sent compressed. Pick another option if a player does not play radio well this way.
+
+<details>
+<summary>What each option does</summary>
+
+| Option | Behaviour |
+| --- | --- |
+| **Follow the station** *(default)* | A station that is known to send compressed audio is sent compressed. Any other station, lossless or unknown, plays at the level set under **Playback quality** |
+| **Same as playback quality** | Every station plays at the level set under **Playback quality** |
+| **Lossless, uncompressed**, **Lossless, compressed** or **High quality, compressed** | Every station plays at that level |
+
+</details>
+
+#### Playback quality for live sources
+
+How Music Assistant sends live sources, such as [Spotify Connect](/plugins/spotify-connect/) and the [AirPlay Receiver](/plugins/airplay-receiver/), to this player: **Same as playback quality** or one of the three levels. **Lossless, uncompressed** gives the shortest delay before you hear them.
+
+Most players start on **Same as playback quality**; providers that start on **Lossless, uncompressed** say so on their own page. Pick another level if live sources do not play reliably on your player. A level your player cannot play live sources at is greyed out, with the reason next to it.
+
+#### Pausing and seeking on the player itself
+
+This is not a setting of its own. It follows from **Playback quality** and **Enable queue flow mode**, and applies to Sonos (S2), DLNA and Google Cast players.
+
+Normally Music Assistant sends a track as a stream without a known length, which every player can play. A player cannot jump around in such a stream, so a seek made in the player's own app or on its display does nothing, and the player may not show how long the track is. Pausing, seeking and skipping from Music Assistant always work.
+
+With both of the following set, each track is sent as a file with a known length instead:
+
+- **Enable queue flow mode** is off
+- **Playback quality** is **Lossless, uncompressed** or **High quality, compressed**
+
+The player then shows the real length of the track, and you can pause, resume and seek on the player itself: in the Sonos app, on the progress bar of a Cast display, or with the app, remote or buttons of a DLNA player. Music Assistant follows what the player does.
+
+Sonos and Google Cast players start with both settings like this, and so do DLNA players that can be handed their next track ahead of time. A DLNA player that cannot always plays in flow mode.
+
+**Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. So are radio stations, podcasts and audiobooks, a track played at another speed, and everything in flow mode. Google Cast players always use flow mode while crossfade is enabled.
+
+A few things to know:
+
+- A pause made on the player counts as a pause in Music Assistant. Once it lasts longer than **Stop a paused player after (seconds)** in the [playback settings](/settings/playback/), 30 seconds by default, the queue is stopped. Press play in Music Assistant to carry on
+- A player that fails on a stream without a length may play fine this way. If a DLNA player stops, restarts or loops part way through a track, try it
 
 #### Enable queue flow mode
 
@@ -80,7 +146,7 @@ Turn it on if the player leaves a gap between tracks, fails to transition to the
 
 The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains how this differs from letting the player queue the next track itself.
 
-#### Flow Mode sample rate
+#### Flow mode sample rate
 
 Only applies when flow mode is on. A flow stream uses a single sample rate from start to finish, and this decides which one. `Smart` is the default and the right choice for almost everyone.
 
@@ -114,24 +180,6 @@ Turn it on if your player shows nothing useful while flow mode is running. Start
 
 </details>
 
-#### Output codec to use for streaming audio to the player
-
-The format Music Assistant encodes the audio into before sending it. `FLAC` by default, which is lossless.
-
-Change it if the player cannot play FLAC, or to cut down network traffic on a weak Wi-Fi link. A lossy codec is a good first thing to try when playback stutters on wireless players.
-
-<details>
-<summary>What each option does</summary>
-
-| Option | Behaviour |
-| --- | --- |
-| **FLAC (lossless, compressed)** *(default)* | Full quality at a moderate bitrate. The best choice for most players |
-| **MP3 (lossy)** | Smaller bitrate at some quality cost. Use for players that cannot play FLAC, or to save bandwidth |
-| **AAC (lossy)** | Comparable to MP3; pick it for players that prefer AAC |
-| **WAV (uncompressed PCM)** | Highest bandwidth of the four. Only needed for players that cannot handle FLAC |
-
-</details>
-
 #### Sample rates supported by this player
 
 The sample rates and bit depths this player can be sent without resampling. Anything higher is resampled down to fit. `44.1 kHz / 16 bit` and `48 kHz / 16 bit` are selected by default.
@@ -140,17 +188,11 @@ You choose the rates from a drop down list of checkboxes, and the ones you pick 
 
 Rates go up to 384 kHz / 24 bit, though most providers narrow that list to what the device plausibly handles. On most players the selection is a safe starting point rather than something detected from the device, and the higher rates are there for you to try. If your player genuinely supports them, add them and you will get better quality. If playback breaks or the player falls silent, remove them again. Manufacturers vary, so test rather than assume. Some providers do detect the device's capabilities and set this for you, and those pages say so.
 
-#### Output Channel Mode
+#### Output channel mode
 
 Whether the player receives both channels, one channel, or a mono mix of the two. `Stereo` by default.
 
 The usual reason to change it is building a stereo pair from two players. Set one to `Left channel only` and the other to `Right channel only`, then group them.
-
-#### Prefer low-latency WAV for live sources
-
-Sends live sources such as [Spotify Connect](/plugins/spotify-connect/) and the [AirPlay Receiver](/plugins/airplay-receiver/) as uncompressed audio, so there is less delay before you hear them. Off by default on most players; providers that turn it on say so on their own page.
-
-Turn it off if those sources are unreliable on your player; Music Assistant will fall back to the output codec set above.
 
 ## Group Player Settings
 
@@ -173,7 +215,7 @@ There are a number of configurable options for controlling the volume of [announ
 
 ## Player Controls
 
-Each player has a number of options available to control the behaviour of the power, volume and mute controls in the MA UI. By default, if a device supports these controls then that native behaviour will be used or if the control is not supported then it will be disabled in the UI (the setting will indicate NONE). It is also possible to manually disable the controls by changing the setting to NONE. Some of the options require the advanced toggle to be enabled before they can be seen.
+The **Player controls** row opens a page with these settings. Each player has a number of options available to control the behaviour of the power, volume and mute controls in the MA UI. By default, if a device supports these controls then that native behaviour will be used or if the control is not supported then it will be disabled in the UI (the setting will indicate NONE). It is also possible to manually disable the controls by changing the setting to NONE. Some of the options require the advanced toggle to be enabled before they can be seen.
 
 It is possible to map other HA entities to the MA player controls. in order for this to be an option the HA entities need to be first exposed to MA via the settings in the [HA Plugin](/ha-plugin/).
 

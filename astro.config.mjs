@@ -151,6 +151,7 @@ export default defineConfig({
             },
             { label: "Players", slug: "settings/individual-player" },
             { label: "Playback", slug: "settings/playback" },
+            { label: "Tap & play", slug: "settings/tap-and-play" },
             { label: "Player Support", slug: "settings/player-provider" },
             { label: "AI", slug: "settings/ai" },
             { label: "Profile", slug: "settings/profile" },
@@ -354,7 +355,6 @@ export default defineConfig({
           items: [
             { label: "I Want to Help / Donate", slug: "help" },
             { label: "Translations", slug: "help/lokalise" },
-			{ label: "Improve MusicBrainz Data", slug: "help/musicbrainz" },
             {
               label: "Community Extensions",
               slug: "community-extensions",

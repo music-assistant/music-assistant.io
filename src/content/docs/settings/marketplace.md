@@ -54,7 +54,7 @@ Select an entry to see its details: what it does, who created and maintains it, 
 
 - <b>Add.</b> Sets it up, the same way as on its card. Once it is set up, **Manage** opens its settings
 - <b>Documentation.</b> Its documentation
-- <b>Get help.</b> Where to ask questions and report problems: the maintainers' own page when they have one, otherwise the issue tracker of Music Assistant, or for something from the community catalog its repository on GitHub
+- <b>Get help.</b> Where to ask questions and report problems: the maintainers' own page when they have one, otherwise the issue tracker of Music Assistant, or for something from the community catalog the issue tracker of its repository on GitHub
 - <b>Request a change.</b> Asks the Music Assistant team for a change in the feature requests. Only on what the team looks after: a change to something from the community catalog is for its maintainers
 
 Missing something altogether? **Request it** at the bottom of the page opens the feature requests as well.
@@ -139,4 +139,4 @@ Something in the community catalog that breaks the rules? Report it with the <a 
 
 ### Making something for it
 
-Want to build a music source, player support or a plugin and list it in the community catalog? See <a href="https://developers.music-assistant.io/building-a-provider/" target="_blank" rel="noopener noreferrer">Building a provider</a> in the developer documentation.
+Want to build a music source, player support or a plugin and list it in the community catalog? See <a href="https://contributors.music-assistant.io/providers/building-a-provider/" target="_blank" rel="noopener noreferrer">Building a provider</a> on the contributors site.
