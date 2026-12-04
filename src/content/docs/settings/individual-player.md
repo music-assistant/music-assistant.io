@@ -149,7 +149,7 @@ How Music Assistant hands the tracks of a queue to this player. It is shown belo
 | --- | --- |
 | **Track by track, started by Music Assistant** | Music Assistant starts each track when the previous one has ended. There is a short silence between tracks and no crossfade. Each track plays in its own sample rate |
 | **Track by track, queued on the player** | The player gets its next track ahead of time and moves on by itself. The player shows each track and its progress. Gapless and crossfade where the player supports them |
-| **Continuous stream** | The whole queue as one stream, also known as flow mode, in the sample rate of its first track. Gapless and crossfade on every player, and needed for the audio overlay. The player itself may not show which track plays |
+| **Continuous stream** | Music Assistant joins the whole queue into one long stream. This is also known as flow mode. Every song plays at the sample rate of the first song. Gapless playback and crossfade work on every player |
 
 </details>
 
