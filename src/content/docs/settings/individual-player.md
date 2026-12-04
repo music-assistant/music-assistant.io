@@ -157,7 +157,8 @@ Players that can be handed their next track, such as Sonos, Google Cast and Sque
 
 Set it to **Continuous stream** if the player leaves a gap between tracks, fails to move on to the next track, or cannot do gapless playback at all. The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference in more detail.
 
-Music Assistant also plays a continuous stream by itself, whatever this setting says, when crossfade is in use *and* the player cannot do gapless playback on its own, such as Google Cast, and while an [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) plays. Both need one continuous stream. Radio stations and live sources always play as a stream of their own, whatever this setting says.
+Sometimes Music Assistant uses a continuous stream even if you've picked something else. This happens when crossfade is on and the player can't play gapless by itself, which is the case for Google Cast. It also happens while an [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) is playing.
+Radio stations and other live streams ignore this setting and always play as their own stream.
 
 A [group player](/faq/groups/#group-players) has no **Playback method** of its own: it plays the way the speaker that leads it does. A [Universal Group](/faq/groups/#universal-groups) always plays a continuous stream.
 
