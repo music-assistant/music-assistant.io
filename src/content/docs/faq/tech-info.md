@@ -30,7 +30,7 @@ MA needs an integrated loudness value for a track, in LUFS, before it can work o
 
 Tags and provider values take priority over MA's own measurement, and a track that already carries one is not analysed at all. Tags are read when the track is scanned into the library. If you add or change them later, use **Refresh item** on the track to pick up the new values.
 
-Once a value exists from any of these sources it is used, whichever method is selected under [**Settings → Players → Playback**](/settings/playback/#volume-normalization), unless that method is Dynamic, Fixed Gain or Disabled. The methods otherwise differ only in what happens while no value is available yet. Where no value exists and the method allows it, MA falls back to a dynamic normalizer, which is less accurate but will at least prevent a sudden drop or spike in the volume level. Because it adjusts the gain continuously, the volume can be heard to drift within a track until that track has been measured, which is covered under [the volume rises and falls during a track](/faq/troubleshooting/#the-volume-rises-and-falls-during-a-track).
+Once a value exists from any of these sources it is used, whichever method is selected under [**Settings → Players → Playback**](/settings/playback/#volume-normalization), unless that method is Fixed gain or Disabled. The methods otherwise differ only in what happens while no value is available yet. With Automatic, the default, an item without a value of its own starts at the loudness of related audio whose value is known: the other tracks of its album or its artists, the other episodes of its podcast, or other items from the same music service. When nothing related is known it starts at the fixed gain. That level holds for the whole item, apart from at most one slow correction once enough of it has been measured, which is covered under [the volume changes during a track](/faq/troubleshooting/#the-volume-changes-during-a-track).
 
 ### Track gain and album gain
 
@@ -39,7 +39,7 @@ Album gain keeps the relative loudness between the tracks of an album intact, so
 - The track is playing as part of an album that was queued as an album. A single track added to the queue, or a playlist that happens to contain the track, uses track gain
 - Repeat mode is not set to repeat a single track
 - An album loudness value is available for the track
-- The method in use is measurement based, rather than Dynamic or Fixed Gain
+- The method in use is measurement based, rather than Fixed gain
 
 Album loudness only ever comes from file tags or a music provider. MA's own measurement covers the individual track, so a library with no album gain tags normalizes per track. Which of the two was used is shown for the current track in the [Audio Pipeline](/audiopipeline/) view.
 

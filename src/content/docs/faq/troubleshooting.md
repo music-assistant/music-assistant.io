@@ -31,7 +31,7 @@ These configurations may work, but they are not officially supported and can int
 
 **Playback.** If the player is found and starts, but stutters, cuts out, leaves gaps between tracks or shows nothing on its display, see [the player plays, but not properly](#the-player-plays-but-not-properly) below.
 
-**Volume drifting during a track.** If the volume rises and falls within a track the first time you play it, that is expected. See [the volume rises and falls during a track](#the-volume-rises-and-falls-during-a-track) below.
+**Volume changing during a track.** If the volume changes once within a track the first time you play it, that is expected. See [the volume changes during a track](#the-volume-changes-during-a-track) below.
 
 **Authentication.** If it is a music source issue and the source requires authentication then clear the authentication and re-login.
 
@@ -103,29 +103,27 @@ Change one thing at a time, and give it a track or two before deciding it did no
 
 If none of these help, check the [page for your player provider](/player-support/). Each one has a Known Issues section, and some carry troubleshooting steps for problems particular to that device.
 
-## The volume rises and falls during a track
+## The volume changes during a track
 
-This is [volume normalization](/faq/tech-info/#volume-normalization) working without a loudness measurement. It is expected the first time a track is played and it is not a bug, so please do not open an issue for it.
+This is [volume normalization](/faq/tech-info/#volume-normalization) correcting its first estimate. It can happen once, the first time something is played, and it is not a bug, so please do not open an issue for it.
 
-Until Music Assistant has measured a track it adjusts the loudness on the fly, which can be heard as the volume drifting. Most often a quiet intro is lifted and then pulled back when the track gets loud. The track is measured during that first play by the [Loudness Analysis](/audio-analysis/loudness-analysis/) provider, and once the measurement exists a single fixed adjustment is used for the whole track and the variation goes away. Local files are also measured in a nightly background scan, so this mostly affects tracks from streaming services that you have not played before.
+Something Music Assistant has not measured yet starts at the loudness of related audio, such as its album, artist, podcast or music service, or at the fixed gain when nothing related is known. While it plays, the [Loudness Analysis](/audio-analysis/loudness-analysis/) provider measures it. When that measurement shows the estimate was clearly off, the volume moves gradually to the right level, once, and then stays there. For music this is most often a track that turns out louder than its album or artist and is turned down after about a minute. Once measured, it plays at the right level from the start. Local files are also measured in a nightly background scan, so this mostly affects music from streaming services, radio stations and podcasts that you have not played before.
 
 A few things follow from how the measurement is made:
 
 - A track that is skipped shortly after it starts may not have been measured yet. It is measured on a later play instead
 - A track that is resumed part way through is not measured on that play
-- Seeking within a track on its first play can produce a single step in volume, as the track changes over from the on the fly adjustment to the measured one
+- A radio station, podcast episode or audiobook is measured once you have listened to ten minutes of it, also when you started part way through
 
 The [Audio Pipeline](/audiopipeline/) view shows the normalization in use for the current track and where the loudness value came from.
 
 If it keeps happening on tracks you have already played through:
 
-**The method is set to Dynamic.** This always adjusts on the fly and ignores measurements. Change it to `Fallback dynamic` under [**Settings → Players → Playback**](/settings/playback/#volume-normalization).
+**It is a radio station.** A station is measured once you have listened to it for ten minutes. Until then it can be corrected once each time you tune in.
 
-**It is a radio station.** Live radio is rarely measured, so it stays on whichever fallback the radio setting uses.
+**You would rather never hear it.** Set the method to `Fallback fixed gain` under [**Settings → Players → Playback**](/settings/playback/#volume-normalization). Anything without a measurement then plays with the same fixed adjustment from start to finish, and measured items are handled as before. `Measured loudness` also avoids the change, but anything not measured plays at its original loudness, so the volume can jump from one track to the next.
 
-**You would rather never hear it.** Set the method to `Fallback fixed gain`. Tracks without a measurement then play with the same fixed adjustment from start to finish, and measured tracks are handled as before. `Measured loudness` also removes the drift, but unmeasured tracks play at their original loudness, so the volume can jump from one track to the next.
-
-Only report this if the Audio Pipeline view shows a measured loudness value in use for the track and the volume still varies during it.
+Only report this if the Audio Pipeline view shows a measured loudness value in use for the track and the volume still changes during it.
 
 ## All my media is missing 
 

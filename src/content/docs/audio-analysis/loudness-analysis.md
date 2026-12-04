@@ -4,9 +4,9 @@ title: Loudness Analysis
 
 # Loudness Analysis Provider  <img src="/assets/icons/loudness-analysis-icon.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-The **Loudness Analysis** provider measures each track's loudness using FFmpeg's EBU R128 implementation, so Music Assistant can keep perceived volume consistent across tracks from very different sources.
+The **Loudness Analysis** provider measures the loudness of tracks, radio stations, podcast episodes and audiobooks using FFmpeg's EBU R128 implementation, so Music Assistant can keep perceived volume consistent across tracks from very different sources.
 
-It is built in, always on, and cannot be disabled. Measurements run automatically on tracks that do not yet have a loudness value stored. Scanning is done as a background task for tracks from [Local files](/music-providers/local-files/) sources, including those on a network share, and any track is measured while it plays.
+It is built in, always on, and cannot be disabled. Measurements run automatically on tracks that do not yet have a loudness value stored. Scanning is done as a background task for tracks from [Local files](/music-providers/local-files/) sources, including those on a network share, and anything is measured while it plays.
 
 ## What is measured
 
@@ -22,7 +22,7 @@ Album level values come only from those tags or from a music provider. This prov
 
 Tracks shorter than 10 seconds, or whose measurement comes back near silence, are skipped to avoid unreliable values. A track longer than 10 minutes is still measured, using its first 10 minutes.
 
-A track measured during playback gets its value once the whole track has been read, so one that is skipped shortly after it starts, or resumed part way through, is measured on a later play instead. Until then the fallback chosen in the normalization settings applies, and with the default that can be heard as [the volume rising and falling during the track](/faq/troubleshooting/#the-volume-rises-and-falls-during-a-track).
+A track measured during playback gets its value once the whole track, or its first 10 minutes, has been read, so one that is skipped shortly after it starts, or resumed part way through, is measured on a later play instead. A radio station gets its value once you have listened to it for 10 minutes, and a podcast episode or audiobook once 10 minutes of it are measured, wherever you started, or once it is played from its start to its end. Until then the fallback chosen in the normalization settings applies, and with the default that can be heard as [a single, slow change of volume during the first play](/faq/troubleshooting/#the-volume-changes-during-a-track).
 
 ## Measuring a track again
 
