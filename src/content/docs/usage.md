@@ -99,6 +99,8 @@ Turning Autoplay and crossfade on or off is done from the player controls. These
 
 As mentioned shuffle is treated as a setting on the queue, and it stays how you left it. The one exception is media that has its own track order: album, audiobook, podcast, podcast episode and radio/audio source. Starting one of these with play or replace switches shuffle off, so the tracks play in order.
 
+With shuffle on, what you pick with **Play next (keep queue)** still plays right after the current track, in its own order, unless the request itself asks for shuffle, as a Home Assistant action can. **Add to the queue** mixes the new tracks into the rest of the queue behind those picks, and **Play now (keep queue)** shuffles only the tracks you picked, with the rest of the queue behind them.
+
 ### Endless Mix
 
 Endless Mix keeps the music playing by adding tracks similar to what you started from, using the similar tracks features of your streaming sources (Apple Music, Deezer, Spotify, Subsonic, Tidal, or YouTube Music). When this is selected Autoplay is enabled and can't be disabled, and shuffle is disabled and can't be enabled.
