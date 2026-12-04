@@ -48,7 +48,7 @@ Podcasts and audiobooks keep playing from the source you started them from, so y
 
 **Upgrade copies below** sets the lowest quality you want to hear. It is off by default. When the copy that would play is below it, a better copy of the same track plays instead, if there is one, even when the album or playlist plays from another source or **Prefer local** is chosen.
 
-When none of the copies linked to a track reaches the chosen quality, Music Assistant looks for the track on your other streaming services and keeps the copy it finds for the next time. A service that does not have the track is not asked again for a day. The lookup happens while the track before it plays, so only the track you start playback with can take a few seconds longer to begin, 5 seconds at most.
+When none of the copies linked to a track reaches the chosen quality, Music Assistant looks for the track on your other streaming services and keeps the copy it finds for the next time. A service that does not have the track is not asked again for a week. The lookup happens while the track before it plays, so only the track you start playback with can take a few seconds longer to begin, 5 seconds at most.
 
 Only tracks in your library are looked up, and podcasts and audiobooks are not upgraded at all: they keep playing from the source you started them from, so your progress stays with that account.
 
@@ -62,6 +62,15 @@ Only tracks in your library are looked up, and podcasts and audiobooks are not u
 The [Audio Pipeline](/audiopipeline/#basic-view) view shows the same quality levels, where high-bitrate lossy is called Standard quality.
 
 For example, most of your collection is FLAC, but some albums you only have as MP3 files you ripped years ago, and you subscribe to Qobuz. Choose **Prefer local** and set **Upgrade copies below** to **Lossless**. Your FLAC files keep playing, and the tracks you only have as MP3 play from Qobuz when Qobuz has them. A track that is not linked to Qobuz yet is looked up there the first time it plays.
+
+## Tracks and albums a service cannot play
+
+A service sometimes lists a track or an album that it can't play for you, for example one that is blocked in your country, or an album on [iHeartRadio](/music-providers/iheartradio/). Music Assistant then tries to play it from somewhere else:
+
+- **A track in a playlist** stays in the queue when your library has a copy of the same track, or when one of your other streaming services may have it. When it is its turn, the copy in your library plays, or the track is looked up on your other streaming services
+- **An album you press play on** is looked up as a whole on your other streaming services, and plays from the first one that has it. This is only done for an album you play on its own, not for the albums of an artist, a genre or a folder
+
+Only the same track or the same album is accepted, so not everything is found. What is found is remembered without adding it to your library, so the next time it plays without a lookup. A service that does not have it is not asked again for a week. Nothing is looked up for a track or album whose service is only offline for a moment.
 
 ## Seeing which source plays
 

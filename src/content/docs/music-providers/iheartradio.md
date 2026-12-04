@@ -46,7 +46,7 @@ This source brings live stations, podcasts and artist radio into Music Assistant
 - Browsing covers live stations by city and by genre, and podcasts by category
 - Adding or removing a station, artist radio or podcast in Music Assistant follows or unfollows it on iHeartRadio. This only happens when signed in
 - Live stations and podcasts include the adverts iHeartRadio and the broadcaster serve
-- Album pages show the album's tracks, but they cannot be played on demand. Playing individual tracks and albums needs a paid iHeartRadio All Access subscription and is not supported
+- Album pages show the album's tracks, but they cannot be played on demand. Playing individual tracks and albums needs a paid iHeartRadio All Access subscription and is not supported. Pressing play on an album plays it from one of your other streaming services when one of them has the same album, see [Tracks and albums a service cannot play](/source-selection/#tracks-and-albums-a-service-cannot-play)
 - Thumbs up and thumbs down are not supported
 - Live station and podcast quality is set by the broadcaster or publisher and is often lower than artist radio
 
