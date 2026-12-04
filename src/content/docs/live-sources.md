@@ -50,7 +50,7 @@ A live source has a name that says what it is, such as Record player or Spotify 
 - **On its own player** it shows by its name alone. The source list of Living Room shows Record player and Spotify Connect
 - **Elsewhere**, where one line has to say it all, the name of its player follows: Record player (Living Room). That is how it shows in the source list of another player, in now playing on another player or a group, and in Browse
 - **On the Live sources page and in search**, the name of the player is on the second line instead
-- **A live source that belongs to no player**, such as the VBAN Receiver, and a device that is only an input, show by their name alone everywhere
+- **A live source that doesn’t belong to a player**, such as the VBAN Receiver, always shows just it’s name. So does a Sendspin device that only has an input and no speaker.
 
 The input that one speaker offers from another follows the same rule: Line-in on the speaker itself, Line-in (Den) on the others.
 
