@@ -11,7 +11,7 @@ description: What clicking an item does, what pressing play does to the queue, a
 
 ## Click actions
 
-One setting each for artists, albums, tracks, genres, radio stations and playlists decides what clicking one does. `Open it [default]` opens the item, `Play it` starts playing it straight away.
+One setting each for artists, albums, tracks, genres, radio stations, podcast episodes and playlists decides what clicking one does. `Open it` opens the item, `Play it` starts playing it straight away. Tracks, radio stations and podcast episodes start out playing, everything else opening.
 
 Two more decide what playing a track from an album or from a playlist does. `Play from this track onwards [default]` continues with the rest of the album or playlist, `Play only this track` plays just the chosen track.
 
