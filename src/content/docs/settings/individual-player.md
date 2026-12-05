@@ -95,7 +95,7 @@ How Music Assistant sends audio to this player, in one of three levels. Each kin
 
 </details>
 
-It is the first setting of each protocol, with the settings for radio and live sources right below it. On Sonos, DLNA and Google Cast players the playback quality also decides whether you can pause and seek on the player itself, see [Pausing and seeking on the player itself](#pausing-and-seeking-on-the-player-itself).
+It is the first setting of each protocol, with the settings for radio and live sources right below it. On some players, such as DLNA players, the playback quality also decides whether you can pause and seek on the player itself, see [Pausing and seeking on the player itself](#pausing-and-seeking-on-the-player-itself).
 
 #### Playback quality for radio
 
@@ -126,16 +126,16 @@ This is not a setting of its own. It follows from **Playback quality** and **Pla
 
 Normally Music Assistant sends a track as a stream without a known length, which every player can play. A player cannot jump around in such a stream, so a seek made in the player's own app or on its display does nothing, and the player may not show how long the track is. Pausing, seeking and skipping from Music Assistant always work.
 
-With both of the following set, each track is sent as a file with a known length instead:
+With both of the following set, each track is sent with a known length instead, and so is a podcast episode or an audiobook:
 
 - **Playback method** is anything except **Continuous stream**
-- **Playback quality** is **Lossless, uncompressed** or **High quality, compressed**
+- **Playback quality** is **Lossless, uncompressed** or **High quality, compressed**. On Sonos (S2) and Google Cast players, **Lossless, compressed** works as well
 
 The player then shows the real length of the track, and you can pause, resume and seek on the player itself: in the Sonos app, on the progress bar of a Cast display, or with the app, remote or buttons of a DLNA player. Music Assistant follows what the player does.
 
 Sonos and Google Cast players are set up like this by default, and so are DLNA players that can queue up the next song themselves. Other DLNA players use **Continuous stream** by default.
 
-**Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. So are radio stations, podcasts and audiobooks, a track played at another speed, and everything in a continuous stream.
+On a DLNA player, **Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. Radio stations, a track played at another speed and everything in a continuous stream are sent as a stream on every player.
 
 A few things to know:
 
