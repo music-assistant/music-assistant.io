@@ -38,7 +38,7 @@ In addition to the [Individual Player Settings](/settings/individual-player/) an
 - <b>Audio synchronization delay correction.</b> Shifts this player's audio by up to ±500 ms to keep it in sync with the others. Positive values make it play earlier, for example to make up for the delay of an amplifier or TV connected to it; negative values make it play later. Refer to the Player Summary Table to identify which types support sync correction
 - <b>Enable display support.</b> Some Squeezelite hardware has a display and this setting enables support for it
 - <b>Visualization type.</b> The visualisation shown on the display during playback. It only becomes available once display support is enabled
-- <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Starts on **Lossless, uncompressed** for Squeezelite
+- <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Starts on **Lossless, uncompressed** for Squeezelite and on **High quality, compressed** for Squeezebox hardware. Squeezebox hardware gets **Lossless, uncompressed** in CD quality (16 bit, 44.1 kHz) only, and is only offered the levels it can play
 - <b>[Playback quality for live sources](/settings/individual-player/#playback-quality-for-live-sources).</b> Starts on **Lossless, uncompressed** for Squeezelite. If the player cannot play continuous WAV streams, pick another level
 - <b>Allow crossfades between tracks of different sample rates.</b> Only enable this if the player supports it. It applies while **Playback method** is **Track by track, queued on the player**, so it is greyed out on the other methods
 
