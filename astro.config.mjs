@@ -317,6 +317,10 @@ export default defineConfig({
               items: [
                 { label: "AcoustID Lookup", slug: "audio-analysis/acoustid" },
                 {
+                  label: "Dejavu Fingerprint Recognizer",
+                  slug: "audio-analysis/dejavu-fingerprint-recognizer",
+                },
+                {
                   label: "Loudness Analysis",
                   slug: "audio-analysis/loudness-analysis",
                 },
