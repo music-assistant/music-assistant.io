@@ -17,18 +17,18 @@ Connecting your account puts your saved music and playlists into Music Assistant
 
 Spotify audio can be played through two different engines. You choose one while adding the provider and can switch later by re-running the setup.
 
-**Spotify Soloist (official)** — Spotify's own playback engine for devices without a screen, and the default. It works with **every** Premium account, including accounts created since December 2024, and can deliver lossless audio. Setting it up needs a personal API key from the Spotify developer website and a one-off pairing with your Spotify app; the setup guides you through both.
+**Spotify Soloist (official)** — Spotify's own playback engine for devices without a screen, and the default. It works with **every** Premium account and can deliver lossless audio. Setting it up needs a personal API key from the Spotify developer website and a one-off pairing with your Spotify app; the setup guides you through both.
 
 > [!NOTE]
 > Music Assistant may not distribute Soloist as part of its own installation, so it is downloaded from Spotify's servers on your behalf (after your consent in the setup) and updated automatically.
 
-**librespot (community)** — a community-built, reverse-engineered engine. The setup is a bit easier and it starts playing quicker, but it is intended for Premium accounts created **before December 2024** and may stop working whenever Spotify changes things on their end.
+**librespot (deprecated)** — a community-built, reverse-engineered engine that Spotify is phasing out. The setup is a bit easier and it starts playing quicker, but it only works for accounts that already used it in the past year, and Spotify can refuse it at any time.
 
 ### Which one should I pick?
 
 |  | Spotify Soloist | librespot |
 |:--|:--|:--|
-| Accounts created since December 2024 | Works | Usually will not play |
+| Accounts | Every Premium account | Only accounts that used it in the past year |
 | Best audio quality | Lossless, up to 24-bit/44.1 kHz | Ogg Vorbis 320kbps |
 | Setup | Download consent, an API key and pairing | A one-time playback approval |
 | Starting a queue, and seeking | Takes a little longer | Quick |
@@ -73,7 +73,7 @@ Spotify Soloist is preselected for a new setup; setups added before this choice 
 2. Follow the on screen instructions which should take you through the initial flow shown here
 <a href="/assets/screenshots/spotify-phase1.png"><img src="/assets/screenshots/spotify-phase1.png" alt="Preview image" style="width: 800px;"  loading="lazy" /></a>
 
-3. Choose how Spotify audio should be played. `librespot (community)` continues with the one-time playback approval below; `Spotify Soloist (official)` continues with [its own steps](#setting-up-spotify-soloist) instead.
+3. Choose how Spotify audio should be played. `librespot (deprecated)` continues with the one-time playback approval below; `Spotify Soloist (official)` continues with [its own steps](#setting-up-spotify-soloist) instead.
 
 ### librespot: the one-time playback approval
 
@@ -156,7 +156,7 @@ Crossfade is not set here — enable it for the player as usual, and it works th
 
 - Premium is required, including Duo and Family. Free accounts will not work
 - Spotify can hold a personal Client ID back for hours once its allowance is used up. See [Optional: add a personal Client ID](#optional-add-a-personal-client-id)
-- Accounts created around December 2024 and later generally cannot play through librespot, and some older accounts are affected too. If playback fails and you see `Key Error` messages in the log, that is the symptom — choose Spotify Soloist instead
+- Spotify is phasing out librespot: only accounts that already used it in the past year can still play through it. If playback fails and you see `Key Error` messages in the log, choose Spotify Soloist instead
 - On Docker and Home Assistant installs, Soloist pairing can fail because `Music Assistant Pairing` is also announced on internal Docker networks. See the note under [Setting up Spotify Soloist](#setting-up-spotify-soloist)
 - Each Spotify Soloist account plays one thing at a time. Starting Spotify on a second player asks you to stop the first one; a second Spotify account added as its own source has a session of its own
 - While Spotify Soloist is playing, Music Assistant shows up in your Spotify app as a device called `Music Assistant Playback`. Pausing or skipping there interferes with playback, so use Music Assistant's own controls
