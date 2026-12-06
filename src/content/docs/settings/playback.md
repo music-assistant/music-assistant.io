@@ -5,7 +5,7 @@ description: The defaults every player follows, such as smart shuffle, autoplay,
 
 # Playback <img src="/assets/icons/play-button.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-**Settings → Players → Playback** holds the defaults every player follows. What playing an item does is set on [Tap & play](/settings/tap-and-play/), and what clicking one does in each user's [profile](/settings/profile/#tap). Smart shuffle, autoplay, crossfade and volume normalization are set on a global level here and can be overridden for each player in its own [playback settings](/usage/#the-queue). Only administrators see this page.
+**Settings → Players → Playback** holds the defaults every player follows. What playing an item does is set on [Play & queue](/settings/play-and-queue/), and what clicking one does in each user's [profile](/settings/profile/#tap--play). Smart shuffle, autoplay, crossfade and volume normalization are set on a global level here and can be overridden for each player in its own [playback settings](/usage/#the-queue). Only administrators see this page.
 
 Some settings are only shown when the **Show advanced settings** toggle in the header of the **Options** card is on, and the toggle is remembered for your user.
 
@@ -39,7 +39,7 @@ A setting is available to enable Autoplay by default on all queues. Each queue c
 
 - <b>Tracks from a playlist.</b> Tracks are taken from the playlist chosen in the **Autoplay playlist** box, which appears when this option is selected
 
-- <b>Similar artists.</b> When the queue runs out, a similar artist of the last track's artist is added, one with no track in the queue yet. It is queued the same way as playing that artist. With an album order in [<b>Order to play an artist in</b>](/settings/tap-and-play/#which-tracks-play), all its albums play whole, one after the other, if shuffle is off. Autoplay does not change the queue's shuffle. If no similar artist is left, no tracks are added. This option needs a music provider that supplies similar artists
+- <b>Similar artists.</b> When the queue runs out, a similar artist of the last track's artist is added, one with no track in the queue yet. It is queued the same way as playing that artist. With an album order in [<b>Order to play an artist in</b>](/settings/play-and-queue/#which-tracks-play), all its albums play whole, one after the other, if shuffle is off. Autoplay does not change the queue's shuffle. If no similar artist is left, no tracks are added. This option needs a music provider that supplies similar artists
 
 ## Crossfade
 

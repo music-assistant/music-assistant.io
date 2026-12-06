@@ -24,10 +24,6 @@ Preferences that follow your user on every device.
 - <b>Prefer waveform progress bar</b> Show a waveform-style progress bar in the now playing view when audio analysis data is available for the playing track. The data comes from the [Sonic Analysis](/audio-analysis/sonic-analysis/) provider, so the bar only appears on tracks it has analysed. On in Expert mode, off otherwise, until you change it
 - <b>Show A to Z index</b> Show the letters of the alphabet vertically on the right hand side of the artists, albums and tracks views which are used to quickly jump to that starting letter of the items in the list. The index is removed if a search query is entered
 
-### Tap
-
-What clicking an item does, with one setting each for artists, albums, playlists, genres, tracks, radio stations and podcast episodes. `Open it` opens the item, `Play it` starts playing it straight away. Tracks, radio stations and podcast episodes start out playing, everything else opening. How a track from an album or a playlist plays is set on [Tap & play](/settings/tap-and-play/#album-and-playlist-tracks). Guests don't see these settings, as they can't play.
-
 ### Audiobooks
 
 - <b>Show chapter progress.</b> Shows the elapsed and remaining time of the current chapter of an audiobook or podcast episode, instead of the whole item. On by default
@@ -36,6 +32,10 @@ What clicking an item does, with one setting each for artists, albums, playlists
 
 - <b>Volume slider behavior</b> Absolute (default) results in tapping or dragging the bar sets the volume to that position. Relative adjusts up or down from the current volume at half speed
 - <b>Volume haptic feedback.</b> On mobile devices with vibration, enables feedback during volume changes. On by default
+
+## Tap & play
+
+What clicking an item does, with one setting each for artists, albums, playlists, genres, tracks, radio stations and podcast episodes. `Open it` opens the item, `Play it` starts playing it straight away. Tracks, radio stations and podcast episodes start out playing, everything else opening. Your choices follow your user on every device. How a track from an album or a playlist plays is set on [Play & queue](/settings/play-and-queue/#album-and-playlist-tracks). Guests don't see this page, as they can't play.
 
 ## This device
 
