@@ -1,19 +1,17 @@
 ---
 title: "Tap & play"
-description: What clicking an item does, what pressing play does to the queue, and which tracks an artist or album plays
+description: What playing a track from an album or playlist does, what pressing play does to the queue, and which tracks an artist or album plays
 ---
 
 # Tap & play <img src="/assets/icons/play-button.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-**Settings → Players → Tap & play** sets what happens when you click an item or press play on it, for every player. Only administrators see this page. The other defaults every player follows, such as crossfade and autoplay, are on [Playback](/settings/playback/).
+**Settings → Players → Tap & play** sets what happens when you play an item, for every player and every user. Only administrators see this page. What clicking an item does, open it or play it, each user chooses in their [profile](/settings/profile/#tap). The other defaults every player follows, such as crossfade and autoplay, are on [Playback](/settings/playback/).
 
 ![image](/assets/screenshots/settings-tap-and-play.png)
 
-## Click actions
+## Album and playlist tracks
 
-One setting each for artists, albums, tracks, genres, radio stations, podcast episodes and playlists decides what clicking one does. `Open it` opens the item, `Play it` starts playing it straight away. Tracks, radio stations and podcast episodes start out playing, everything else opening.
-
-Two more decide what playing a track from an album or from a playlist does. `Play from this track onwards [default]` continues with the rest of the album or playlist, `Play only this track` plays just the chosen track.
+Two settings decide what playing a track from an album or from a playlist does. `Play from this track onwards [default]` continues with the rest of the album or playlist, `Play only this track` plays just the chosen track.
 
 ## Keeping or replacing the queue
 

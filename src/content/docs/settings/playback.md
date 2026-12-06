@@ -5,7 +5,7 @@ description: The defaults every player follows, such as smart shuffle, autoplay,
 
 # Playback <img src="/assets/icons/play-button.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-**Settings → Players → Playback** holds the defaults every player follows. What clicking or playing an item does is set on [Tap & play](/settings/tap-and-play/). Smart shuffle, autoplay, crossfade and volume normalization are set on a global level here and can be overridden for each player in its own [playback settings](/usage/#the-queue). Only administrators see this page.
+**Settings → Players → Playback** holds the defaults every player follows. What playing an item does is set on [Tap & play](/settings/tap-and-play/), and what clicking one does in each user's [profile](/settings/profile/#tap). Smart shuffle, autoplay, crossfade and volume normalization are set on a global level here and can be overridden for each player in its own [playback settings](/usage/#the-queue). Only administrators see this page.
 
 Some settings are only shown when the **Show advanced settings** toggle in the header of the **Options** card is on, and the toggle is remembered for your user.
 
