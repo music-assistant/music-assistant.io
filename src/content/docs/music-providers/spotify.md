@@ -156,7 +156,7 @@ Crossfade is not set here — enable it for the player as usual, and it works th
 
 - Premium is required, including Duo and Family. Free accounts will not work
 - Spotify can hold a personal Client ID back for hours once its allowance is used up. See [Optional: add a personal Client ID](#optional-add-a-personal-client-id)
-- Spotify is phasing out librespot: only accounts that already used it in the past year can still play through it. If playback fails and you see `Key Error` messages in the log, choose Spotify Soloist instead
+- Spotify is phasing out librespot: only accounts that already used it in the past year can still play through it. When Spotify refuses your account, tracks fail with `Key Error` messages in the log, and after three tracks in a row Music Assistant marks the Spotify source as needing attention. Re-run the setup and choose Spotify Soloist instead
 - On Docker and Home Assistant installs, Soloist pairing can fail because `Music Assistant Pairing` is also announced on internal Docker networks. See the note under [Setting up Spotify Soloist](#setting-up-spotify-soloist)
 - Each Spotify Soloist account plays one thing at a time. Starting Spotify on a second player asks you to stop the first one; a second Spotify account added as its own source has a session of its own
 - While Spotify Soloist is playing, Music Assistant shows up in your Spotify app as a device called `Music Assistant Playback`. Pausing or skipping there interferes with playback, so use Music Assistant's own controls
