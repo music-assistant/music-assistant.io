@@ -30,7 +30,8 @@ Note that the embedded `genre` tag in audio files is applied to the track only, 
 | Album artist | File tags, `album.nfo` |
 | Genres | `album.nfo`, music providers, **The Audio DB**, derived from track tags when the filesystem provider's `Propagate track genres` option is enabled |
 | MusicBrainz Release Group / Album ID | File tags, `album.nfo`, music providers |
-| Description / review | `album.nfo` (`<review>`), music providers, **The Audio DB** |
+| Description | `album.nfo` (`<review>`), music providers, **The Audio DB** |
+| Review | **The Audio DB** |
 | Style, mood, label | **The Audio DB** |
 | Links (Wikipedia, AllMusic, Last.fm, social) | **The Audio DB** |
 | Front cover, disc art | See [Artwork](/metadata/artwork) |
