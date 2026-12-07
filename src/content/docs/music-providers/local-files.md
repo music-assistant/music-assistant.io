@@ -257,10 +257,10 @@ Artwork embedded in your audio files is supported and will be extracted. Artwork
     - For ID3v2.3 and MP4 tags, multiple items should be separated by a semi-colon (this is the only tag splitter supported). In Picard this is an option in OPTIONS >> TAGS >> ID3.
     - For Vorbis (FLAC, OGG), use multiple fields per the [Vorbis spec](https://xiph.org/vorbis/doc/v-comment.html)
     - For ID3v2.4 and APEv2 tags, multiple artists and album artists can be separated by the null character
-- Tag every track with its Album Artist, as that is the most reliable way to keep an album together. When the tag is missing, MA works out the album artist from the other tracks of the same album, which are all the audio files in the album folder (including disc subfolders) that name that album. It uses the first of these that applies, and works it out again for the whole album at the next scan after files are added, changed or removed:
+- Tag every track with its Album Artist, as that is the most reliable way to keep an album together. When the tag is missing, MA works out the album artist from all tracks of the album: the audio files in the album folder (including disc subfolders) that name the same album. When files of the album are added, changed or removed, the next scan works it out again for the whole album. MA uses the first of these that applies:
     - The album artist in an `album.nfo` file in the album folder
     - Various Artists, when every track of the album is marked as a compilation
-    - The artist that all tracks share. A name that every track's artist starts with counts, so an album with tracks by `Queen` and by `Queen & David Bowie` gets `Queen`
+    - The artist that all tracks share as their first artist. A name that every track's artist starts with counts, so an album with tracks by `Queen` and by `Queen & David Bowie` gets `Queen`
     - Various Artists, when the tracks have several different artists. When tracks of different artists have the same disc and track number, the folder holds separate albums with the same name, such as two `Greatest Hits`, and each artist's tracks become an album of their own
 - `.nfo` files with enhanced metadata are supported
 - For multi disc albums it is recommended (but not required) to add folders named “Disc 1”, “Disc 2”, etc beneath a folder with the album name. Artwork for the album can be added to the top level album folder or in the disc folders

@@ -50,7 +50,7 @@ Create a separate provider instance for each content type you want to use.
 
 ### Settings
 
-After setup, the provider settings control which items are imported into the Music Assistant library, how missing album artists are handled, whether album playlists are ignored, and whether track genres are propagated to albums and artists. The **Read all files again** button reads every file again, for when your library does not match your files. On a large library this takes about as long as the first import.
+After setup, the provider settings control which items are imported into the Music Assistant library, whether album playlists are ignored, and whether track genres are propagated to albums and artists. The **Read all files again** button reads every file again, for when your library does not match your files. On a large library this takes about as long as the first import.
 
 ## Known Issues / Notes
 
