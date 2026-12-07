@@ -188,7 +188,7 @@ Music Assistant relies on metadata (artist details, artwork, lyrics) to look its
 
 - MA queries online resources very slowly in the background
 - If your local files are badly tagged or have no images in the music folders, there will be a significant delay until artist thumbs appear
-- If a track has no album artist tag, MA will not attempt to retrieve one from a metadata provider and will use Various Artists by default
+- If a track has no album artist tag, MA will not attempt to retrieve one from a metadata provider. For [Local files](/music-providers/local-files/#tagging-files) it works out the album artist from the other tracks of the album
 
 Music Assistant never modifies the tags in your local files; online metadata retrieval only fills gaps in what your tags provide. See the [Metadata](/metadata/) section for the full detail of which online sources are used and when.
 
