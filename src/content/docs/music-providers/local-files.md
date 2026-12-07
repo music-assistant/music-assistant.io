@@ -375,7 +375,7 @@ Tags are always preferred. When a music file has no `title`, `artist` or `track`
 - When the names do not start with a number but all end with one, as in `Track 01`, that number is the track number and the name stays whole
 - `Artist - Title` gives the artist and the title. The separator must be a hyphen with a space either side: `Artist-Title.mp3` is not split, and the whole name becomes the title with no artist
 - Everything after the first ` - ` is the title, so `Nirvana - Come As You Are - Live.mp3` gives the artist `Nirvana` and the title `Come As You Are` with the version `Live`
-- After a track number, `Artist - Title` is only read when all those files are named that way, as in `01 - Queen - Bohemian Rhapsody.mp3` and `02 - ABBA - Waterloo.mp3`. When only some names hold a ` - `, or all names end in the same words such as ` - Live`, the rest of the name is the title
+- After a track number, `Artist - Title` is only read when all those files are named that way, as in `01 - Queen - Bohemian Rhapsody.mp3` and `02 - ABBA - Waterloo.mp3`. When only some names hold a ` - `, when all names end in the same words such as ` - Live`, or when there is only one such file, the rest of the name is the title
 - A number on its own is never an artist
 - There is no filename or folder fallback for the **album** name, so an untagged file is never grouped into an album. A track number belongs to an album, so it only shows for files that have an album tag. The album artist is only worked out for files that have an album tag
 
