@@ -63,7 +63,7 @@ The best result comes from a loudness measurement of the audio. Tracks tagged wi
 
 Once something has been measured, **Automatic**, **Fallback fixed gain** and **Measured loudness** all use that measurement. They only differ in what happens before then.
 
-A radio station is only measured after you've listened to it for 10 minutes, so until then the radio setting decides its volume. And volume normalization also has to be turned on for each player. These settings control how it works, not whether it's on. [Technical Information](/faq/tech-info/#volume-normalization) explains how the value is chosen, and when the album's value is used instead of the track's.
+A radio station is measured every time you listen to it, and its measurement is saved after 10 minutes, so until then the radio setting decides its volume. With **Automatic**, a station starts at the volume of its last measurement and can be corrected once, slowly, when it sounds louder or quieter than last time. And volume normalization also has to be turned on for each player. These settings control how it works, not whether it's on. [Technical Information](/faq/tech-info/#volume-normalization) explains how the value is chosen, and when the album's value is used instead of the track's.
 
 <b>Fixed/fallback gain for tracks / radio streams (dB).</b>
 

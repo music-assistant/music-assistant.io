@@ -179,7 +179,7 @@ If none of these help, check the [page for your player provider](/player-support
 
 ## The volume changes during a track
 
-This is [volume normalization](/faq/tech-info/#volume-normalization) correcting its first guess. It can happen once, the first time something plays. It isn't a bug, so please don't open an issue for it.
+This is [volume normalization](/faq/tech-info/#volume-normalization) correcting its first guess. It can happen once, the first time something plays, and for a radio station on any play, as stations are measured every time. It isn't a bug, so please don't open an issue for it.
 
 When Music Assistant hasn't measured something yet, it guesses the volume from similar things it has measured, such as the same album, artist, podcast or music service. If it has nothing to go on, it uses the **Fixed gain** level. While it plays, the [Loudness Analysis](/audio-analysis/loudness-analysis/) provider measures it. If the guess was clearly wrong, the volume slowly moves to the right level, once, and then stays there:
 

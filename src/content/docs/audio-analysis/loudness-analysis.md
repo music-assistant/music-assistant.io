@@ -25,7 +25,7 @@ Tracks shorter than 10 seconds, or whose measurement comes back near silence, ar
 When something is measured while it plays, the measurement is only saved once enough of it has played:
 
 - A track is saved once the whole track, or its first 10 minutes, has played. If you skip it early or start part way through, it's measured on a later play.
-- A radio station is saved once you've listened to it for 10 minutes.
+- A radio station is saved once you've listened to it for 10 minutes. It's measured again every time you listen, and each new measurement replaces the saved one, as a station's volume can change from day to day.
 - A podcast episode or audiobook is saved once 10 minutes of it have played, wherever you started, or once it has played from start to end.
 
 Until then, Music Assistant guesses the volume, and you might hear it [change once, slowly, the first time something plays](/faq/troubleshooting/#the-volume-changes-during-a-track).
