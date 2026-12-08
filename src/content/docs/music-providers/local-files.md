@@ -149,7 +149,6 @@ Use the folder name(s) as they appear in OneDrive.
 In addition to the settings outlined above to configure this source, there are additional settings available (note certain options will be greyed out depending upon the content type selected):
 
 - <b>Content type in media folder(s).</b> This setting defines the content type of the source and is necessary for Music, Audiobooks and Podcasts to be correctly identified
-- <b>Action when a track has no album artist tag.</b> In the first instance [tag the files correctly](#tagging-files). MA needs an album artist defined so that the item can be added correctly to the database. Instead of skipping tracks that do not have this information, this setting defines how the situation should be handled when there is no tagged album artist or single album artist in a `album.nfo` file. By default, `Various Artists` will be used but the other options available are `Track Artist` and `Folder name (if possible)`. Changing this setting reads all files of the source again straight away, so the albums already in your library follow the new choice too
 - <b>Ignore playlists with album tracks within album folders.</b> Some users have a playlist per album. For large collections this results in an unusable Playlist View. To avoid this situation, this setting, which is enabled by default, will result in playlists which are more than one level below the root folder of the source to be ignored
 - <b>Sync library artists/albums from this source to Music Assistant.</b> Whether to synchronize all artists/albums from the local source. 
 - <b>Import tracks/files into the Music Assistant library.</b> Define if the import of tracks/files is desired. When not importing into the library, tracks can still be manually browsed using the Browse feature. Note that by adding a Track into the Music Assistant library, the track artists and album will always be imported as well
@@ -258,7 +257,11 @@ Artwork embedded in your audio files is supported and will be extracted. Artwork
     - For ID3v2.3 and MP4 tags, multiple items should be separated by a semi-colon (this is the only tag splitter supported). In Picard this is an option in OPTIONS >> TAGS >> ID3.
     - For Vorbis (FLAC, OGG), use multiple fields per the [Vorbis spec](https://xiph.org/vorbis/doc/v-comment.html)
     - For ID3v2.4 and APEv2 tags, multiple artists and album artists can be separated by the null character
-- MA requires the Album Artist tag to be set. If that tag is not set then what happens to those tracks when the provider is scanned depends on the `Action when a track has no album artist tag` setting for the local provider. Changing that setting reads all files of the source again, so the albums already in your library follow it too
+- Tag every track with its Album Artist, as that is the most reliable way to keep an album together. When the tag is missing, MA works out the album artist from all tracks of the album: the audio files in the album folder (including disc subfolders) that name the same album. When files of the album are added, changed or removed, the next scan works it out again for the whole album. MA uses the first of these that applies:
+    - The album artist in an `album.nfo` file in the album folder
+    - Various Artists, when every track of the album is marked as a compilation
+    - The artist that all tracks share as their first artist. A name that every track's artist starts with counts, so an album with tracks by `Queen` and by `Queen & David Bowie` gets `Queen`
+    - Various Artists, when the tracks have several different artists. When tracks of different artists have the same disc and track number, the folder holds separate albums with the same name, such as two `Greatest Hits`, and each artist's tracks become an album of their own
 - `.nfo` files with enhanced metadata are supported
 - For multi disc albums it is recommended (but not required) to add folders named “Disc 1”, “Disc 2”, etc beneath a folder with the album name. Artwork for the album can be added to the top level album folder or in the disc folders
 - If there is nothing added to the disc tag then the disc number will not be shown in the display
@@ -307,7 +310,8 @@ Whether or not MBIDs are present, the artist names themselves need to be encoded
 
 | Tag | Importance | Why it matters |
 |:--|:--|:--|
-| Title<br />Artist<br />Album<br />Album Artist<br />Track number | Mandatory | Required for basic functionality of Music Assistant |
+| Title<br />Artist<br />Album<br />Track number | Mandatory | Required for basic functionality of Music Assistant |
+| Album Artist | Strongly recommended | Without it MA works out the album artist from the tracks of the album, which is only a best guess for an album with several artists |
 | Artists | Strongly recommended<br />for ID3 tags | Required for ID3 tags to disambiguate multiple artist names on the one item |
 | Album Artists | Recommended<br />for MP4 tags | Disambiguates multiple album artist names on the one item |
 | Album Artist Sort Order<br />Artist Sort Order | Strongly recommended | Required for some sorting options in the UI |
@@ -371,7 +375,7 @@ Tags are always preferred. When a file has no `title`, `artist` or `track` tag a
 - The separator must be a hyphen with a space either side. `Artist-Title.mp3` is not split, and the whole name becomes the title with no artist
 - Everything before the first ` - ` is the artist and the next segment is the title. Further segments are discarded, so `Nirvana - Come As You Are - Live.mp3` imports as `Come As You Are` and the `Live` marker is lost
 - Do not put a track number in the filename. A leading number is read as the artist, so `01 - Come As You Are.mp3` gives the artist `01`, and `01 - Nirvana - Come As You Are.mp3` gives the artist `01` and the title `Nirvana`
-- There is no filename or folder fallback for the **album** name, so an untagged file is never grouped into an album. The `Action when a track has no album artist tag` setting covers the album *artist* only, and only once an album tag exists
+- There is no filename or folder fallback for the **album** name, so an untagged file is never grouped into an album. The album artist is only worked out for files that have an album tag
 
 </details>
 
