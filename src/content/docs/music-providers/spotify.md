@@ -17,18 +17,18 @@ Connecting your account puts your saved music and playlists into Music Assistant
 
 Spotify audio can be played through two different engines. You choose one while adding the provider and can switch later by re-running the setup.
 
-**Spotify Soloist (official)** — Spotify's own playback engine for devices without a screen, and the default. It works with **every** Premium account, including accounts created since December 2024, and can deliver lossless audio. Setting it up needs a personal API key from the Spotify developer website and a one-off pairing with your Spotify app; the setup guides you through both.
+**Spotify Soloist (official)** — Spotify's own playback engine for devices without a screen, and the default. It works with **every** Premium account and can deliver lossless audio. Setting it up needs a personal API key from the Spotify developer website and a one-off pairing with your Spotify app; the setup guides you through both.
 
 > [!NOTE]
 > Music Assistant may not distribute Soloist as part of its own installation, so it is downloaded from Spotify's servers on your behalf (after your consent in the setup) and updated automatically.
 
-**librespot (community)** — a community-built, reverse-engineered engine. The setup is a bit easier and it starts playing quicker, but it is intended for Premium accounts created **before December 2024** and may stop working whenever Spotify changes things on their end.
+**librespot (deprecated)** — a community-built, reverse-engineered engine that Spotify is phasing out. The setup is a bit easier and it starts playing quicker, but it only works for accounts that already used it in the past year, and Spotify can refuse it at any time.
 
 ### Which one should I pick?
 
 |  | Spotify Soloist | librespot |
 |:--|:--|:--|
-| Accounts created since December 2024 | Works | Usually will not play |
+| Accounts | Every Premium account | Only accounts that used it in the past year |
 | Best audio quality | Lossless, up to 24-bit/44.1 kHz | Ogg Vorbis 320kbps |
 | Setup | Download consent, an API key and pairing | A one-time playback approval |
 | Starting a queue, and seeking | Takes a little longer | Quick |
@@ -45,7 +45,7 @@ Spotify Soloist is preselected for a new setup; setups added before this choice 
 | Subscription FREE | No |
 | Self-Hosted Local Media | No |
 | Media Types Supported | Artists, Albums, Tracks, Playlists, Podcasts, Audiobooks |
-| [Recommendations](/ui/#view---discover) Supported | No |
+| [Recommendations](/ui/#view---discover) Supported | Yes |
 | Lyrics Supported | No |
 | [Endless Mix](/ui/#track-menu) | Yes |
 | Artist Top Tracks Support                       |            Yes                     |
@@ -57,7 +57,9 @@ Spotify Soloist is preselected for a new setup; setups added before this choice 
 ### Other
 
 - Searching the Spotify catalogue is possible
-- "New Releases" and "Genres and Moods" folders are available in the Browse view
+- "New Releases", "Genres and Moods", "Recently Played", and "Recently Played Albums & Playlists" folders are available in the Browse view
+- A **Recently played on Spotify** row is available on the Home/Discover view (and under Browse as **Recently Played**). This shows what has been played on Spotify from all sources, not just Music Assistant — if you only play Spotify from Music Assistant, it may appear to duplicate the existing **Recently played** row
+- A **Recently played albums and playlists on Spotify** row is available on the Home/Discover view (and under Browse as **Recently Played Albums & Playlists**). This shows the albums and playlists those recently played tracks were started from, most recent first. Spotify only reports the last 50 tracks, and a track only appears once it has finished playing. Tracks started from search, the queue or a radio, and tracks played through Music Assistant, have no album or playlist attached and are not represented
 - Items in your Spotify library (including the Liked Songs playlist) will be added to the Library in Music Assistant
 - Adding an item from Spotify to the Music Assistant Library will also add it to "Your Library" in Spotify
 - Marking an item as a favourite in Music Assistant will also add it to the MA Library and "Your Library" in Spotify
@@ -71,7 +73,7 @@ Spotify Soloist is preselected for a new setup; setups added before this choice 
 2. Follow the on screen instructions which should take you through the initial flow shown here
 <a href="/assets/screenshots/spotify-phase1.png"><img src="/assets/screenshots/spotify-phase1.png" alt="Preview image" style="width: 800px;"  loading="lazy" /></a>
 
-3. Choose how Spotify audio should be played. `librespot (community)` continues with the one-time playback approval below; `Spotify Soloist (official)` continues with [its own steps](#setting-up-spotify-soloist) instead.
+3. Choose how Spotify audio should be played. `librespot (deprecated)` continues with the one-time playback approval below; `Spotify Soloist (official)` continues with [its own steps](#setting-up-spotify-soloist) instead.
 
 ### librespot: the one-time playback approval
 
@@ -115,7 +117,11 @@ Choosing Soloist replaces the playback approval above with three steps of its ow
 > Pair from a Spotify app signed in to the **same account** you connected in the first step, so your music library and the audio come from the same place. Music Assistant checks this and will ask you to pair again if the accounts do not match.
 
 > [!NOTE]
-> Not seeing `Music Assistant Pairing`? Make sure the device running the Spotify app is on the same network as the Music Assistant server.
+> Not seeing `Music Assistant Pairing`, or stuck on "Connecting"? Make sure the device running the Spotify app is on the same network as the Music Assistant server.
+>
+> If it is, the likely cause is Docker networking. Both the Home Assistant app and the Docker container share their host's networks, and these usually include internal Docker networks your phone or computer cannot reach. Soloist cannot be limited to one network, so it announces `Music Assistant Pairing` on all of them, and the Spotify app may try one of the unreachable addresses. The device then never appears, or it hangs on "Connecting" until the setup times out.
+>
+> Which address gets used varies, so it is worth another go. Run the setup again and pair from a different device: a phone instead of a computer, or the other way round. Keep trying until one connects. You only need to pair once.
 
 ### Optional: add a personal Client ID
 
@@ -138,10 +144,11 @@ Most people do not need a personal Client ID.
 
 Refer to the [Library Import Control](/music-providers/#library-import-control) settings.
 
-Two extra settings appear when Spotify Soloist is the playback engine:
+Three extra settings appear when Spotify Soloist is the playback engine:
 
 - **Streaming quality** — the highest quality Spotify is asked to stream, defaulting to `Lossless`. This is a ceiling rather than a promise: Spotify still picks something lower on a slow connection, when a song has no file at that quality, or when your plan does not include it. Podcasts and audiobooks are always Ogg Vorbis. Takes effect the next time playback starts.
 - **Enable Spotify's volume normalization** — on by default. Spotify evens out the loudness between songs using values computed for its whole catalogue, and Music Assistant then leaves the level alone instead of correcting it twice, which also makes songs start noticeably quicker. Turn it off to have Music Assistant do it instead, the same way it does for every other music source. Either way it only applies while volume normalization is enabled for the queue.
+- **When this account is already playing on another device** — Spotify plays an account in one place at a time. When the account is already playing somewhere else, such as on a phone or in a car, Music Assistant first plays the track from another account or music source you can use, for example a Spotify account shared with you that is set to step in when your own account is busy (see [Which account plays](/settings/user-management/#which-account-plays)). This setting decides what happens when there is none: `Take over playback`, the default, starts it here and stops it on the other device. `Leave it playing` does not start, and Music Assistant tells you which device the account is playing on.
 
 Crossfade is not set here — enable it for the player as usual, and it works the same as for every other music source.
 
@@ -149,12 +156,12 @@ Crossfade is not set here — enable it for the player as usual, and it works th
 
 - Premium is required, including Duo and Family. Free accounts will not work
 - Spotify can hold a personal Client ID back for hours once its allowance is used up. See [Optional: add a personal Client ID](#optional-add-a-personal-client-id)
-- Accounts created around December 2024 and later generally cannot play through librespot, and some older accounts are affected too. If playback fails and you see `Key Error` messages in the log, that is the symptom — choose Spotify Soloist instead
-- Spotify Soloist cannot be used on hosts with Docker bridge networks  
+- Spotify is phasing out librespot: only accounts that already used it in the past year can still play through it. If playback fails and you see `Key Error` messages in the log, choose Spotify Soloist instead
+- On Docker and Home Assistant installs, Soloist pairing can fail because `Music Assistant Pairing` is also announced on internal Docker networks. See the note under [Setting up Spotify Soloist](#setting-up-spotify-soloist)
 - Each Spotify Soloist account plays one thing at a time. Starting Spotify on a second player asks you to stop the first one; a second Spotify account added as its own source has a session of its own
 - While Spotify Soloist is playing, Music Assistant shows up in your Spotify app as a device called `Music Assistant Playback`. Pausing or skipping there interferes with playback, so use Music Assistant's own controls
 - With Spotify Soloist, starting a queue or seeking takes a little longer than with librespot
 - When you first save the source, Music Assistant checks whether your account has audiobooks. If it does, audiobook options appear the next time you open the settings
-- Spotify does not give Music Assistant any recommendations, so the Discover view will have nothing from Spotify in it
+- Spotify does not provide personalized recommendation mixes or radio stations; only **Recently played on Spotify** and **Recently played albums and playlists on Spotify** appear in Discover/Home
 - Spotify does not tell Music Assistant what genre anything is
 - Podcast transcripts are not available

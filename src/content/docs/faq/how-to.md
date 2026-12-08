@@ -12,7 +12,7 @@ After a track has been played by MA once then data is retained for volumes to be
 
 The method, the target level and the fixed gain values are set under [**Settings → Players → Playback**](/settings/playback/#volume-normalization). Turning normalization on or off lives there too and can be overridden for [one queue](/usage/#the-queue).
 
-More details [here](/faq/tech-info/#volume-normalization). If the volume rises and falls within a track the first time you play it, see [Troubleshooting](/faq/troubleshooting/#the-volume-rises-and-falls-during-a-track).
+More details [here](/faq/tech-info/#volume-normalization). If the volume changes partway through a song the first time you play it, see [Troubleshooting](/faq/troubleshooting/#the-volume-changes-during-a-track).
 
 ## Have my music continue if I change rooms
 
@@ -26,7 +26,7 @@ There are three options.
 
 ## Shuffle Spotify/Playlist/YouTube etc
 
-You don't shuffle the music sources; you [enable shuffle on the queue](/usage/#shuffle) for the player, and whatever gets added to the queue then plays shuffled. Enable shuffle from within MA by selecting the Shuffle Icon on the [Player Bar](/ui/#player-bar).
+You don't shuffle the music sources; you [enable shuffle on the queue](/usage/#shuffle) for the player, and whatever gets added to the queue then plays shuffled. What you pick with **Play next (keep queue)** still plays right after the current track, in its own order. Enable shuffle from within MA by selecting the Shuffle Icon on the [Player Bar](/ui/#player-bar).
 
 For Home Assistant automations you can also do it with YAML:
 ``` yaml
@@ -101,13 +101,13 @@ Thanks to <a href="https://github.com/Aasikki" target="_blank" rel="noopener nor
 
 ## Create a Stereo Pair
 
-Make the pair in the app of your speakers. For brands such as Sonos, Google Cast and [Apple HomePods](/player-support/airplay/#homepods-and-apple-tvs), Music Assistant shows a stereo pair as one player, and does the same for a home theater set of a soundbar with surround speakers or a subwoofer. The speakers divide the channels among themselves. The settings page of such a player names it a multi-channel player and shows the layout of its speakers, for example `Stereo pair` or `5.1`.
+Make the pair in the app of your speakers. For brands such as Sonos, Google Cast, WiiM and [Apple HomePods](/player-support/airplay/#homepods-and-apple-tvs), Music Assistant shows a stereo pair as one player, and does the same for a home theater set of a soundbar with surround speakers or a subwoofer. The speakers divide the channels among themselves. The settings page of such a player names it a multi-channel player and shows the layout of its speakers, for example `Stereo pair` or `5.1`.
 
 The other speakers of a set are not players of their own. A speaker that was a player before it joined a set loses that player together with its settings, and shows up as a new player when you take the set apart again.
 
-Two Sendspin speakers are combined into a stereo pair in Music Assistant itself: in the settings of one of them, open the ⋮ menu of its Sendspin output, select `Make multi-channel player…` and pick the other speaker. See [Stereo Pairs](/player-support/sendspin/#stereo-pairs) on the Sendspin page.
+Two Sendspin speakers are combined into a stereo pair in Music Assistant itself: in the settings of one of them, open the ⋮ menu of its Sendspin output, select `Make multi-channel player…` and pick the other speaker. A third Sendspin speaker can be their subwoofer. See [Stereo Pairs](/player-support/sendspin/#stereo-pairs) on the Sendspin page.
 
-For other speakers that play in perfect sync and show the `Output Channel Mode` in the Protocol Settings of the individual player, give each of the two players its own channel and group them as a [Sync Group](/faq/groups/#sync-groups).
+For other speakers that play in perfect sync and show the `Output channel mode` in the Protocol Settings of the individual player, give each of the two players its own channel and group them as a [group player](/faq/groups/#group-players).
 
 ## Access my music on Nextcloud?
 
@@ -190,7 +190,7 @@ data:
 
 Similarly, if the album name is ambiguous you can specify the artist name first (`Queen - Greatest Hits`)
 
-You can also use the `music_assistant.search` or `music_assistant.get_library` actions and the URI will be shown in the results. The URI is also shown in the [Source Details section](/ui/#source-details) at the bottom of the item views and can be copied to the clipboard using the chain link icon. You can also click on the in-library icon in the header row for the item and this will also copy the URI to the clipboard.
+You can also use the `music_assistant.search` or `music_assistant.get_library` actions and the URI will be shown in the results. With [Expert mode](/settings/profile/#preferences) on, the URI is also shown in the [Source Details section](/ui/#source-details) at the bottom of the item views and can be copied to the clipboard using the chain link icon. You can also click on the in-library icon in the header row for the item and this will also copy the URI to the clipboard.
 
 > [!NOTE]
 > URIs which begin with `media-source://` are HA URIs and should not be used when targetting MA player entities. Doing so will result in inconsistent behaviour.
@@ -307,23 +307,16 @@ script:
 
 ### Play an album shuffled
 
-[Shuffle is turned off automatically](/usage/#shuffle) when selecting `play` or `replace` and the item is an album (or other ordered item) so `add` needs to be used. For example:
+[Shuffle is turned off automatically](/usage/#shuffle) when selecting `play` or `replace` and the item is an album (or other ordered item). To play it shuffled anyway, set `shuffle: true` on the `music_assistant.play_media` action, which also leaves shuffle on for the queue. For example:
 
 ```
 actions:
-  - action: media_player.shuffle_set
+  - action: music_assistant.play_media
     target:
       entity_id: media_player.home_assistant_voice
     data:
-      shuffle: true
-  - data:
-      enqueue: add
       media_type: album
       media_id: Dark Side of the Moon
-    target:
-      entity_id: media_player.home_assistant_voice
-    action: music_assistant.play_media
-  - action: media_player.media_play
-    target:
-      entity_id: media_player.home_assistant_voice
+      enqueue: replace
+      shuffle: true
 ```

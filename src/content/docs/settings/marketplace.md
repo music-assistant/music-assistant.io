@@ -41,7 +41,7 @@ The card of an entry says who made it: **by the Music Assistant team**, or by it
 - <b>Beta.</b> It is complete, but not fully tested and may still have bugs
 - <b>Alpha.</b> It is early in its development and not ready for everyday use
 - <b>Experimental.</b> It may change at any time or break often, for example because the service it uses keeps changing. Not recommended for everyday use
-- <b>Unmaintained.</b> Nobody looks after it any more, so it gets no updates or support and may stop working. The Music Assistant team is looking for someone to take it over
+- <b>Unmaintained.</b> Nobody looks after it any more, so it gets no updates or support and may stop working. The Music Assistant team is looking for someone to <a href="https://contributors.music-assistant.io/start/how-the-project-is-organized/#become-a-maintainer" target="_blank" rel="noopener noreferrer">take it over</a>
 - <b>Added.</b> You have set it up already
 
 An entry without a stage badge is stable. A card also shows what the entry offers, such as **Library** or **Radio** for a music source and **Scrobbling** for a plugin.
@@ -54,7 +54,7 @@ Select an entry to see its details: what it does, who created and maintains it, 
 
 - <b>Add.</b> Sets it up, the same way as on its card. Once it is set up, **Manage** opens its settings
 - <b>Documentation.</b> Its documentation
-- <b>Get help.</b> Where to ask questions and report problems: the maintainers' own page when they have one, otherwise the issue tracker of Music Assistant, or for something from the community catalog its repository on GitHub
+- <b>Get help.</b> Where to ask questions and report problems: the maintainers' own page when they have one, otherwise the issue tracker of Music Assistant, or for something from the community catalog the issue tracker of its repository on GitHub
 - <b>Request a change.</b> Asks the Music Assistant team for a change in the feature requests. Only on what the team looks after: a change to something from the community catalog is for its maintainers
 
 Missing something altogether? **Request it** at the bottom of the page opens the feature requests as well.
@@ -119,7 +119,7 @@ In the Installed view, an entry can carry one of these labels:
 
 - <b>Blocked.</b> It was found to break the rules, so it no longer runs on your server. The reason is shown, with **Read more** where there is more to read. Its settings and your library stay. Remove it; when its maintainers fix the cause, the community catalog can list it again
 - <b>Withdrawn.</b> The community catalog no longer offers it. It keeps running until you remove it, but gets no more updates
-- <b>Not running.</b> It is installed, but your server does not run it. The text below it says why, for example that it is not available for this version of Music Assistant, and, where there is something you can do, what
+- <b>Not running.</b> It is installed, but your server does not run it. The text below it says why, for example that it is not available for this version of Music Assistant, and, where there is something you can do, what. When a newer version is on offer, **Update** installs it
 
 ### Something moved to the community catalog
 
@@ -139,4 +139,4 @@ Something in the community catalog that breaks the rules? Report it with the <a 
 
 ### Making something for it
 
-Want to build a music source, player support or a plugin and list it in the community catalog? See <a href="https://developers.music-assistant.io/building-a-provider/" target="_blank" rel="noopener noreferrer">Building a provider</a> in the developer documentation.
+Want to build a music source, player support or a plugin and list it in the community catalog? See <a href="https://contributors.music-assistant.io/providers/building-a-provider/" target="_blank" rel="noopener noreferrer">Building a provider</a> on the contributors site.

@@ -33,7 +33,7 @@ The settings open on a list of sections, shown as cards or as a list (switch wit
 
 - **[Marketplace](/settings/marketplace/)**. Where music sources, player support, metadata, plugins and audio analysis are found and added. For administrators, and for users whose role lets them add music sources of their own
 - **[Music](/settings/music-provider-settings/)**. Your music sources, and the settings of the library, genres, [metadata](/settings/metadata-provider-settings/) and audio analysis. Users whose role lets them have music sources see it too, with their own sources and the ones shared with them
-- **[Players](/settings/individual-player/)**. The settings of each player, where group players are created, and the [Playback](/settings/playback/) and [Player support](/settings/player-provider/) pages
+- **[Players](/settings/individual-player/)**. The settings of each player, where group players are created, and the [Playback](/settings/playback/), [Tap & play](/settings/tap-and-play/) and [Player support](/settings/player-provider/) pages
 - **[Plugins](/plugins/)**. The plugins that are set up. Its add button opens the Marketplace. For administrators
 - **[AI](/settings/ai/)**. The default AI engines, what uses AI, the AI services and access for AI assistants. For administrators
 - **[Profile](/settings/profile/)**. Your own account, and how the app looks for you. Every user has it
@@ -41,7 +41,7 @@ The settings open on a list of sections, shown as cards or as a list (switch wit
 - **[System](/settings/core/)**. The network, [Remote Access](/settings/remote-access/), [Storage](/settings/storage/), Home Assistant, background tasks and diagnostics. For administrators
 - **[About](/settings/about/)**. Version information, credits and more
 
-The settings pages all look alike. A header names the page, with its buttons on the right and, on some pages, a ⋮ menu with options such as **Reset to defaults**. A page that leads to other pages shows them as tiles at the top. A page with settings has one **Options** card with all of the settings, grouped under headings, and a **Save** button below it, unless every setting on it is saved the moment it changes. The **Show advanced settings** toggle in the header of the Options card reveals the settings most people never need, and the choice is remembered for your user. Pages that also hold a list, such as Metadata, Audio analysis and Background tasks, put their settings and status in rows at the top that open in place, with the list below. The page of a music source, player support, plugin or player also has a **Documentation** button that opens the matching page here.
+The settings pages all look alike. A header names the page, with its buttons on the right and, on some pages, a ⋮ menu with options such as **Reset to defaults**. A page that leads to other pages shows them as tiles at the top. A page with settings has one **Options** card with all of the settings, grouped under headings. As soon as there is something to save, a bar with **Save** appears at the bottom of the page; settings in a dialog or in a row that opens in place have their **Save** below them. The **Show advanced settings** toggle in the header of the Options card reveals the settings most people never need, and the choice is remembered for your user. Until you choose, it follows [Expert mode](/settings/profile/#preferences). Pages that also hold a list, such as Metadata, Audio analysis and Background tasks, put their settings and status in rows at the top that open in place, with the list below. The page of a music source, player support, plugin or player also has a **Documentation** button that opens the matching page here.
 
 At the bottom of the list, administrators find **Run the setup wizard again**, which starts the wizard again at its first question, and other users **Show the welcome again**. A [paused setup](/first-run/#pausing-the-setup) continues where you left off with **Resume** on the **Setup paused** message.
 
@@ -74,7 +74,7 @@ The heart shows your own favorite state for the playing track: filled for a favo
 
 When lyrics are available for the track being played then the LYRICS selectable label will be shown in white. Upon selection, the queue will be replaced by the lyrics which will be in sync with the music when timing information is available. Accurate lyric selection is contingent upon the metadata providers and may not be accurate for alternate versions of a song. Adjustment to the lyric timing is available in the ⋮ menu.
 
-The Autoplay and Crossfade toggleable buttons allow quick access to the behaviour configured at the global level or for the particular queue. [Playback settings for each player](/usage/#the-queue) are available in the ⋮ menu. Autoplay will be turned off and disabled if Repeat One or Repeat All is selected.
+The Autoplay and Crossfade toggleable buttons allow quick access to the behaviour configured at the global level or for the particular queue. [Playback settings for each player](/usage/#the-queue) are available in the ⋮ menu. Autoplay will be turned off and disabled if Repeat One or Repeat All is selected. Crossfade is greyed out when the [Playback method](/settings/individual-player/#playback-method) of the player cannot crossfade. Crossfade is greyed out when the player's Playback method doesn't allow it. Hover over the button, or tap it, to see why. The message tells you to set the player's Playback method to **Continuous stream**. For a group, it tells you which player leads the group, because that's the one to change.
 
 A sleep timer is also available in the ⋮ menu, which will stop playback after the selected period.
 
@@ -98,9 +98,9 @@ When a [player group](/faq/groups/) is powered on the members of that group will
 
 There are four ways to group players
 
-1.   **[TEMPORARY SYNC GROUP.](/faq/groups/#temporary-sync-group)** As shown in the [Player List](#player-list) section players can be linked via the checkbox in the player list. Only like player types that support synced playback are allowed to be joined. These players will then play in sync. It should be noted that when players are grouped in this way only the main player holds the queue. 
-2.   **[SYNC GROUP.](/faq/groups/#sync-groups)** Create a (permanent) group player from the players list in the settings; its members are then set on the [player's own settings page](/settings/individual-player/). In addition to playing in sync the group will also keep the queue on the group player instead of one of its child players.
-3.   **[UNIVERSAL GROUP.](/faq/groups/#universal-groups)** This allows grouping of dissimilar player provider types but carefully note the potential limitations on the linked page.
+1.   **[GROUP PLAYER.](/faq/groups/#group-players)** Select **Add group player** in **Settings → Players**, name the group and tick its speakers. Music Assistant only offers the speakers that can play in sync together, so there is no type of group to choose. The group shows up as a player of its own and keeps its own queue.
+2.   **[TEMPORARY SYNC GROUP.](/faq/groups/#temporary-sync-group)** Join other speakers to the one that is playing with the group button in the player bar. These players will then play in sync. It should be noted that when players are grouped in this way only the main player holds the queue.
+3.   **[UNIVERSAL GROUP.](/faq/groups/#universal-groups)** This allows grouping of players that cannot play in sync, once the Universal Group Player provider is added, but carefully note the potential limitations on the linked page.
 4.   **NATIVE GROUP.** Use the native functionality to group players offered by some player provider types (e.g. Google Cast)
 
 > [!NOTE]
@@ -117,6 +117,8 @@ Clicking/touching the Play Button will either execute the default play action fo
 
 - the first time the MA view is entered; or
 - if the player is not playing (or paused)
+
+The play menu offers three ways to play: **Play Now**, **Play Next** and **Add to the queue**. **Play Now** keeps or replaces the queue as set on [Tap & play](/settings/tap-and-play/#keeping-or-replacing-the-queue). With [Expert mode](/settings/profile/#preferences) on, the menu lists every way to play, such as **Play now (keep queue)** and **Play now (replace queue)**.
 
 > [!NOTE]
 > If there is ever uncertainty as to whether the item will immediately start playing use a right click or long press to bring up the menu.
@@ -212,7 +214,7 @@ The creation of links within the MA library to other identical items in the MA l
 
 Incorrect mappings can be removed via the delete option in the ⋮ menu. For local files incorrect links may occur if the source file isn't [comprehensively tagged](/music-providers/local-files/#tagging-files).
 
-The ID shown against the streaming source may be used in automations and scripts and is obtainable by pressing the ⋮ icon on the right. Also in this menu, for streaming sources, is an external link which opens the page for the item on the source provider.
+Each row shows the source, a **Library** badge when the item is in your library at that source, and the hi-res icon for hi-res audio. Without [Expert mode](/settings/profile/#preferences), selecting a row opens the item's page at the source, when the source has one. With it, a row also shows the audio format of a track and the item's ID at the source, with a button to play a sample. The ID may be used in automations and scripts and is obtainable by pressing the ⋮ icon on the right. Also in this menu, for streaming sources, is an external link which opens the page for the item on the source provider.
 
 ## View - Individual Track
 
@@ -249,6 +251,8 @@ The Radio view shows streaming radio stations that are available in the MA libra
 ## View - Browse
 
 Entering the Browse view will present a list of the installed [Music Sources](/music-providers/) that have a browse capability. Selecting one of those will show a relevant list of the items from that source that can be browsed. 
+
+When the selected player can play a live source, the list also has a **Live sources** folder, see [Live Sources](/live-sources/).
 
 When viewing a source which has a native library then only what is in that library will be seen. For the local sources and other sources that do not have a native library, you will see all items available from the source. For local sources, if a folder is visited that is not already in the MA Library it will be automatically added even if it has been previously removed.
 

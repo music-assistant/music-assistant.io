@@ -47,7 +47,6 @@ Some problems (listed individually below) may affect this solution and the follo
   * Enable “Show unused configuration options” on the SqueezeLite app, then set:
     * build: **pa** (PortAudio) or **alsa**
     * options: `-a 150ms` (target latency, experiment to find best value)
-  * Ensure that the *Output format* format in the Music Assistant *Advanced Settings* for the player is set to anything *other* than **WAV**.
 
 ### Audio too fast or slow on track change (wrong sampling rate)
 
@@ -87,7 +86,7 @@ The native solution for MA is to use [Sendspin](https://www.sendspin-audio.com/)
 
 If the hardware has at least 4MB of flash and 4MB of PSRAM it will be capable of running squeezelite directly. Use the <a href="https://github.com/sle118/squeezelite-esp32" target="_blank" rel="noopener noreferrer">Squeezelite ESP32 firmware</a>. A nice pre-made solution with speaker terminals is the <a href="https://www.tindie.com/products/sonocotta/louder-esp32/" target="_blank" rel="noopener noreferrer">Louder ESP32</a>
 
-If the ESP32 device has other firmware on it that has been discovered by Home Assistant then use the <a href="https://music-assistant.io/integration/installation/" target="_blank" rel="noopener noreferrer">Home Assistant Player Provider</a> to expose the HA media player entitiy to MA. If the exposed player is running ESPHOME then consider changing the Output Codec to `MP3 (lossy)` (if it isn't already the default) in the player settings as this may be all the player can handle.
+If the ESP32 device has other firmware on it that has been discovered by Home Assistant then use the <a href="https://music-assistant.io/integration/installation/" target="_blank" rel="noopener noreferrer">Home Assistant Player Provider</a> to expose the HA media player entitiy to MA. If the exposed player is running ESPHOME then consider setting [Playback quality](/settings/individual-player/#playback-quality) to **High quality, compressed** (if it isn't already the default) in the player settings as this may be all the player can handle.
 
 There is a <a href="https://github.com/jorgenkraghjakobsen/snapclient" target="_blank" rel="noopener noreferrer">Snapclient port</a> which could also be used.
 
@@ -123,6 +122,9 @@ Play to the built-in Sendspin web player.
 <img src="/assets/label-intermediate-noshadow.png" alt="intermediate label" style="width: 64px;"  loading="lazy" />
 Use a [Snapserver](/player-support/snapcast/) and the Snapweb option. If you enabled the Snapcast provider in MA then the built in server will be accessible on port 1780 on the IP address of your MA server or you can also use an external server which has been added to MA as a player provider.
 
+<img src="/assets/label-intermediate-noshadow.png" alt="intermediate label" style="width: 64px;"  loading="lazy" />
+Create a station with <a href="https://github.com/OzGav/music-assistant-web-broadcast" target="_blank" rel="noopener noreferrer">Web Broadcast</a>, which is available in the [community catalog](/settings/marketplace/#the-community-catalog), and open its address in the browser. Everyone who opens the address hears the same thing, though not in perfect time with each other.
+
 ## My Android Phone
 
 <img src="/assets/label-easiest-noshadow.png" alt="easiest label" style="width: 64px;"  loading="lazy" />
@@ -141,7 +143,7 @@ Play to the built-in Sendspin web player.
 
 <img src="/assets/label-easiest-noshadow.png" alt="easiest label" style="width: 64px;"  loading="lazy" />
 
-To bring a turntable, microphone or other line-in into Music Assistant, the native solution is [Sendspin Source](/plugins/sendspin-source/). Once a Sendspin device with an audio input is set up in Music Assistant, its input appears as a Live Input you can play on any player, stereo pair or group. If the device can tell when a signal is present, it can start playing automatically, for example when you lower the needle on a record.
+To bring a turntable, microphone or other line-in into Music Assistant, the native solution is a [Sendspin device with an audio input](/player-support/sendspin/#audio-inputs). Once the device is set up in Music Assistant, its input appears under Live sources in Browse, and you can play it on any player, stereo pair or group. If the device can tell when a signal is present, it can start playing automatically, for example when you lower the needle on a record.
 
 The first off-the-shelf device built for this is [Apollo Automation's CAST PRO-1](https://apolloautomation.com/products/cast-pro-1). It needs firmware 26.11.3.2 or newer (3.3 recommended) and Music Assistant 2.10.7 or newer. Before buying, note that:
 
@@ -159,7 +161,11 @@ You can find a generic tutorial <a href="https://maker.pro/raspberry-pi/projects
 
 ## Web Radio
 
-You can indirectly stream to a device which only accepts a URL such as a Web Radio. In order to do so you will need to be running Home Assistant and do this:
+<img src="/assets/label-easiest-noshadow.png" alt="easiest label" style="width: 64px;"  loading="lazy" />
+Use <a href="https://github.com/OzGav/music-assistant-web-broadcast" target="_blank" rel="noopener noreferrer">Web Broadcast</a>, which is available in the [community catalog](/settings/marketplace/#the-community-catalog). It turns Music Assistant into your own radio station with a web address, which you then enter on the web radio as you would any other station. The same address works in VLC, a web browser, or anything else that can play an internet radio station, so it also suits older hi-fi and other devices that only accept a stream address.
+
+<img src="/assets/label-intermediate-noshadow.png" alt="intermediate label" style="width: 64px;"  loading="lazy" />
+If you run Home Assistant you can instead go through Music Player Daemon:
 
 - Install https://github.com/Poeschl-HomeAssistant-Addons/mpd (this will create an mpd media_player entity)
 - Enable httpd_output in the mpd app (which allows for web streaming)

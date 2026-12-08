@@ -9,7 +9,7 @@ title: "Desktop Companion App"
 [![sponsor](https://img.shields.io/github/sponsors/music-assistant?label=sponsors)](https://github.com/sponsors/music-assistant)
 [![sponsor](https://img.shields.io/static/v1?label=Licence&message=Apache-2.0&color=000)](https://github.com/music-assistant/desktop-app/blob/main/LICENSE)
 ![sponsor](https://img.shields.io/static/v1?label=Bundled%20Size&message=25.1MB&color=0974B4)
-[![sponsor](https://img.shields.io/static/v1?label=Stage&message=Alpha&color=2BB4AB)](https://github.com/music-assistant/tauri-companion-app/blob/main/LICENSE)
+[![sponsor](https://img.shields.io/static/v1?label=Stage&message=Alpha&color=2BB4AB)](https://github.com/music-assistant/desktop-app/blob/main/LICENSE)
 
 The desktop app for Music Assistant!
 
@@ -20,7 +20,7 @@ Available for macOS, Windows, and Linux (Debian, AppImage, or RPM; for both x64 
 > [!TIP]
 > **This is still in very early alpha. Bugs *will* be present.**
 >
-> Please help finding them. You can report any bugs on the <a href="https://discord.gg/kaVm8hGpne" target="_blank" rel="noopener noreferrer">Discord server</a> or in the <a href="https://github.com/music-assistant/desktop-app/issues" target="_blank" rel="noopener noreferrer">repo issues</a>
+> Please help finding them. You can <a href="https://contributors.music-assistant.io/without-code/report-a-bug/" target="_blank" rel="noopener noreferrer">report any bugs</a> on the <a href="https://discord.gg/kaVm8hGpne" target="_blank" rel="noopener noreferrer">Discord server</a> or in the <a href="https://github.com/music-assistant/desktop-app/issues" target="_blank" rel="noopener noreferrer">repo issues</a>
 
 ## Setup
 

@@ -40,7 +40,11 @@ You can access the main Sounds menu by navigating to *Browse > BBC Sounds*. Rele
 
 ### Rewinding the programme on air
 
-To listen to the programme currently on air from its start, go to *Browse > BBC Sounds > Stations*, choose a station and open *Today*. The programme on air can be played from its beginning and you can seek anywhere up to the live broadcast; seeking past it takes you back to live. When the programme ends, the station's live stream is added to the queue next so playback carries on live.
+To listen to the programme currently on air from its start, you can either go to:
+- *Browse > BBC Sounds > Stations*, choose a station and open *Today*. 
+- Click the ⋮ menu on a radio station item > *BBC Sounds > Listen from start*.
+
+The programme on air can be played from its beginning and you can seek anywhere up to the live broadcast; seeking past it takes you back to live. When the programme ends, the station's live stream is added to the queue next so playback carries on live.
 
 This uses the BBC's rewind window for the station, which covers roughly the last six hours.
 
@@ -54,11 +58,12 @@ The provider works without a login, but you will be restricted to a basic versio
 ## Known Issues / Notes
 
 - Podcast transcripts are not available
+- Now playing metadata can be displayed when rewinding a live programme when available from the API, or cached locally. But due to the availability of past data, it will sometimes default to the show's details when it is not available.
 
 The full functionality is enabled when you are a UK-based listener, and signed in to your BBC account. The BBC has slowly been moving towards excluding non-UK listeners from using its Sounds platform, more details <a href="https://www.bbc.co.uk/sounds/help/questions/listening-outside-the-uk/outside-uk-changes" target="_blank" rel="noopener noreferrer">here</a>. This provider currently allows access to live and catch up radio to International listeners via the Sounds API, but this could be restricted in the future.
 
 ## Not Yet Supported
 
-- Pausing and seeking the live station stream itself (the programme on air can be rewound from the station's *Today* schedule, see [Rewinding the programme on air](#rewinding-the-programme-on-air))
+- Pausing and seeking the live station stream itself (the programme on air can be rewound, see [Rewinding the programme on air](#rewinding-the-programme-on-air))
 - International accounts may work, but are not currently supported
 

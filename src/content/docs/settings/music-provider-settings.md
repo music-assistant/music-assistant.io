@@ -20,7 +20,7 @@ An administrator sees every source in one list. A user sees the sources they own
 
 All [Music Sources](/music-providers/) have settings which can be configured. Selecting a source in the **Music sources** list opens its own page, which will look similar to the following. See the specific music source pages for source specific settings.
 
-- <b>Header.</b> The source's name, its status and a short description. The pencil next to the name sets a custom name. The ⋮ menu holds the same actions as the ⋮ menu in the list of sources, such as disabling or removing the source. Below the description are buttons for **Reconfigure** (sources that have a setup flow), **Documentation**, which opens the source's page in this documentation, and **Known issues**
+- <b>Header.</b> The source's name, its status and a short description. The pencil next to the name sets a custom name. The ⋮ menu holds the same actions as the ⋮ menu in the list of sources, such as disabling or removing the source, and **Troubleshoot**, which opens the [troubleshooter](/faq/troubleshooting/#a-music-source-or-plugin) for it. A source with a problem shows a message about it on its page, with **Troubleshoot** there too. Below the description are buttons for **Reconfigure** (sources that have a setup flow), **Documentation**, which opens the source's page in this documentation, and **Known issues**
 - <b>Access.</b> Who owns the source and who else may use it. See [Owner and sharing](#owner-and-sharing) below
 - <b>Players.</b> Only for sources that also bring players to Music Assistant. Shows how many there are and opens them in the players list
 - <b>Storage location.</b> Only for sources that read files, such as [Local files](/music-providers/local-files/). Shows where the files are read from, and administrators can open the [Storage](/settings/storage/) page from here
@@ -31,7 +31,7 @@ All [Music Sources](/music-providers/) have settings which can be configured. Se
 
 ## Owner and sharing
 
-In the **Music sources** list, an administrator sees who owns each source and who can use it, such as `Shared (no owner) · Everyone, including guests`, or the owner's name followed by who it is shared with. They can change both with **Access** in the source's ⋮ menu. Users see the sources they own under **Your sources**, who they are sharing them with, and can change that with **Sharing** in the same menu. Every other source they can use, shared by someone else or without an owner, is listed under **Shared with you** and cannot be changed there. [Personal and shared music sources](/settings/user-management/#personal-and-shared-music-sources) explains each option.
+In the **Music sources** list, an administrator sees who owns each source and who can use it, such as `Shared (no owner) · Everyone, including guests`, or the owner's name followed by who it is shared with. They can change both with **Access** in the source's ⋮ menu. Users see the sources they own under **Your sources**, who they are sharing them with, and can change that with **Sharing** in the same menu. Every other source they can use, shared by someone else or without an owner, is listed under **Shared with you** and cannot be changed there. [Personal and shared music sources](/settings/user-management/#personal-and-shared-music-sources) explains each option. For an account of a streaming service that is shared with someone, the same dialog also sets when it plays for others, see [Which account plays](/settings/user-management/#which-account-plays).
 
 ## Using another account
 
@@ -86,4 +86,4 @@ At the top of the page are two rows that open in place:
 **Settings** holds two settings:
 
 - <b>Background analysis concurrency.</b> Maximum number of tracks analysed concurrently during the nightly background scan. Starts at 1, or 2 on a server with 4 or more CPU cores, and should only be increased on more powerful systems
-- <b>Smart Fades Log level.</b> Specific log level for the Smart Fades mixer and analyzer. Setting is only visible when the advanced toggle is on
+- <b>Smart Fades log level.</b> Specific log level for the Smart Fades mixer and analyzer. Setting is only visible when the advanced toggle is on

@@ -151,6 +151,7 @@ export default defineConfig({
             },
             { label: "Players", slug: "settings/individual-player" },
             { label: "Playback", slug: "settings/playback" },
+            { label: "Tap & play", slug: "settings/tap-and-play" },
             { label: "Player Support", slug: "settings/player-provider" },
             { label: "AI", slug: "settings/ai" },
             { label: "Profile", slug: "settings/profile" },
@@ -196,6 +197,7 @@ export default defineConfig({
             { label: "Dashboards", slug: "dashboards" },
             { label: "Groups", slug: "faq/groups" },
             { label: "Genres", slug: "genres" },
+            { label: "Live Sources", slug: "live-sources" },
             { label: "Which Source Plays", slug: "source-selection" },
           ],
         },
@@ -235,6 +237,7 @@ export default defineConfig({
                   slug: "plugins/hue-entertainment",
                 },
                 { label: "LastFM Scrobbler", slug: "plugins/lastfm_scrobble" },
+                { label: "LIFX Lights Sync", slug: "plugins/lifx-entertainment" },
                 {
                   label: "Library Recommendations",
                   slug: "plugins/library-recommendations",
@@ -262,7 +265,6 @@ export default defineConfig({
                 },
                 { label: "Party", slug: "plugins/party" },
                 { label: "Plex Connect", slug: "plugins/plex-connect" },
-                { label: "Sendspin Source", slug: "plugins/sendspin-source" },
                 { label: "Share Links", slug: "plugins/share-links" },
                 { label: "Smart Playlist", slug: "plugins/smart_playlist" },
                 { label: "Sonic Similarity", slug: "plugins/sonic-similarity" },
@@ -349,12 +351,15 @@ export default defineConfig({
           ],
         },
         {
-          label: "Community",
+          label: "Get involved",
           collapsed: true,
           items: [
+            {
+              label: "Contribute",
+              link: "https://contributors.music-assistant.io/",
+              attrs: { target: "_blank", rel: "noopener noreferrer" },
+            },
             { label: "I Want to Help / Donate", slug: "help" },
-            { label: "Translations", slug: "help/lokalise" },
-			{ label: "Improve MusicBrainz Data", slug: "help/musicbrainz" },
             {
               label: "Community Extensions",
               slug: "community-extensions",

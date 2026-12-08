@@ -4,13 +4,13 @@ title: "Individual Player Settings"
 
 # Individual Player Settings <img src="/assets/icons/settings-individual-player-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-**Settings → Players** lists your players, with the lights, screens, audio inputs and controllers, such as remotes and volume knobs, in sections of their own below them. **Add group player** creates a [group player](/faq/groups/). The tiles at the top lead to [Playback](/settings/playback/), the defaults every player follows, and to [Player support](/settings/player-provider/). Selecting a player opens its settings, described on this page.
+**Settings → Players** lists your players, with the lights, screens, audio inputs and controllers, such as remotes and volume knobs, in sections of their own below them. **Add group player** creates a [group player](/faq/groups/). The tiles at the top lead to [Playback](/settings/playback/) and [Tap & play](/settings/tap-and-play/), the defaults every player follows, and to [Player support](/settings/player-provider/). Selecting a player opens its settings, described on this page.
 
-Individual Player Settings are usually quite extensive. The typical headings of the various sections are shown in the following image and subsections below will expand on them. The **Documentation** button at the top of a player's settings opens this page. Some items are hidden unless the **Show advanced settings** toggle is on. Groups have the same sections but less settings available. Not all players have all the settings listed. Reference can be made to the [Player Summary Table](/player-support/) to identify some of the functionality that should be available for a given player type otherwise visit the settings page for the player. 
+A player's settings start with rows that each open a page of their own: **Playback**, **DSP**, **Player options**, **Output protocols** and **Player controls**. Below them, the **Options** card holds the settings of the player itself, such as hiding it, exposing it to Home Assistant and announcements. A group player keeps the settings of the group, such as its members, in that card too, and has no **Output protocols** row. The sections below describe each of them. The **Documentation** button at the top of a player's settings opens this page. Some items are hidden unless the **Show advanced settings** toggle is on. Not all players have all the rows and settings listed. Reference can be made to the [Player Summary Table](/player-support/) to identify some of the functionality that should be available for a given player type otherwise visit the settings page for the player. 
 
 ![image](/assets/screenshots/individual-player-settings.png)
 
-Music Assistant makes one player of each device, however many ways it can reach it. A speaker that Music Assistant reaches through its own provider and also over AirPlay or Chromecast is one player, and each of those ways is a protocol of that player. The protocols show as chips at the top of the page and in the players list, and each has its own section under [Output Protocol(s)](#output-protocols). A chip is faded while its protocol can not be used.
+Music Assistant makes one player of each device, however many ways it can reach it. A speaker that Music Assistant reaches through its own provider and also over AirPlay or Chromecast is one player, and each of those ways is a protocol of that player. The protocols show as chips at the top of the page and in the players list, and each has its own section on the [Output protocols](#output-protocols) page. A chip is faded while its protocol can not be used.
 
 The **Configure player** button, which reads **Reconfigure player** once the player is set up, starts the setup of a player, such as pairing it. When more than one of its protocols can be set up, you pick which one from a drop down box.
 
@@ -18,7 +18,11 @@ The **Configure player** button, which reads **Reconfigure player** once the pla
 
 A player stays in Music Assistant while its device is switched off or off the network, with its settings and its queue. It shows as unavailable until the device is back, and its queue then still holds what it was playing, ready to resume. A player whose Power control is set to cut its power, such as a smart plug, shows as switched off instead, see [Switching the player itself on and off](/ha-plugin/#switching-the-player-itself-on-and-off). Its settings can be opened and changed meanwhile.
 
-In **Settings → Players** an unavailable player has an hourglass ⧖ beside it. A player that can not play until you set something up says why, such as **Pairing required** or **Password required**, with a **Start setup** button that takes you through it. A player that can still play over another of its protocols stays available meanwhile, and the protocol that waits for setup shows as unavailable under [Output Protocol(s)](#output-protocols).
+In **Settings → Players** an unavailable player has an hourglass ⧖ beside it. A player that can not play until you set something up says why, such as **Pairing required** or **Password required**, with a **Start setup** button that takes you through it. A player that can still play over another of its protocols stays available meanwhile, and the protocol that waits for setup shows as unavailable on the [Output protocols](#output-protocols) page.
+
+## Troubleshooting a player
+
+When a player stutters, pauses between tracks or plays out of sync, pick **Troubleshoot** at the top of its settings, or in its ⋮ menu. The [troubleshooter](/faq/troubleshooting/#a-player) asks what you notice, suggests the setting that helps and saves it for you. **Troubleshoot** at the top of **Settings → Players** starts by asking which player, and also helps when a player is not found.
 
 ## Disabling and deleting players
 
@@ -46,16 +50,18 @@ Full details of the DSP capabilities and the filters that are available can be f
 
 Some players (e.g. [MusicCast](/player-support/musiccast/) have [unique control features](/player-support/#player-options) which are fully described in the documentation for the relevant player provider 
 
-## Generic Settings
+## General Settings
 
 - <b>Hide this player in the UI.</b> This setting determines when the player will not be shown in the [Player List](/ui/#player-list) and other areas of the UI
 - <b>Expose this player to Home Assistant</b>. If disabled the player will not be imported into HA
 - <b>Icon.</b> A material design icon is used in some parts of the UI and this can be configured on a per player basis
-- <b>Play Media overrides active group.</b> When this player is currently captured by an active group or sync session, an explicit Play Media command (e.g. starting a new playlist or track from Home Assistant) will release this player from the group/sync and play the new media directly on this player. Disable this to keep the legacy behaviour where Play Media is redirected to the group leader. Other commands (next/prev/pause/resume) are always forwarded to the group leader as they act on the existing playback
+- <b>Play media overrides active group.</b> When this player is currently captured by an active group or sync session, an explicit Play Media command (e.g. starting a new playlist or track from Home Assistant) will release this player from the group/sync and play the new media directly on this player. Disable this to keep the legacy behaviour where Play Media is redirected to the group leader. Other commands (next/prev/pause/resume) are always forwarded to the group leader as they act on the existing playback
 
 ## Output Protocols
 
-- <b>Preferred Output Protocol.</b> The protocol the player plays through when you play to it. Only shown when the player has more than one. The device's own protocol is marked *(native)*, and the setting starts on it when it can play; a player without one starts on **Auto-select**, which picks the protocol that suits the device best. A protocol that can not be used right now is greyed out with the reason, such as *This output must be set up before it can be used.* When the player is grouped with other speakers, Music Assistant may play through another protocol that the whole group can use, see [Streaming Protocols](/usage/#streaming-protocols)
+The **Output protocols** row opens a page with the protocols the player plays through and their settings.
+
+- <b>Preferred output protocol.</b> The protocol the player plays through when you play to it. Only shown when the player has more than one. The device's own protocol is marked *(native)*, and the setting starts on it when it can play; a player without one starts on **Auto-select**, which picks the protocol that suits the device best. A protocol that can not be used right now is greyed out with the reason, such as *This output must be set up before it can be used.* When the player is grouped with other speakers, Music Assistant may play through another protocol that the whole group can use, see [Streaming Protocols](/usage/#streaming-protocols)
 
 Each protocol then has its own configuration section. Each one except the device's own protocol can be switched off for this player with **Enable this protocol on this player**. A protocol whose toggle says *(experimental)* is switched off until you turn it on yourself, with a warning above the toggle explaining what to expect. The [Audio Pipeline](/audiopipeline/) view shows which protocol a player is actually using and what the audio quality is at each stage.
 
@@ -63,72 +69,134 @@ Each protocol then has its own configuration section. Each one except the device
 
 The settings below appear under most protocols and mean the same thing wherever you see them. **Most people never need to change any of them.** The defaults are chosen to work on the widest range of hardware, and the usual reason to come here is that something is not playing properly.
 
-Two things are true of all of them:
+Two things to know about them:
 
-- They are only visible when the `Show advanced settings` toggle is on
+- Apart from **Playback quality** and **Playback method**, they are only visible when the `Show advanced settings` toggle is on
 - Changing one reloads the player, so anything currently playing stops briefly
 
-Not every player shows every setting, and that is normal. A provider can set its own default, or hide a setting where it does not apply. Some also depend on what the player can do, so a player that always streams the queue in one go has no flow mode setting, and a player that reports its own capabilities has no **Sample rates supported by this player** setting. Where a player differs from the defaults below, its own page says so.
+Not every player shows every setting, and that is normal. A provider can set its own default, or hide a setting where it does not apply. Some also depend on what the player can do, so a player that always streams the queue in one go offers only **Continuous stream** as its **Playback method**, and a player that reports its own capabilities has no **Sample rates supported by this player** setting. Where a player differs from the defaults below, its own page says so.
 
-AirPlay, Sendspin and Snapcast do not stream over HTTP, so those players show only **Output Channel Mode** from this list. Sendspin players also have their own version of **Flow Mode sample rate**, called **Sample rate selection**. The [Sendspin](/player-support/sendspin/#settings) page describes it.
+AirPlay, Sendspin and Snapcast do not stream over HTTP, so those players show only **Output channel mode**, **Playback quality** and **Playback method** from this list. The [Sendspin](/player-support/sendspin/#settings) and [Snapcast](/player-support/snapcast/#player) pages describe how **Playback quality** works there.
 
-#### Enable queue flow mode
+#### Playback quality
 
-Sends the whole queue to the player as one continuous stream, instead of one track at a time. Off by default on most players, though several providers turn it on because their devices work better that way; those pages say so.
+How Music Assistant sends audio to this player, in one of three levels. Each kind of player starts on the level that works best for it, and a player you have not changed follows that level. A level the player cannot play is greyed out with the reason.
 
-Turn it on if the player leaves a gap between tracks, fails to transition to the next track, or cannot do gapless playback at all. Music Assistant also switches it on by itself when crossfade is in use *and* the player cannot do gapless playback on its own, since stitching those tracks together needs one continuous stream.
+**Lossless, uncompressed** is the lossless level that works on the most players. **High quality, compressed** is the most reliable one when a player or the network struggles: pick it on weak Wi-Fi or when playback stutters or stops.
 
-The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains how this differs from letting the player queue the next track itself.
+<details>
+<summary>What each level does</summary>
 
-#### Flow Mode sample rate
+| Level | Behaviour |
+| --- | --- |
+| **Lossless, uncompressed** | Full quality without compression, sent as WAV (PCM on Sendspin and Snapcast). Needs the most bandwidth, so best on a wired connection or good Wi-Fi |
+| **Lossless, compressed** | Full quality in a smaller size, sent as FLAC (ALAC on AirPlay). Easier on Wi-Fi, but not every player plays it reliably |
+| **High quality, compressed** | Much smaller, with a quality loss that is hard to hear, sent as MP3 (AAC on Fully Kiosk, Opus on Sendspin, OGG or Opus on Snapcast) |
 
-Only applies when flow mode is on. A flow stream uses a single sample rate from start to finish, and this decides which one. `Smart` is the default and the right choice for almost everyone.
+</details>
+
+It is the first setting of each protocol, with the settings for radio and live sources right below it. On some players, such as DLNA players, the playback quality also decides whether you can pause and seek on the player itself, see [Pausing and seeking on the player itself](#pausing-and-seeking-on-the-player-itself).
+
+#### Playback quality for radio
+
+How Music Assistant sends radio stations to this player. Only shown on players that offer more than one playback quality level.
+
+**Follow the station** is the default and the right choice for almost everyone. A station that sends compressed audio, such as MP3 or AAC, gains nothing from a lossless level, so it is sent compressed. Pick another option if a player does not play radio well this way.
 
 <details>
 <summary>What each option does</summary>
 
 | Option | Behaviour |
 | --- | --- |
-| **Smart** *(default)* | Starts at the first track's rate, upsamples lower-rate tracks to match, and restarts the stream only when a track has a higher rate. The best balance of quality and seamless playback |
-| **Bit-perfect** | Never resamples. Playback restarts between tracks of differing sample rates, which disables gapless and crossfade across those transitions |
-| **48 kHz** | Resamples everything to a fixed 48 kHz, or the closest rate the player supports. A good compromise of quality and bandwidth |
-| **96 kHz** | Resamples everything to a fixed 96 kHz, or the closest rate the player supports |
-| **Highest supported by player** | Resamples everything to the highest rate the player supports. Best quality, but can waste a lot of bandwidth |
+| **Follow the station** *(default)* | A station that is known to send compressed audio is sent compressed. Any other station, lossless or unknown, plays at the level set under **Playback quality** |
+| **Same as playback quality** | Every station plays at the level set under **Playback quality** |
+| **Lossless, uncompressed**, **Lossless, compressed** or **High quality, compressed** | Every station plays at that level |
 
 </details>
+
+#### Playback quality for live sources
+
+How Music Assistant sends live sources, such as [Spotify Connect](/plugins/spotify-connect/) and the [AirPlay Receiver](/plugins/airplay-receiver/), to this player: **Same as playback quality** or one of the three levels. **Lossless, uncompressed** gives the shortest delay before you hear them.
+
+Most players start on **Same as playback quality**; providers that start on **Lossless, uncompressed** say so on their own page. Pick another level if live sources do not play reliably on your player. A level your player cannot play live sources at is greyed out, with the reason next to it.
+
+#### Pausing and seeking on the player itself
+
+This is not a setting of its own. It follows from **Playback quality** and **Playback method**, and applies to Sonos (S2), DLNA and Google Cast players.
+
+Normally Music Assistant sends a track as a stream without a known length, which every player can play. A player cannot jump around in such a stream, so a seek made in the player's own app or on its display does nothing, and the player may not show how long the track is. Pausing, seeking and skipping from Music Assistant always work.
+
+With both of the following set, each track is sent with a known length instead, and so is a podcast episode or an audiobook:
+
+- **Playback method** is anything except **Continuous stream**
+- **Playback quality** is **Lossless, uncompressed** or **High quality, compressed**. On Sonos (S2) and Google Cast players, **Lossless, compressed** works as well
+
+The player then shows the real length of the track, and you can pause, resume and seek on the player itself: in the Sonos app, on the progress bar of a Cast display, or with the app, remote or buttons of a DLNA player. Music Assistant follows what the player does.
+
+Sonos and Google Cast players are set up like this by default, and so are DLNA players that can queue up the next song themselves. Other DLNA players use **Continuous stream** by default.
+
+On a DLNA player, **Lossless, compressed** is always sent as a stream, because its size is not known before the audio is encoded. Radio stations, a track played at another speed and everything in a continuous stream are sent as a stream on every player.
+
+A few things to know:
+
+- A pause made on the player counts as a pause in Music Assistant. Once it lasts longer than **Stop a paused player after (seconds)** in the [playback settings](/settings/playback/), 30 seconds by default, the queue is stopped. Press play in Music Assistant to carry on
+- A player that fails on a stream without a length may play fine this way. If a DLNA player stops, restarts or loops part way through a track, try it
+
+#### Playback method
+
+Decides how Music Assistant sends the songs in your queue to this player, either one at a time or joined together as one stream. You'll find it below the playback quality settings. Each player starts on the option that suits it best. Options your player can't use are greyed out, with a short note saying why
+
+<details>
+<summary>What each method does</summary>
+
+| Method | Behaviour |
+| --- | --- |
+| **Track by track, started by Music Assistant** | Music Assistant starts each song when the last one ends. There's a pause between songs and no crossfade. Each song plays at its own sample rate |
+| **Track by track, queued on the player** | The player gets its next track ahead of time and moves on by itself. The player shows each track and its progress. Gapless and crossfade where the player supports them |
+| **Continuous stream** | Music Assistant joins the whole queue into one long stream. This is also known as flow mode. Every song plays at the sample rate of the first song. Gapless playback and crossfade work on every player |
+
+</details>
+
+Each player uses the option that suits it best by default:
+
+- Players that can queue up the next song themselves, such as Sonos, Google Cast and Squeezelite, use **Track by track, queued on the player**.
+- Most players that can't, such as Home Assistant players, use **Continuous stream**.
+- A few players use something else, such as [Raumfeld](/player-support/raumfeld/) on **Continuous stream** and the [MSX bridge](/player-support/msx-bridge/) on **Track by track, started by Music Assistant**. Check the page for your player to see which option it uses.
+
+Most players can also be set to **Track by track, started by Music Assistant**. Two kinds of player can't use it:
+
+- Players that always play everything as one long stream, such as AirPlay and Snapcast, have **Continuous stream** as their only option.
+- Sonos (S2) speakers always move on to the next song by themselves.
+
+Set it to **Continuous stream** if the player leaves a gap between tracks, fails to move on to the next track, or cannot do gapless playback at all. The trade-off is that most players stop showing track information on their own display, because they only ever receive one long "track". The ICY setting below can put some of it back. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference in more detail.
+
+With a continuous stream, every song plays at the same sample rate as the first song, or the closest one the player supports. Later songs are converted to match. If you want each song to play at its own sample rate, choose one of the Track by track options.
+
+This setting also decides whether crossfade and the [audio overlay](/music-providers/ambient-sounds/#using-ambient-sounds-as-audio-overlay) work:
+
+- Crossfade always works with **Continuous stream**. It also works with **Track by track, queued on the player**, but only on players that can play gapless by themselves, such as Sonos and Squeezelite. Other players, such as Google Cast, need **Continuous stream** to crossfade.
+- The audio overlay only works with **Continuous stream**, on every player.
+
+If this setting doesn't allow crossfade, the crossfade button in the [Now Playing view](/ui/#now-playing-view) is greyed out. Hover over it, or tap it, to see why. If you turn on the audio overlay and this setting doesn't allow it, you'll see a message telling you what to change. Players that already crossfaded or used the overlay before the update were switched to **Continuous stream** for you, so they keep playing the same way.
+
+Radio stations and other live streams ignore this setting and always play as their own stream.
+
+A [group player](/faq/groups/#group-players) doesn't have its own **Playback method**. It uses the setting of the speaker that leads the group. A [Universal Group](/faq/groups/#universal-groups) always plays a continuous stream.
 
 #### Try to inject metadata into stream (ICY)
 
-Only applies when flow mode is on. Puts the track title and artist into the audio stream itself so the player can display them, in the same way internet radio stations do. Disabled by default.
+Only applies to a continuous stream, so it is greyed out unless **Playback method** is **Continuous stream**. Puts the track title and artist into the audio stream itself so the player can display them, in the same way internet radio stations do. Disabled by default.
 
-Turn it on if your player shows nothing useful while flow mode is running. Start with Profile 1, and move to Profile 2 if you want album art as well. Not every player handles it correctly, so if playback becomes unreliable, step back down or turn it off again.
+Turn it on if your player shows nothing useful while it plays a continuous stream. Start with Profile 1, and move to Profile 2 if you want album art as well. Not every player handles it correctly, so if playback becomes unreliable, step back down or turn it off again.
 
 <details>
 <summary>What each option does</summary>
 
 | Option | Behaviour |
 | --- | --- |
-| **Disabled - do not send ICY metadata** *(default)* | No metadata is injected; the player will not show track info during flow mode |
+| **Disabled - do not send ICY metadata** *(default)* | No metadata is injected; the player will not show track info during a continuous stream |
 | **Profile 1 - basic info** | Title and artist only. Lightweight and widely compatible |
 | **Profile 2 - full info (including image)** | Also sends the album name and cover art. Richer, but some players mishandle it, so use Profile 1 if you see playback issues |
-
-</details>
-
-#### Output codec to use for streaming audio to the player
-
-The format Music Assistant encodes the audio into before sending it. `FLAC` by default, which is lossless.
-
-Change it if the player cannot play FLAC, or to cut down network traffic on a weak Wi-Fi link. A lossy codec is a good first thing to try when playback stutters on wireless players.
-
-<details>
-<summary>What each option does</summary>
-
-| Option | Behaviour |
-| --- | --- |
-| **FLAC (lossless, compressed)** *(default)* | Full quality at a moderate bitrate. The best choice for most players |
-| **MP3 (lossy)** | Smaller bitrate at some quality cost. Use for players that cannot play FLAC, or to save bandwidth |
-| **AAC (lossy)** | Comparable to MP3; pick it for players that prefer AAC |
-| **WAV (uncompressed PCM)** | Highest bandwidth of the four. Only needed for players that cannot handle FLAC |
 
 </details>
 
@@ -140,17 +208,11 @@ You choose the rates from a drop down list of checkboxes, and the ones you pick 
 
 Rates go up to 384 kHz / 24 bit, though most providers narrow that list to what the device plausibly handles. On most players the selection is a safe starting point rather than something detected from the device, and the higher rates are there for you to try. If your player genuinely supports them, add them and you will get better quality. If playback breaks or the player falls silent, remove them again. Manufacturers vary, so test rather than assume. Some providers do detect the device's capabilities and set this for you, and those pages say so.
 
-#### Output Channel Mode
+#### Output channel mode
 
 Whether the player receives both channels, one channel, or a mono mix of the two. `Stereo` by default.
 
 The usual reason to change it is building a stereo pair from two players. Set one to `Left channel only` and the other to `Right channel only`, then group them.
-
-#### Prefer low-latency WAV for live sources
-
-Sends live sources such as [Spotify Connect](/plugins/spotify-connect/) and the [AirPlay Receiver](/plugins/airplay-receiver/) as uncompressed audio, so there is less delay before you hear them. Off by default on most players; providers that turn it on say so on their own page.
-
-Turn it off if those sources are unreliable on your player; Music Assistant will fall back to the output codec set above.
 
 ## Group Player Settings
 
@@ -173,7 +235,7 @@ There are a number of configurable options for controlling the volume of [announ
 
 ## Player Controls
 
-Each player has a number of options available to control the behaviour of the power, volume and mute controls in the MA UI. By default, if a device supports these controls then that native behaviour will be used or if the control is not supported then it will be disabled in the UI (the setting will indicate NONE). It is also possible to manually disable the controls by changing the setting to NONE. Some of the options require the advanced toggle to be enabled before they can be seen.
+The **Player controls** row opens a page with these settings. Each player has a number of options available to control the behaviour of the power, volume and mute controls in the MA UI. By default, if a device supports these controls then that native behaviour will be used or if the control is not supported then it will be disabled in the UI (the setting will indicate NONE). It is also possible to manually disable the controls by changing the setting to NONE. Some of the options require the advanced toggle to be enabled before they can be seen.
 
 It is possible to map other HA entities to the MA player controls. in order for this to be an option the HA entities need to be first exposed to MA via the settings in the [HA Plugin](/ha-plugin/).
 
@@ -191,4 +253,8 @@ It is possible to map other HA entities to the MA player controls. in order for 
 
 **Automatically play/resume on power on** If the player supports power control then this option will cause the player to immediately start playing any items in the queue on power on.
 
-**Power off when idle (minutes)** Turns the player off once it has been stopped for this many minutes. The default, 0, never turns it off. Only shown when Power is not set to NONE. Playing, an announcement or turning the player on starts the count over. Pausing does not count as stopped, but Music Assistant stops a paused queue after 30 seconds, so a forgotten pause still ends with the player turned off. A player in a group counts down on its own and leaves the group when it is turned off. Music Assistant can only tell a player is in use when the player reports that it is playing, so a TV or receiver used on another input can be turned off while you are using it.
+**Power off when idle (minutes)** Turns the player off once it has been stopped for this many minutes. The default, 0, never turns it off. Greyed out while Power is set to NONE. Playing, an announcement or turning the player on starts the count over. Pausing does not count as stopped, but Music Assistant stops a paused queue after 30 seconds, so a forgotten pause still ends with the player turned off. A player in a group counts down on its own and leaves the group when it is turned off. Music Assistant can only tell a player is in use when the player reports that it is playing, so a TV or receiver used on another input can be turned off while you are using it.
+
+## Audio Sources
+
+Only shown when an audio source that plays into a chosen player is set up, such as [Spotify Connect](/plugins/spotify-connect/) or the [AirPlay Receiver](/plugins/airplay-receiver/). Each one has a switch, such as **Enable Spotify Connect on this player**, which makes this player available in it. It is the same setting as the **Connected players** list in that source's own settings, so changing one changes the other. Off by default.

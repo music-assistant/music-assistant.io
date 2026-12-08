@@ -35,12 +35,12 @@ In addition to the [Player Support Settings](/settings/player-provider/) when se
 Roku players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols). These differ on a Roku:
 
 - <b>[Sample rates supported by this player](/settings/individual-player/#sample-rates-supported-by-this-player).</b> The rates selected by default match Roku's stated support. Higher rates may still work depending on the device
-- <b>[Output codec to use for streaming audio to the player](/settings/individual-player/#output-codec-to-use-for-streaming-audio-to-the-player).</b> Some codecs load faster than others depending on the Roku device, so try another if playback is slow to start
+- <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Some levels load faster than others depending on the Roku device, so try another if playback is slow to start
 
 ## Known Issues / Notes
 
 - Physical buttons for skipping do not work
-- Roku's do not support crossfading of audio. If crossfade and/or full gapless support IS DESIRED, enable `Flow mode` in the player's advanced settings. Enabling `Flow mode` may solve playback issues however the displayed time remaining will be lost
+- Roku's do not support crossfading or gapless playback of audio themselves. To use crossfade or gapless playback on a Roku, set [Playback method](/settings/individual-player/#playback-method) to **Continuous stream** in the player's settings. A continuous stream may solve playback issues too, however the displayed time remaining will be lost
 
 
 ## Not Yet Supported

@@ -30,7 +30,9 @@ MA needs an integrated loudness value for a track, in LUFS, before it can work o
 
 Tags and provider values take priority over MA's own measurement, and a track that already carries one is not analysed at all. Tags are read when the track is scanned into the library. If you add or change them later, use **Refresh item** on the track to pick up the new values.
 
-Once a value exists from any of these sources it is used, whichever method is selected under [**Settings → Players → Playback**](/settings/playback/#volume-normalization), unless that method is Dynamic, Fixed Gain or Disabled. The methods otherwise differ only in what happens while no value is available yet. Where no value exists and the method allows it, MA falls back to a dynamic normalizer, which is less accurate but will at least prevent a sudden drop or spike in the volume level. Because it adjusts the gain continuously, the volume can be heard to drift within a track until that track has been measured, which is covered under [the volume rises and falls during a track](/faq/troubleshooting/#the-volume-rises-and-falls-during-a-track).
+Once a measurement exists, Music Assistant always uses it, unless the method under [**Settings → Players → Playback**](/settings/playback/#volume-normalization) is **Fixed gain** or **Disabled**. The other methods only differ in what happens before something has been measured.
+
+With **Automatic**, the default, Music Assistant makes a best guess based on similar things it has already measured. These are other tracks from the same album or artist, other episodes of the same podcast, or other music from the same service. If it has nothing to go on, it uses the **Fixed gain** level. The volume then stays the same for the whole track, except that it may be corrected once, slowly, after enough has been measured. See [the volume changes during a track](/faq/troubleshooting/#the-volume-changes-during-a-track).
 
 ### Track gain and album gain
 
@@ -39,19 +41,21 @@ Album gain keeps the relative loudness between the tracks of an album intact, so
 - The track is playing as part of an album that was queued as an album. A single track added to the queue, or a playlist that happens to contain the track, uses track gain
 - Repeat mode is not set to repeat a single track
 - An album loudness value is available for the track
-- The method in use is measurement based, rather than Dynamic or Fixed Gain
+- The method is one that uses measurements, so not **Fixed gain**
 
 Album loudness only ever comes from file tags or a music provider. MA's own measurement covers the individual track, so a library with no album gain tags normalizes per track. Which of the two was used is shown for the current track in the [Audio Pipeline](/audiopipeline/) view.
 
 ### More technical details
 
-All tracks are processed internally as raw pcm by Music Assistant. So everything that is played will be first decoded to raw pcm of 32 bits floating point in the sample rate of the origin (unless explicit resampling is enabled/needed, such as when flow mode is enabled), and the gain adjustment is done while extracting the raw source media so the pcm chunks passed into the streaming engine have the gain adjustment applied. In this way there should be enough headroom within the (final) 16 or 24 bits bit depth. If a playback target does not support bit depths higher than 16 bits, dithering will be applied to bring the signal down again to 16 bits without quality loss.
+All tracks are processed internally as raw pcm by Music Assistant. So everything that is played will be first decoded to raw pcm of 32 bits floating point in the sample rate of the origin (unless explicit resampling is enabled/needed, such as in a continuous stream), and the gain adjustment is done while extracting the raw source media so the pcm chunks passed into the streaming engine have the gain adjustment applied. In this way there should be enough headroom within the (final) 16 or 24 bits bit depth. If a playback target does not support bit depths higher than 16 bits, dithering will be applied to bring the signal down again to 16 bits without quality loss.
 
-All further processing in MA is done at PCM raw audio level, such as the DSP Settings - if "flow mode" is enabled crossfading is also done on the raw pcm chunks but that will resample all audio into one static sample rate and bit depth to create one "flow" of audio to send to the player.
+All further processing in MA is done at PCM raw audio level, such as the DSP Settings - in a continuous stream crossfading is also done on the raw pcm chunks but that will resample all audio into one static sample rate and bit depth to create one "flow" of audio to send to the player.
 
-The final part in the chain is that MA needs to send the audio to the player. By default MA encodes the raw PCM into FLAC because it is lossless while still providing a descent amount of compression. For players that can not handle FLAC very well, or simply to save bandwidth, MA provides an option (per player) to encode to MP3 instead.
+The final part in the chain is that MA needs to send the audio to the player. How MA encodes the raw PCM is set per player by its [Playback quality](/settings/individual-player/#playback-quality): lossless as WAV or FLAC, or compressed as MP3 to save bandwidth. Radio stations and live sources each have a setting of their own next to it: [Playback quality for radio](/settings/individual-player/#playback-quality-for-radio) and [Playback quality for live sources](/settings/individual-player/#playback-quality-for-live-sources).
 
 The [**Settings → Players → Playback**](/settings/playback/#volume-normalization) settings contain the normalization method and the target level, both of which apply to all playback. Turning normalization on and off is done there too and can be overridden on an [individual queue basis](/usage/#the-queue).
+
+The contributors site explains <a href="https://contributors.music-assistant.io/architecture/playback/" target="_blank" rel="noopener noreferrer">how playback works inside the server</a> in more detail.
 
 ## Stream Selection
 
@@ -61,13 +65,18 @@ You can see which sources hold a given item, and how they are linked together, i
 
 ## Track Queueing
 
-MA has 2 ways of enqueuing tracks to players:
+MA has three ways of handing the tracks of a queue to a player, set per player with [Playback method](/settings/individual-player/#playback-method). A way the player cannot do is greyed out there.
 
-**NATIVE ENQUEUE SUPPORT**
-The player has native enqueue support so MA tells it what the next track will be right before the current one ends. This is a special feature that not all players support. Its supported (and by default enabled) for example on Squeezelite, Google Cast and Sonos players. Some DLNA players support it but others don't so MA offers a player setting to enable it so a user can try and see if the player accepts it. The benefit of this is full support gapless playback and, in the case of Squeezelite and Sonos, also crossfade. Full metadata will also be sent to the player which is currently playing.
+**Track by track, queued on the player**
+The player has native enqueue support so MA tells it what the next track will be right before the current one ends. This is a special feature that not all players support. Squeezelite, Google Cast and Sonos players, for example, support it and start on it. Some DLNA players support it but others don't: MA uses it on the players that say they do, and starts the next track itself when such a player still stops at the end of a track. The benefit is gapless playback where the player supports it and, on Squeezelite and Sonos, also crossfade. Full metadata will also be sent to the player which is currently playing.
 
-**FLOW MODE**
-As an alternative to native enqueuing, one stream of audio can be sent to the player and Music Assistant can stitch the songs together (with gapless or crossfade). This mode is used by default for AirPlay, Snapcast and any mediaplayers imported from Home Assistant, and flow mode will also be used by DLNA and Cast if crossfade gets enabled. The downside of this approach is that most players lose metadata display (on the speaker itself). Some DLNA players however support "ICY metadata" which is what MA will send to inform what is playing. 
+**Track by track, started by Music Assistant**
+Music Assistant starts each song when the last one ends. There's a pause between songs and no crossfade, and each song plays at its own sample rate. Most players can use this, but AirPlay and Snapcast players can't, because they always play everything as one long stream. The [MSX bridge](/player-support/msx-bridge/) uses this by default, so the TV shows how far through each song you are.
+
+**Continuous stream**
+Also known as flow mode. Instead of sending songs one at a time, Music Assistant joins the whole queue into one long stream, with no gaps or with crossfades. AirPlay and Snapcast players always play this way. Most players that can't queue up the next song themselves, such as Home Assistant media players, use it by default. It's also the only way to crossfade on players that can't play songs back to back with no gap, such as Google Cast.
+
+The downside is that most players can't show what's playing on their own display, because to them it's all one long song. Some DLNA players can show it anyway, using "ICY metadata" that Music Assistant adds to the stream.
 
 NOTE on player support: Always prefer a native Player provider within Music Assistant over a generic imported player from Home Assistant!
 The media players within Home Assistant are designed with automation of the player/music in mind, not to provide an optimal streaming experience itself.

@@ -1,5 +1,6 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import { authors } from "../authors.mjs";
+import { ogImageUrl } from "./og-image";
 
 export type BlogPost = CollectionEntry<"docs"> & { data: { date: Date } };
 
@@ -18,7 +19,8 @@ export function coverImage(post: CollectionEntry<"docs">) {
   const cover = post.data.cover;
   if (!cover) return undefined;
   const image = "image" in cover ? cover.image : cover.dark;
-  return { src: typeof image === "string" ? image : image.src, alt: cover.alt };
+  const src = typeof image === "string" ? image : image.src;
+  return { src: ogImageUrl(src), alt: cover.alt };
 }
 
 export function formatDate(date: Date) {

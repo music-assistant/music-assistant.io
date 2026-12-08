@@ -5,11 +5,79 @@ description: Common Problems and Fixes
 
 # Troubleshooting
 
+## The troubleshooter
+
+Music Assistant has a troubleshooter for the most common problems with players, music sources and plugins. Pick what you notice, and it suggests the setting that helps, fixes what it can, or helps you report the problem. With an AI engine, it can also look into a problem you describe in your own words. Try it before the rest of this page.
+
+Open it with **Troubleshoot** in any of these places:
+
+- The **Troubleshoot** card in the settings
+- The top of **Settings → Players**
+- The top of a player's settings, or the ⋮ menu of a player
+- The ⋮ menu of a music source or plugin, or the message it shows when it has a problem
+
+It first asks what the problem is about: **A player**, **A music source or plugin** or **Something else**. Opened from a player, a music source or a plugin, it starts there. Players are offered when your role may change player settings, and music sources and plugins when you may manage them, such as the ones you added yourself.
+
+A setting it suggests is filled in for you to check, and only changes when you save it.
+
+### A player
+
+Pick the player, then what you notice. **Via** at the top names the [protocol](/settings/individual-player/#output-protocols) the suggestions are for, such as **Via AirPlay**: the one the player plays through now, or played through last.
+
+- <b>Playback stutters, drops out or stops after a few seconds.</b> Suggests **Playback quality** on **High quality, compressed**, and the same for radio and live sources where they would otherwise stay lossless. A player in a group plays the audio its group leader fetches, so the leader gets the same change
+- <b>A pause or stop between tracks.</b> Suggests **Playback method** on **Continuous stream**. Not offered for players that always play one long stream, such as AirPlay and Snapcast
+- <b>Out of sync with other players or the TV.</b> Shows the delay setting of the protocol for you to set, such as **Audio synchronization delay correction** for AirPlay and Squeezelite or **Static playback delay (ms)** for Sendspin. A speaker connected to a TV, AV receiver or amplifier usually plays behind the rest: start from the delay of that device, such as 100 milliseconds, and adjust it until the speaker plays in sync. For a Sendspin player with at least one more Sendspin speaker to measure against, it first asks how you want to fix it: **Measure it with Speaker sync**, which opens that page, or **Set the delay by hand**. That question is left out where your browser cannot use the microphone, such as on a connection without HTTPS. Only offered for players that have such a setting
+- <b>Silent or drops out while Music Assistant shows it playing.</b> For AirPlay speakers. Suggests the next step up for **Audio buffer depth**, which keeps more audio queued on the speaker. Pausing, seeking and skipping then take a little longer to be heard
+- <b>Troubleshoot with the help of AI.</b> Describe the problem in your own words and an AI engine looks into it, see [Troubleshoot with the help of AI](#troubleshoot-with-the-help-of-ai). Only offered when Music Assistant has an AI engine
+- <b>My problem is not listed, or nothing helped.</b> Goes on to [reporting the problem](#reporting-a-problem)
+
+Saving can reload the player, so playback stops for a moment. Play a track or two to check.
+
+Missing from the list of players? Pick **My player is not listed**. When something under **Player support** failed to start, which can keep a player from being found, it offers to look into that. Otherwise it points to the [checklist for players that are not found](/faq/networking/#checklist-my-players-are-not-being-discovered), and then to reporting the problem.
+
+### A music source or plugin
+
+Pick the music source or plugin, then what you notice.
+
+- <b>It shows an error or does not work.</b> Only offered while it has a problem. When it needs you to sign in again, it goes straight on to **Reconfigure**. When the service asked Music Assistant to wait because of too many requests, it explains that this clears by itself. Otherwise it starts it again, and goes on to reporting the problem when that does not help
+- <b>Something is missing from my library.</b> For music sources that import into your library. Pick what is missing, such as albums or playlists. When importing those is switched off, it offers to switch it on, and the next library sync imports them. When the last sync ran into problems, it shows them with **Sync again now**. While a sync runs, the missing items can still show up, so look again once it is done
+- <b>Problems of its own.</b> Some music sources add problems that are particular to them. On [YouTube Music](/music-providers/youtube-music/), **Tracks do not start, or take long to start** suggests **Stable** for its **Stream resolver profile**. On [Local files](/music-providers/local-files/) and other sources that read your music files, **An album is split up, or shows under the wrong artist** shows **Action when a track has no album artist tag** for you to pick. It applies to files as they are read again, so an album already in your library keeps its artist until its files change. [Tagging the files](/music-providers/local-files/#tagging-files) with their album artist is the most reliable fix
+- <b>Troubleshoot with the help of AI.</b> Describe the problem in your own words and an AI engine looks into it, see [Troubleshoot with the help of AI](#troubleshoot-with-the-help-of-ai). Only offered when Music Assistant has an AI engine
+- <b>My problem is not listed, or nothing helped.</b> Goes on to [reporting the problem](#reporting-a-problem)
+
+### Troubleshoot with the help of AI
+
+When Music Assistant has an AI engine, set up under [**Settings → AI**](/settings/ai/), the troubleshooter offers **Troubleshoot with the help of AI** among the problems of a player, a music source or a plugin. After **Something else**, it asks whether you want its help or to report the problem right away. It always asks the default AI engine.
+
+Describe in your own words what you do, what happens and what you expected instead, then pick **Next**. Below the text, the step names the AI engine your description goes to. The answer can take a minute. It says what most likely causes the problem and what you can try, in the language you wrote in. An AI engine can be wrong, so check what it says before you change anything. Then pick:
+
+- <b>Change the settings it suggests.</b> Only offered when it suggests settings. Saving can restart the player, music source or plugin, so playback can stop for a moment
+- <b>Report the problem.</b> Goes on to [reporting the problem](#reporting-a-problem), with your description and what the AI engine made of it in the report
+- <b>That helps.</b> Closes the troubleshooter
+
+When the AI engine gives no answer, pick **Try again** or **Report the problem**.
+
+#### What the AI engine gets
+
+Along with your description, the AI engine gets the version of Music Assistant and what the problem is about. For a player, that is the make and model of the device, the protocol it plays through and its state. For a music source or plugin, it is its kind, such as Spotify, with its status and error. It also gets those of their settings that are a switch, a number or a fixed choice, and the recent errors of that protocol, music source or plugin. For **Something else**, it only gets the kinds of music sources, players and plugins you use, such as Spotify and AirPlay.
+
+It never gets passwords, addresses, settings you type text into, or the names of your players, music sources and accounts, which are also taken out of the errors. Whether the AI engine runs on your own hardware or in the cloud depends on how you set it up.
+
+### Reporting a problem
+
+When the troubleshooter has no fix, or you pick **Something else**, it helps you report the problem to the Music Assistant team. Reports go through GitHub, which needs a free GitHub account.
+
+Administrators also get **Download diagnostics**. Download the file first, then drag it into your report.
+
+The report on GitHub starts out filled in with the version of Music Assistant and, for a player or music source, a title and the details the team needs, such as the make and model of the player and its playback settings, or the error of the music source. It never holds the names you gave your players or music sources. Describe what happened in your own words. After **Troubleshoot with the help of AI** that is filled in already: your description under **What happened?**, and what the AI engine made of it under **AI analysis**. A music source or plugin from the community catalog can send you to its own issue tracker instead.
+
 ## First things to try
 
 **Logs.** Look in the logs and try and resolve any errors you see there particularly those related to [tagging](/music-providers/local-files/#tagging-files). Connection errors are symptomatic of networking problems (including Adguard or pi-hole blocking) or container misconfiguration.
 
-**Complex networks.** Probably the most common issue is people trying to run MA with complicated network setups. Running behind VPNs, across subnets or VLANs, behind firewalls, local SSL, using reverse proxies or inside containers (except when using our recommended docker compose) is not supported (it might work but we can’t troubleshoot for you as MA is run by a small team who don't have the resources to help with non-MA issues). Some options have been added to core to help people who are running non-standard setups but these are supplied on a non-support basis. Search Discord for these problems as users have regularly reported these issues and found that it is their setup that was causing the fault; their solution might help you. See [Networking Basics](/faq/networking/) for a plain-language explanation of these terms.
+**Complex networks.** One of the most common sources of problems is running MA with complex network configurations. These include running behind VPNs, across subnets or VLANs, behind firewalls, using local SSL or reverse proxies, or inside containers (except when using our recommended Docker Compose configuration). See [Networking Basics](/faq/networking/) for a plain-language explanation of these terms.
+
+These configurations may work, but they are not officially supported and can introduce issues that are difficult to distinguish from application bugs. If you encounter a problem while using one of these configurations, please reproduce it in a supported environment before opening a support request or bug report. We cannot investigate issues that cannot be reproduced on a supported setup. Search Discord for these problems as users have regularly reported these issues and found that it is their setup that was causing the fault; their solution might help you.
 
 **Ad blockers and DNS filters.** Increasingly, we are seeing reports from users which are caused by their use of tools such as AdGuard, Pi-hole, pfSense etc. If your problem relates to being unable to stream or if there are errors in the logs related to unreachable addresses or timeouts then disable all of these tools before seeking help. Just applying a rule is insufficient, the problem must be present with these tools completely disabled.  
 
@@ -21,7 +89,7 @@ description: Common Problems and Fixes
 
 **Home Assistant URL.** Make sure the HA internal url is set correctly. HA SETTINGS >> SYSTEM >> NETWORK >> Home Assistant URL >> Local network (set to automatic or use your internal HA IP). If it is automatic you can try changing it to http://your.internal.ip:8123/
 
-**WiFi and bandwidth.** MA streams at high quality which may max out poor network connections. If possible use wired connections for MA players. Input codec is not always the same as the output codec (which by default is usually FLAC) so playing a low quality MP3 will not change the apparent performance. If you experience stuttering or other interrupted playback issues which are not apparent on wired players or those close to your access points then poor WiFi is likely to blame. You will need to improve your WiFi coverage. Players have an option to use a lossy codec which will lower the bandwidth requirements, in the [protocol settings for the player](/settings/individual-player/#output-protocols).
+**WiFi and bandwidth.** MA streams at high quality which may max out poor network connections. If possible use wired connections for MA players. What a player is sent is set by its [Playback quality](/settings/individual-player/#playback-quality), not by the file you play, so playing a low quality MP3 will not change the apparent performance. If you experience stuttering or other interrupted playback issues which are not apparent on wired players or those close to your access points then poor WiFi is likely to blame. You will need to improve your WiFi coverage. Setting a player's playback quality to **High quality, compressed** lowers the bandwidth it needs.
 
 **Physical devices.** Check the physical device settings. There have been numerous reports where the issue was actually a setting external to MA such as receivers set to repeat tracks or ESP devices with incorrect arguments passed on install.
 
@@ -29,7 +97,7 @@ description: Common Problems and Fixes
 
 **Playback.** If the player is found and starts, but stutters, cuts out, leaves gaps between tracks or shows nothing on its display, see [the player plays, but not properly](#the-player-plays-but-not-properly) below.
 
-**Volume drifting during a track.** If the volume rises and falls within a track the first time you play it, that is expected. See [the volume rises and falls during a track](#the-volume-rises-and-falls-during-a-track) below.
+**The volume changes during a track.** If the volume changes once partway through a track the first time you play it, that's expected. See [the volume changes during a track](#the-volume-changes-during-a-track) below.
 
 **Authentication.** If it is a music source issue and the source requires authentication then clear the authentication and re-login.
 
@@ -47,6 +115,8 @@ description: Common Problems and Fixes
 
 ## How to report an issue
 
+The quickest route is the troubleshooter, which starts the report for you with the details it knows, see [Reporting a problem](#reporting-a-problem).
+
 Before you raise an issue [read this first](/support/). Report issues using the template with as much detail as possible. Often posts aren’t clear about exactly what is typed where, how something is configured or what series of menus are selected. Screenshots can be helpful. 
 
 DOWNLOAD and ATTACH the diagnostics report from [**Settings → System → Diagnostics**](/settings/core/#diagnostics). This is the single most useful thing you can give us and it should be included in every report.
@@ -55,11 +125,15 @@ DOWNLOAD and ATTACH complete logs from [**Settings → System → Diagnostics**]
 
 You can also look in the Browser console when you have front end issues which in Chrome browser is --> F12 for developer tools --> console. 
 
+<a href="https://contributors.music-assistant.io/without-code/report-a-bug/" target="_blank" rel="noopener noreferrer">Report a bug well</a> on the contributors site shows what makes a good report and where it goes.
+
 ## A provider or source isn't working
 
 Navigate to MA settings and inspect the provider or source entry. If there is a red circle with an exclamation mark next to it then hover over that icon to see the error message.
 
 ![image](/assets/screenshots/setup_error.png)
+
+Pick **Troubleshoot** in the message on its page, or in its ⋮ menu. The [troubleshooter](#a-music-source-or-plugin) has you sign in again, starts it again, or helps you report the problem.
 
 The error often makes more sense alongside the setup notes for that provider, so check its own page under [music sources](/music-providers/) or [player providers](/player-support/) as well. Those pages list known issues, and for anything that needs an account or a key they usually explain what a rejected sign in points to.
 
@@ -75,9 +149,9 @@ If the player appears to start normally, with the progress bar advancing and the
 
 For a player that is missing or will not start at all, read on.
 
-First check if the player has been discovered but just isn't appearing in the [Player List](/ui/#player-list). Do this by navigating to [**Settings → Players**](/settings/individual-player/). If the player is there then look for an hourglass ⧖ beside the entry which indicates that, for some reason, the player is unavailable. A reason such as **Pairing required** with a **Start setup** button means the player needs setting up first; [A player that is unavailable or needs setup](/settings/individual-player/#a-player-that-is-unavailable-or-needs-setup) explains both. Also review the **Generic Settings** for the individual player to determine under what circumstances the player will be hidden in the UI. If the player is not in the settings list either, open the ⋮ menu at the top right of that page and check that **Hide unavailable players** is not switched on.
+First check if the player has been discovered but just isn't appearing in the [Player List](/ui/#player-list). Do this by navigating to [**Settings → Players**](/settings/individual-player/). If the player is there then look for an hourglass ⧖ beside the entry which indicates that, for some reason, the player is unavailable. A reason such as **Pairing required** with a **Start setup** button means the player needs setting up first; [A player that is unavailable or needs setup](/settings/individual-player/#a-player-that-is-unavailable-or-needs-setup) explains both. Also review the **General Settings** for the individual player to determine under what circumstances the player will be hidden in the UI. If the player is not in the settings list either, open the ⋮ menu at the top right of that page and check that **Hide unavailable players** is not switched on.
 
-If the player is not shown in the list of players in the MA settings then review the list of player providers. If your device doesn't support one of the listed protocols then it won't currently work. Review the <a href="https://github.com/orgs/music-assistant/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a> to see if others have requested support and join in the conversation.
+If the player is not shown in the list of players in the MA settings, the troubleshooter can help: pick **My player is not listed**, see [A player](#a-player). Also review the list of player providers. If your device doesn't support one of the listed protocols then it won't currently work. Review the <a href="https://github.com/orgs/music-assistant/discussions" target="_blank" rel="noopener noreferrer">GitHub Discussions</a> to see if others have requested support and join in the conversation.
 
 If your device does support one of the supported protocols then review the [documentation for that player provider](/player-support/) for known issues and troubleshooting tips specific to it.
 
@@ -85,47 +159,56 @@ If your device still doesn't work and you think it should then review the full l
 
 ## The player plays, but not properly
 
-A player that is found and starts playing, but stutters, cuts out, leaves gaps between tracks or shows nothing on its display, can usually be fixed with one of the protocol settings. They all live under [Output Protocols](/settings/individual-player/#output-protocols) in that player's settings and are only visible with the `Show advanced settings` toggle on. That page explains what each one does. The symptoms below say which one to reach for.
+A player that is found and starts playing, but stutters, cuts out, leaves gaps between tracks or shows nothing on its display, can usually be fixed with one of the protocol settings. They all live on the **Output protocols** page of that player's settings and most are only visible with the `Show advanced settings` toggle on. [Output Protocols](/settings/individual-player/#output-protocols) explains what each one does. The symptoms below say which one to reach for.
+
+The quickest route is the troubleshooter: pick **Troubleshoot** at the top of the player's settings, see [A player](#a-player). It suggests the setting for the most common problems and saves it for you. The symptoms below cover the same settings and a few more.
 
 Change one thing at a time, and give it a track or two before deciding it did not help. Changing any of them reloads the player, so playback stops briefly each time.
 
-**Stuttering or dropouts, mainly on Wi-Fi.** Music Assistant sends lossless audio by default, which is the most demanding thing you can put on a weak wireless link. Set **Output codec** to MP3 or AAC, which need far less bandwidth. If a wired player on the same network is fine, the network is the cause rather than Music Assistant, so work through the [dropout checklist](/faq/networking/#checklist-my-players-drop-out-or-stop-after-a-while). Strong signal strength is not proof that the network is healthy. Where you have more than one access point, settings such as transmit power, band steering and channel width matter more than the signal bars, and the checklist covers them.
+**Stuttering or dropouts, mainly on Wi-Fi.** Most players get lossless audio by default, which is the most demanding thing you can put on a weak wireless link. Set **Playback quality** to **High quality, compressed**, which needs far less bandwidth. If a wired player on the same network is fine, the network is the cause rather than Music Assistant, so work through the [dropout checklist](/faq/networking/#checklist-my-players-drop-out-or-stop-after-a-while). Strong signal strength is not proof that the network is healthy. Where you have more than one access point, settings such as transmit power, band steering and channel width matter more than the signal bars, and the checklist covers them.
 
-**A gap between tracks, or playback stopping on the track transition.** Turn on **Enable queue flow mode**, which sends the whole queue as one continuous stream instead of one track at a time. The trade-off is that most players then stop showing track information. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference.
+**Pause or skipping around in a song on the speaker itself does nothing.** On Sonos (S2), DLNA and Google Cast players, this needs **Playback method** set to anything except **Continuous stream**. A DLNA player also needs **Playback quality** set to **Lossless, uncompressed** or **High quality, compressed**. See [Pausing and seeking on the player itself](/settings/individual-player/#pausing-and-seeking-on-the-player-itself). Pausing and skipping always work from Music Assistant.
 
-**The player shows no track name or artist.** This happens in flow mode, because the player receives one long stream rather than separate tracks. Set **Try to inject metadata into stream (ICY)** to Profile 1, or to Profile 2 if you want album art as well. Some players mishandle Profile 2, so step back down if playback becomes unreliable.
+**A gap between tracks, or playback stopping on the track transition.** Set **Playback method** to **Continuous stream**, which sends the whole queue as one stream instead of one track at a time. The trade-off is that most players then stop showing track information. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference.
+
+**The player shows no track name or artist.** This happens with a continuous stream, because the player receives one long stream rather than separate tracks. Set **Try to inject metadata into stream (ICY)** to Profile 1, or to Profile 2 if you want album art as well. Some players mishandle Profile 2, so step back down if playback becomes unreliable.
 
 **Silence, or a refusal to play higher quality files.** Remove the higher rates from **Sample rates supported by this player**. The rates selected by default are deliberately safe on most players, and anything above them is there for you to try rather than promised to work.
 
 If none of these help, check the [page for your player provider](/player-support/). Each one has a Known Issues section, and some carry troubleshooting steps for problems particular to that device.
 
-## The volume rises and falls during a track
+## The volume changes during a track
 
-This is [volume normalization](/faq/tech-info/#volume-normalization) working without a loudness measurement. It is expected the first time a track is played and it is not a bug, so please do not open an issue for it.
+This is [volume normalization](/faq/tech-info/#volume-normalization) correcting its first guess. It can happen once, the first time something plays. It isn't a bug, so please don't open an issue for it.
 
-Until Music Assistant has measured a track it adjusts the loudness on the fly, which can be heard as the volume drifting. Most often a quiet intro is lifted and then pulled back when the track gets loud. The track is measured during that first play by the [Loudness Analysis](/audio-analysis/loudness-analysis/) provider, and once the measurement exists a single fixed adjustment is used for the whole track and the variation goes away. Local files are also measured in a nightly background scan, so this mostly affects tracks from streaming services that you have not played before.
+When Music Assistant hasn't measured something yet, it guesses the volume from similar things it has measured, such as the same album, artist, podcast or music service. If it has nothing to go on, it uses the **Fixed gain** level. While it plays, the [Loudness Analysis](/audio-analysis/loudness-analysis/) provider measures it. If the guess was clearly wrong, the volume slowly moves to the right level, once, and then stays there:
+
+- Music can only be turned down, after about a minute. This usually happens to a track that's louder than the rest of its album or artist.
+- Radio, podcasts and audiobooks can be turned up or down, after about 45 seconds.
+
+Once something has been measured, it plays at the right volume from the start. Local files are also measured overnight, so you'll mostly notice this with streaming music, radio and podcasts you haven't played before.
 
 A few things follow from how the measurement is made:
 
 - A track that is skipped shortly after it starts may not have been measured yet. It is measured on a later play instead
 - A track that is resumed part way through is not measured on that play
-- Seeking within a track on its first play can produce a single step in volume, as the track changes over from the on the fly adjustment to the measured one
+- A radio station, podcast episode or audiobook is measured once you've listened to 10 minutes of it, even if you started partway through
 
 The [Audio Pipeline](/audiopipeline/) view shows the normalization in use for the current track and where the loudness value came from.
 
 If it keeps happening on tracks you have already played through:
 
-**The method is set to Dynamic.** This always adjusts on the fly and ignores measurements. Change it to `Fallback dynamic` under [**Settings → Players → Playback**](/settings/playback/#volume-normalization).
+**It's a radio station.** A station is measured once you've listened to it for 10 minutes. Until then, each time you tune in it starts from a guess based on your other stations, and its volume can change once after about 45 seconds.
 
-**It is a radio station.** Live radio is rarely measured, so it stays on whichever fallback the radio setting uses.
+**You'd rather it never changed.** Set the method to **Fallback fixed gain** under [**Settings → Players → Playback**](/settings/playback/#volume-normalization). Anything not measured yet then plays at the same set volume from start to finish. Anything already measured plays as before. **Measured loudness** also stops the change, but anything not measured plays at its own volume, so the volume can jump between tracks.
 
-**You would rather never hear it.** Set the method to `Fallback fixed gain`. Tracks without a measurement then play with the same fixed adjustment from start to finish, and measured tracks are handled as before. `Measured loudness` also removes the drift, but unmeasured tracks play at their original loudness, so the volume can jump from one track to the next.
-
-Only report this if the Audio Pipeline view shows a measured loudness value in use for the track and the volume still varies during it.
+Only report this if the Audio Pipeline view shows a measured value in use for the track and the volume still changes during it.
 
 ## All my media is missing 
 
 Ensure the favourites filter is OFF. At the top of each view is a ❤️. Ensure it is hollow.
+
+If the items of one music source are missing, pick **Something is missing from my library** in the [troubleshooter](#a-music-source-or-plugin) for that source. It checks whether importing them is switched on and whether the last library sync ran into problems.
 
 If you are trying to view playlists through the HA media view then you should note that only favourited playlists will show up and additionally you need to have a MA player selected to see the MA Library. HA's media browser doesn't have any filter or sorting options like MA's frontend has.
 
@@ -142,6 +225,23 @@ If there is no local artwork then online providers will be queried very slowly i
 ## There isn't any metadata for my music
 
 For local files, you can either fully tag your music (this is preferred and it is recommended to use <a href="https://picard.musicbrainz.org/" target="_blank" rel="noopener noreferrer">Picard</a>) or have an <a href="https://kodi.wiki/view/NFO_files" target="_blank" rel="noopener noreferrer">artist folder with the artist.nfo</a> in there (just like the images) and that will be preferred. Online metadata providers are only queried when there is no local data.
+
+## An artist shows the biography or photos of another artist
+
+Music Assistant has mixed up your artist with another one. The biography, life dates and most photos come from the artist's MusicBrainz ID, so a wrong one shows another artist's details. This can happen when a streaming link is on the wrong artist's page on MusicBrainz, or when the artist has no link there and Music Assistant had to match it by name alone. The log can point to the link involved, with a line starting with `MusicBrainz relates` or `Artist "..." is not on MusicBrainz through`. For local files, check the MusicBrainz IDs in the file tags instead.
+
+To fix it for a streaming artist:
+
+1. Correct the links on MusicBrainz, see <a href="https://contributors.music-assistant.io/without-code/improve-musicbrainz-data/#move-a-link-to-the-right-artist" target="_blank" rel="noopener noreferrer">Move a link to the right artist</a> on the contributors site
+2. Wait until Music Assistant can see your edit, see <a href="https://contributors.music-assistant.io/without-code/improve-musicbrainz-data/#when-music-assistant-sees-your-edit" target="_blank" rel="noopener noreferrer">When Music Assistant sees your edit</a> on the contributors site
+3. Select **Refresh item** from the artist's ⋮ menu
+
+**Refresh item** checks the links of your artist that the stored MusicBrainz artist does not list. When MusicBrainz now places them on a different artist, Music Assistant moves your artist to it, drops the biography, photos and links of the old artist and removes the links to your other services that came from it. If the right artist is already in your library, the two are merged.
+
+> [!NOTE]
+> If you also have the other artist in your library, Music Assistant may have merged the two into one artist, and **Refresh item** then leaves it as it is. Fix the links on MusicBrainz first, then remove the artist from your library and let the next sync add both artists back. The favourites and play history of that artist are lost.
+
+Photos can also come from a music service the artist was matched to by name. If the artist page shows another service with the wrong artist, that match is the cause.
 
 ## Some of the playlists are missing
 

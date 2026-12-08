@@ -19,7 +19,9 @@ const path = Astro.url.pathname;
 const links = [
   { href: "/blog/", label: "News", current: path.startsWith("/blog") },
   { href: "/documentation/", label: "Documentation" },
+  { href: "https://contributors.music-assistant.io/", label: "Contribute" },
 ];
+const isExternal = (href: string) => href.startsWith("http");
 ---
 
 <header class="site-header">
@@ -47,6 +49,8 @@ const links = [
             <a
               href={link.href}
               aria-current={link.current ? "page" : undefined}
+              target={isExternal(link.href) ? "_blank" : undefined}
+              rel={isExternal(link.href) ? "noopener noreferrer" : undefined}
             >
               {link.label}
             </a>
