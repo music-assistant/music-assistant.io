@@ -390,7 +390,23 @@ A music file without an `album` tag joins the album of the other files in its fo
 - The album must have a folder of its own: the folder the file is in is named after the album, or the folder above it when the file is in a disc folder such as `CD1`
 - The file is added to that same album. The album and its artist stay as the tagged files give them, and the file keeps the track number from its own tag or filename
 - A file without any artist, no tag and none in its filename, gets the artist of its album, when that is one artist and a folder is named after that artist, as in `Queen/Jazz/`. On a Various Artists album it stays without an artist
-- A folder name alone never gives an album or an artist: a tagged file must confirm it
+- A folder name alone never gives an album or an artist: a tagged file must confirm it, or MusicBrainz as described below
+
+</details>
+
+A folder in which no file has an `album` tag can still become an album. MA looks up the name of the folder on MusicBrainz and only takes a release when its track list is exactly the files in the folder. The files then get the album with its year and album artist, and the track numbers they are missing. A folder with one track too many or too few stays a folder of loose tracks.
+
+<details>
+<summary>How MA recognises an album when no file has an album tag</summary>
+
+- The folder name is what MA searches for. `In Rainbows`, `In Rainbows (2007)`, `2007 - In Rainbows` and `Radiohead - In Rainbows` all search for the album `In Rainbows`
+- The artist is the artist that all files share. When the files name no artist, it is the artist in the folder name, or else the name of the folder above, as in `Radiohead/In Rainbows/`. Files of different artists are looked up by the album name alone
+- Every file must be one track of the release, by its title (from the tag or the filename) and, where the file has them, its length, disc number and track number. A tag that says something else, such as another track number, means the folder is not that release
+- The folder must hold the whole album and nothing else: every track of the release, and no other music files
+- Your tags always win. MA only fills in what is missing: the album, its year, the album artist, and the disc and track number of a file that has none. Titles and track artists stay as your files give them
+- A folder needs at least two music files. The main folder of your music, a disc folder such as `CD1`, and a folder with a CUE sheet are not looked up
+- This happens during a sync, and only when **Enable metadata retrieval from online metadata sources** is on, see [Online Metadata Sources](/usage/#online-metadata-sources). When MusicBrainz cannot be reached, MA tries again at the next sync
+- A folder that MusicBrainz has no release for is looked up again when its files change, or when you use **Read all files again**. If MusicBrainz does not know your album, tag the files, or see <a href="https://contributors.music-assistant.io/without-code/improve-musicbrainz-data/" target="_blank" rel="noopener noreferrer">Improve MusicBrainz data</a> on the contributors site
 
 </details>
 
