@@ -33,7 +33,7 @@ The settings open on a list of sections, shown as cards or as a list (switch wit
 
 - **[Marketplace](/settings/marketplace/)**. Where music sources, player support, metadata, plugins and audio analysis are found and added. For administrators, and for users whose role lets them add music sources of their own
 - **[Music](/settings/music-provider-settings/)**. Your music sources, and the settings of the library, genres, [metadata](/settings/metadata-provider-settings/) and audio analysis. Users whose role lets them have music sources see it too, with their own sources and the ones shared with them
-- **[Players](/settings/individual-player/)**. The settings of each player, where group players are created, and the [Playback](/settings/playback/), [Tap & play](/settings/tap-and-play/) and [Player support](/settings/player-provider/) pages
+- **[Players](/settings/individual-player/)**. The settings of each player, where group players are created, and the [Playback](/settings/playback/), [Play & queue](/settings/play-and-queue/) and [Player support](/settings/player-provider/) pages
 - **[Plugins](/plugins/)**. The plugins that are set up. Its add button opens the Marketplace. For administrators
 - **[AI](/settings/ai/)**. The default AI engines, what uses AI, the AI services and access for AI assistants. For administrators
 - **[Profile](/settings/profile/)**. Your own account, and how the app looks for you. Every user has it
@@ -118,7 +118,7 @@ Clicking/touching the Play Button will either execute the default play action fo
 - the first time the MA view is entered; or
 - if the player is not playing (or paused)
 
-The play menu offers three ways to play: **Play Now**, **Play Next** and **Add to the queue**. **Play Now** keeps or replaces the queue as set on [Tap & play](/settings/tap-and-play/#keeping-or-replacing-the-queue). With [Expert mode](/settings/profile/#preferences) on, the menu lists every way to play, such as **Play now (keep queue)** and **Play now (replace queue)**.
+The play menu offers three ways to play: **Play Now**, **Play Next** and **Add to the queue**. **Play Now** keeps or replaces the queue as set on [Play & queue](/settings/play-and-queue/#keeping-or-replacing-the-queue). With [Expert mode](/settings/profile/#preferences) on, the menu lists every way to play, such as **Play now (keep queue)** and **Play now (replace queue)**.
 
 > [!NOTE]
 > If there is ever uncertainty as to whether the item will immediately start playing use a right click or long press to bring up the menu.

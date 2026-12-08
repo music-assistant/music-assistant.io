@@ -1,13 +1,13 @@
 ---
-title: "Tap & play"
+title: "Play & queue"
 description: What playing a track from an album or playlist does, what pressing play does to the queue, and which tracks an artist or album plays
 ---
 
-# Tap & play <img src="/assets/icons/play-button.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
+# Play & queue <img src="/assets/icons/play-button.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-**Settings → Players → Tap & play** sets what happens when you play an item, for every player and every user. Only administrators see this page. What clicking an item does, open it or play it, each user chooses in their [profile](/settings/profile/#tap). The other defaults every player follows, such as crossfade and autoplay, are on [Playback](/settings/playback/).
+**Settings → Players → Play & queue** sets what happens when you play an item, for every player and every user. Only administrators see this page. What clicking an item does, open it or play it, each user chooses in their [profile](/settings/profile/#tap--play). The other defaults every player follows, such as crossfade and autoplay, are on [Playback](/settings/playback/).
 
-![image](/assets/screenshots/settings-tap-and-play.png)
+![image](/assets/screenshots/settings-play-and-queue.png)
 
 ## Album and playlist tracks
 
