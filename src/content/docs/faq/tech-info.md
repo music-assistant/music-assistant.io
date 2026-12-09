@@ -30,7 +30,7 @@ MA needs an integrated loudness value for a track, in LUFS, before it can work o
 
 Tags and provider values take priority over MA's own measurement, and a track that already carries one is not analysed at all. Tags are read when the track is scanned into the library. If you add or change them later, use **Refresh item** on the track to pick up the new values.
 
-Once a measurement exists, Music Assistant always uses it, unless the method under [**Settings → Players → Playback**](/settings/playback/#volume-normalization) is **Fixed gain** or **Disabled**. The other methods only differ in what happens before something has been measured.
+Once a measurement exists, Music Assistant always uses it, unless the method under [**Settings → Players → Playback**](/settings/playback/#volume-normalization) is **Fixed gain** or **Disabled**. The other methods only differ in what happens before something has been measured. A radio station is measured again every time it plays: with **Automatic** its last measurement is where it starts, so it can still be corrected while it plays.
 
 With **Automatic**, the default, Music Assistant makes a best guess based on similar things it has already measured. These are other tracks from the same album or artist, other episodes of the same podcast, or other music from the same service. If it has nothing to go on, it uses the **Fixed gain** level. The volume then stays the same for the whole track, except that it may be corrected once, slowly, after enough has been measured. See [the volume changes during a track](/faq/troubleshooting/#the-volume-changes-during-a-track).
 
