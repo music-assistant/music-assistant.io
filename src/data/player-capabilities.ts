@@ -278,24 +278,6 @@ export const PLAYER_CAPABILITIES: PlayerCapabilities[] = [
     },
   },
   {
-    slug: "player-support/msx-bridge",
-    sampleRate: "48kHz/16 bits",
-    values: {
-      hiRes: false,
-      lossless: true,
-      perfectSync: false,
-      syncCorrection: false,
-      crossfade: false,
-      stereoPair: false,
-      deviceButton: false,
-      deviceVoice: false,
-      playerOptions: false,
-    },
-    notes: {
-      lossless: [8],
-    },
-  },
-  {
     slug: "player-support/music-player-daemon",
     sampleRate: "192kHz/32 bits",
     sampleRateNotes: [1],
