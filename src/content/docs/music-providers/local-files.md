@@ -411,6 +411,21 @@ A folder in which no file has an `album` tag can still become an album. MA looks
 
 </details>
 
+An album whose files do have an `album` tag is looked up on MusicBrainz as well when other tags are missing: a file without a title, artist or track number, or no `album artist` on any file while the tracks are by different artists. When a release has exactly the same track list, the files get what they are missing. An album of several artists then gets the album artists of that release, instead of Various Artists.
+
+<details>
+<summary>How MA completes an album with missing tags</summary>
+
+- The album is the files in one folder that name the same album, with the files in that folder without an `album` tag that join it. Two albums in one folder are each looked up on their own
+- MA searches for the album tag and the artist that all files share, or for the album name alone when the files are by different artists
+- The same rules apply as for a folder without album tags: every file must be one track of the release, the album must be complete with nothing extra, and your tags always win
+- The `album` tag and an `album artist` tag stay as you wrote them
+- An album whose files all have a title, an artist and a track number is not looked up, unless its tracks are by different artists and no file has an `album artist` tag. An `artist` tag that names several artists in one text, such as `Brian Eno & David Byrne`, is not a missing tag
+- An album that became a Various Artists album because its files have no `album artist` tag is looked up at the next sync. An album that only misses titles, artists or track numbers is looked up when one of its files changes, or when you use **Read all files again**
+- An album needs at least two music files in its folder. An album in the main folder of your music, in a disc folder such as `CD1`, or in a folder with a CUE sheet is not looked up
+
+</details>
+
 ---
 
 ## CUE Sheet Support
