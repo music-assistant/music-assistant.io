@@ -377,7 +377,20 @@ Tags are always preferred. When a music file has no `title`, `artist` or `track`
 - Everything after the first ` - ` is the title, so `Nirvana - Come As You Are - Live.mp3` gives the artist `Nirvana` and the title `Come As You Are` with the version `Live`
 - After a track number, `Artist - Title` is only read when all those files are named that way, as in `01 - Queen - Bohemian Rhapsody.mp3` and `02 - ABBA - Waterloo.mp3`. When only some names hold a ` - `, when all names end in the same words such as ` - Live`, or when there is only one such file, the rest of the name is the title
 - A number on its own is never an artist
-- There is no filename or folder fallback for the **album** name, so an untagged file is never grouped into an album. A track number belongs to an album, so it only shows for files that have an album tag. The album artist is only worked out for files that have an album tag
+- The **album** name is never read from a filename. A track number belongs to an album, so it only shows for files that are on an album
+
+</details>
+
+A music file without an `album` tag joins the album of the other files in its folder, when those files agree on the album and the folder is named after it. A folder of loose tracks stays a folder of loose tracks.
+
+<details>
+<summary>How MA finds the album and artist of a file without those tags</summary>
+
+- All files in the folder that have an album tag must name the same album. A folder with files of two albums gives no album
+- The album must have a folder of its own: the folder the file is in is named after the album, or the folder above it when the file is in a disc folder such as `CD1`
+- The file is added to that same album. The album and its artist stay as the tagged files give them, and the file keeps the track number from its own tag or filename
+- A file without any artist, no tag and none in its filename, gets the artist of its album, when that is one artist and a folder is named after that artist, as in `Queen/Jazz/`. On a Various Artists album it stays without an artist
+- A folder name alone never gives an album or an artist: a tagged file must confirm it
 
 </details>
 
