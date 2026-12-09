@@ -184,7 +184,7 @@ How you name and arrange your folders decides how much Music Assistant can work 
 ### Music
 
 - Local tracks and albums will be linked to the same tracks or albums on any source (local or streaming). Note that same is not simply same name. The tags are reviewed to ascertain whether it is indeed the exact same track. Without tag information MA will attempt to identify identical tracks based on the other information it has such as artist name, album, and track length. However, poor tag information may lead to poor matches
-- If your files are untagged, MA will fall back to reading `Artist - Title.ext` from the filename. See [Files Without Tags](#files-without-tags) for the exact rules and their limits. Tagging the files is always the better answer
+- If a file has no title, artist or track number tag, MA reads what is missing from the filename. See [Files Without Tags](#files-without-tags) for the exact rules and their limits. Tagging the files is always the better answer
 - Text files containing song lyrics are supported. These files must be named identically to the track filename and in the same folder but with a `.lrc` file extension. The lyrics will be loaded when playback commences
 - To minimise the chance of problems, music folders should follow the /artist/album structure and the folder names should match the artist and album names as tagged with any non-[alphanumeric characters](https://en.wikipedia.org/wiki/Alphanumericals) removed (e.g. AC/DC should be in a folder ACDC)
 - Files placed into a random structure will be imported but no other data will be able to retrieved from the folder names and other problems may occur
@@ -364,18 +364,20 @@ Normally it is best to leave the Picard tags unchanged. However, some people do 
 
 ### Files Without Tags
 
-Tags are always preferred. When a file has no `title`, `artist` or `track` tag at all, MA falls back to reading the filename, but this is a last resort and it is deliberately simple. If your files are untagged, name them `Artist - Title.ext` and nothing else.
-
-> [!WARNING]
-> The filename is read only as far as the **first** period. `Dr. Dre - Still D.R.E..mp3` is read as the title `Dr` with no artist. Untagged filenames must contain exactly one period, the one before the file extension
+Tags are always preferred. When a music file has no `title`, `artist` or `track` tag, MA reads what is missing from the filename. A tag that is there always wins, the filename only fills the gaps. This is a last resort: `01 - Title.ext` in an album folder and `Artist - Title.ext` for loose tracks are the names that work best.
 
 <details>
 <summary>How MA reads untagged filenames</summary>
 
-- The separator must be a hyphen with a space either side. `Artist-Title.mp3` is not split, and the whole name becomes the title with no artist
-- Everything before the first ` - ` is the artist and the next segment is the title. Further segments are discarded, so `Nirvana - Come As You Are - Live.mp3` imports as `Come As You Are` and the `Live` marker is lost
-- Do not put a track number in the filename. A leading number is read as the artist, so `01 - Come As You Are.mp3` gives the artist `01`, and `01 - Nirvana - Come As You Are.mp3` gives the artist `01` and the title `Nirvana`
-- There is no filename or folder fallback for the **album** name, so an untagged file is never grouped into an album. The album artist is only worked out for files that have an album tag
+- The name is the filename without its extension, so a period in a name is fine (`Mr. Brightside.mp3`). Underscores are read as spaces when the name has no space at all
+- A number at the start of the name is the track number: `01 - Title`, `01. Title`, `01_Title`, `01 Title`, or `1-01 Title` for disc 1, track 1. It only counts when all files in the folder that miss one of these tags start with a number and no number occurs twice. That way `50 Cent - In Da Club.mp3` in a folder of loose tracks keeps its name
+- A number that could just as well be the start of a name has to fit the folder too: a number of three digits, or of two digits followed by only a space, may be at most 10 higher than the number of files. A single digit followed by only a space is never a track number
+- When the names do not start with a number but all end with one, as in `Track 01`, that number is the track number and the name stays whole
+- `Artist - Title` gives the artist and the title. The separator must be a hyphen with a space either side: `Artist-Title.mp3` is not split, and the whole name becomes the title with no artist
+- Everything after the first ` - ` is the title, so `Nirvana - Come As You Are - Live.mp3` gives the artist `Nirvana` and the title `Come As You Are` with the version `Live`
+- After a track number, `Artist - Title` is only read when all those files are named that way, as in `01 - Queen - Bohemian Rhapsody.mp3` and `02 - ABBA - Waterloo.mp3`. When only some names hold a ` - `, when all names end in the same words such as ` - Live`, or when there is only one such file, the rest of the name is the title
+- A number on its own is never an artist
+- There is no filename or folder fallback for the **album** name, so an untagged file is never grouped into an album. A track number belongs to an album, so it only shows for files that have an album tag. The album artist is only worked out for files that have an album tag
 
 </details>
 
