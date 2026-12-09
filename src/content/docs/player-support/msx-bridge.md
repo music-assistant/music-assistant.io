@@ -12,7 +12,7 @@ Music Assistant has support for streaming music to Smart TVs via the <a href="ht
 > This provider is currently in beta. While functional, some features may change.
 
 > [!NOTE]
-> Full provider documentation: **[github.com/trudenboy/ma-provider-msx-bridge](https://github.com/trudenboy/ma-provider-msx-bridge)**
+> From Music Assistant 2.11, this provider comes from the [community catalog](/settings/marketplace/#the-community-catalog) and is maintained there by <a href="https://github.com/trudenboy" target="_blank" rel="noopener noreferrer">trudenboy</a>. A server that already has it set up [installs it from the community catalog by itself](/settings/marketplace/#something-moved-to-the-community-catalog), with its settings; to add it, [enable the community catalog](/settings/marketplace/#enabling-it) first. The full documentation, and the place to report a problem, is <a href="https://github.com/trudenboy/ma-provider-msx-bridge" target="_blank" rel="noopener noreferrer">github.com/trudenboy/ma-provider-msx-bridge</a>.
 
 ## Features
 
