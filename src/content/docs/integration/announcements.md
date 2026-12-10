@@ -61,7 +61,7 @@ If an announcement is sent to a native Google Cast Group, Sync Group or a Univer
 
 If an announcement is sent to a single player, it plays on that player only, also when that player is grouped with others or leads a group. To play an announcement on all players of a group, send it to the group player (a Sync Group, Universal Group or Google Cast Group).
 
-If an announcement is sent to a Sync Group (temporary or permanent) of which ALL child players support native announcements, the native functionality will be used to playback the announcement and MA will ensure the announcement is started at (more or less) the same time so all players should play the announcement in sync.
+If an announcement is sent to a Sync Group of which ALL child players are AirPlay speakers, ALL are Sonos S2 speakers, or ALL are Sendspin speakers, each player plays it over the music and they all start it at the same time. AirPlay and Sendspin speakers only do this while they are playing. Any other Sync Group handles the announcement as described in [MA Player Support](#ma-player-support), even when all its child players support native announcements.
 
 If an announcement is sent to a player that is grouped with others (and does not support native announcements), it is temporarily taken out of the group, or its members are taken off it when it leads the group. The announcement is played and the group is restored afterwards.
 
