@@ -163,6 +163,17 @@ After saving, open the smart playlist to view a current sample output based on y
 
 ![Smart Playlist detail view](/assets/screenshots/smart_playlist/playlist_detail.png)
 
+## Sharing
+
+A new smart playlist belongs to you, and only you can see it until you share it. Sharing works the same as for other Music Assistant playlists, see [Sharing a playlist](/usage/#sharing-a-playlist). Smart playlists that existed before sharing was added stay shared with the whole home.
+
+For a smart playlist:
+
+- With **Collaborative** on, the people you share it with can change its rules. Only you or an administrator can rename it.
+- **Only favorites** and **Exclude favorites** use the favorites of whoever plays or opens the playlist, so everyone gets their own.
+- An automation in Home Assistant plays as the user Home Assistant is connected with. With the Music Assistant app that is the **Home Assistant Integration** user, which can not see your private smart playlist, so the automation fails. Share the playlist with **All users except guests**, **Everyone, including guests** or that user, or set your **Username** in the `music_assistant.play_media` action.
+- You can not add your private smart playlist to a queue someone else is playing. Share it with them first.
+
 ## AI descriptions
 
 The Smart Playlists provider settings have an **AI descriptions** option. With it switched on, Music Assistant writes a short description for each smart playlist from the rules you gave it, so the playlist says what it holds without you having to write that yourself.
