@@ -6,7 +6,7 @@ title: "I want to help"
 
 Music Assistant is built by the people who use it. Most of the ways to help don't involve writing code, so they come first on this page.
 
-Your first contribution doesn't need to be big. A typo fixed, ten strings translated, one question answered on Discord: each of those is a real contribution, and each one teaches you how the project works. Start small, and the next one is easier.
+Your first contribution doesn't need to be big. A typo fixed, ten strings translated, one question answered on Discord: each of those is a real contribution, and each one teaches you how the project works. Start small, and the next one is easier. You can read further on this page, or find more information on the <a href="https://contributors.music-assistant.io/" target="_blank" rel="noopener noreferrer">Contributors</a> page.
 
 If you'd rather support the project financially, see [Donations](#donations) at the bottom of this page.
 
