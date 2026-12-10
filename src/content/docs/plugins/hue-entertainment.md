@@ -56,12 +56,13 @@ Then:
 
 ### With Zigbee2MQTT
 
-Zigbee2MQTT does not stream to Hue lamps on its own, so Music Assistant reaches them through a small Zigbee2MQTT extension that ships with the plugin. Before you start:
+Zigbee2MQTT does not stream to Hue lamps on its own, so Music Assistant reaches them through a small Zigbee2MQTT extension, <a href="https://github.com/Koenkk/zigbee2mqtt-user-extensions/tree/main/unstable/hue_entertainment_bridge" target="_blank" rel="noopener noreferrer">`hue_entertainment_bridge`</a>, published in the Zigbee2MQTT user extensions repository. Before you start:
 
-- Get `hue-entertainment-bridge.mjs` from the plugin's folder in the Music Assistant server repository, under <a href="https://github.com/music-assistant/server/tree/dev/music_assistant/providers/hue_entertainment/zigbee2mqtt_extension" target="_blank" rel="noopener noreferrer">`zigbee2mqtt_extension`</a>
-- Copy it to the `external_extensions` folder in Zigbee2MQTT's data folder (create the folder if it is missing), then restart Zigbee2MQTT. You can also paste it as a new external extension from the Zigbee2MQTT frontend
+- Make sure `advanced.enable_external_js: true` is set in Zigbee2MQTT's configuration
+- Get `hue_entertainment_bridge.mjs` from the <a href="https://github.com/Koenkk/zigbee2mqtt-user-extensions/tree/main/unstable/hue_entertainment_bridge" target="_blank" rel="noopener noreferrer">extension's folder</a>
+- In the Zigbee2MQTT frontend, go to **Settings → Dev console → External extensions**, create an extension named `hue_entertainment_bridge.mjs` and paste the file. You can also copy it to the `external_extensions` folder in Zigbee2MQTT's data folder (create the folder if it is missing), then restart Zigbee2MQTT
 - Check the Zigbee2MQTT log: it shows `[hue-entertainment] listening on ws://0.0.0.0:9999`
-- Make sure Music Assistant can reach port `9999` on the machine that runs Zigbee2MQTT
+- Make sure Music Assistant can reach port `9999` on the machine that runs Zigbee2MQTT. If Zigbee2MQTT runs in Docker, publish the port (`-p 9999:9999`)
 
 The extension only sends to Philips Hue (Signify) lamps, and only the light sync frames. To let only Music Assistant connect, put its IP address, or a subnet such as `192.168.1.0/24`, in `ALLOWED_CLIENTS` at the top of the file. Other hosts are disconnected before anything they send is read, and the extension logs a warning while the list is empty.
 
@@ -72,7 +73,7 @@ Then:
 - Give the light player a name, or leave it empty to name it after the lamps
 - Music Assistant checks the lamps, and they appear together as one light player
 
-The extension has been tested with a Z-Stack coordinator, such as the Sonoff ZBDongle-P. Other coordinators go through a path that has not been tested yet.
+The extension has been tested with a Z-Stack coordinator, such as the Sonoff ZBDongle-P. Other coordinators go through a path that has not been tested yet. Problems with the extension itself can be reported on the <a href="https://github.com/Koenkk/zigbee2mqtt-user-extensions" target="_blank" rel="noopener noreferrer">Zigbee2MQTT user extensions repository</a>.
 
 ### Settings
 
