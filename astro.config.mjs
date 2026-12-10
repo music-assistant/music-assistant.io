@@ -230,7 +230,6 @@ export default defineConfig({
                   slug: "plugins/ariacast-receiver",
                 },
                 { label: "AudioMuse-AI", slug: "plugins/audiomuse-ai" },
-                { label: "FastMCP Server", slug: "plugins/fastmcp-server" },
                 { label: "Home Assistant", slug: "ha-plugin" },
                 {
                   label: "Hue Entertainment",
@@ -278,10 +277,6 @@ export default defineConfig({
                 {
                   label: "Yandex Music Connect (Ynison)",
                   slug: "plugins/yandex-ynison",
-                },
-                {
-                  label: "Yandex Smart Home",
-                  slug: "plugins/yandex-smarthome",
                 },
               ],
             },
