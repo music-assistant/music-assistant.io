@@ -16,7 +16,7 @@ With your account connected, your library and playlists appear in Music Assistan
 > Please note that Youtube does not offer an official API to retrieve data and streams. This means that everything is built on a best-effort basis. Unexpected behavior will occur whilst using this source. For this reason if you have another streaming source you may find it more convenient to use that instead of this one.
 
 > [!NOTE]
-> Free accounts are NOT supported.
+> You need YouTube Music Premium, either on its own or as part of YouTube Premium. Free accounts and YouTube Premium Lite do not include YouTube Music Premium and are not supported. Without it, adding the source fails with `User does not have Youtube Music Premium`. If you do have it, check that the cookie comes from that account.
 
 ## Features
 
