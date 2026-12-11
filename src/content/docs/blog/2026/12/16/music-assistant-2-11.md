@@ -171,7 +171,7 @@ Here's a rundown of everything else in 2.11:
 * **Sonos and HEOS line-in:** play one speaker's input on the others (by <a href="https://github.com/marcelveldt" target="_blank" rel="noopener">@marcelveldt</a>)
 * **Sonos portables:** sleeping portable speakers wake up automatically (by <a href="https://github.com/MarvinSchenkel" target="_blank" rel="noopener">@MarvinSchenkel</a>)
 
-**Other new features**
+**Other noteworthy changes**
 
 * **Smart Fades:** smoother blends on tricky transitions, and Smart Shuffle now lines up tracks by tempo and key (by <a href="https://github.com/marcelveldt" target="_blank" rel="noopener">@marcelveldt</a> and <a href="https://github.com/leonkdk" target="_blank" rel="noopener">@leonkdk</a>)
 * **Playlist reordering:** rearrange playlists on Spotify, Tidal, Qobuz, Deezer, YouTube Music, Jellyfin and more (by <a href="https://github.com/pcc0x" target="_blank" rel="noopener">@pcc0x</a>, <a href="https://github.com/apophisnow" target="_blank" rel="noopener">@apophisnow</a>, <a href="https://github.com/OzGav" target="_blank" rel="noopener">@OzGav</a>, <a href="https://github.com/jdaberkow" target="_blank" rel="noopener">@jdaberkow</a>, <a href="https://github.com/MarvinSchenkel" target="_blank" rel="noopener">@MarvinSchenkel</a>, <a href="https://github.com/fmunkes" target="_blank" rel="noopener">@fmunkes</a> and <a href="https://github.com/tobernguyen" target="_blank" rel="noopener">@tobernguyen</a>)
