@@ -3,23 +3,15 @@ head:
   - tag: meta
     attrs:
       property: "og:image"
-      content: "https://assets.openhomefoundation.org/opengraph?url=https://www.music-assistant.io/blog/2026/12/11/critical-security-update-in-music-assistant-2-10-6"
+      content: "https://www.music-assistant.io/images/blog/2026/12/11/critical-security-update-in-music-assistant-2-10-6/art.webp"
   - tag: meta
     attrs:
       name: "twitter:image"
-      content: "https://assets.openhomefoundation.org/opengraph?url=https://www.music-assistant.io/blog/2026/12/11/critical-security-update-in-music-assistant-2-10-6"
+      content: "https://www.music-assistant.io/images/blog/2026/12/11/critical-security-update-in-music-assistant-2-10-6/art.webp"
   - tag: meta
     attrs:
       property: og:image:alt
       content: "Critical security update in Music Assistant 2.10.6"
-  - tag: meta
-    attrs:
-      property: "og:image:title1"
-      content: "Critical security update in"
-  - tag: meta
-    attrs:
-      property: "og:image:title2"
-      content: "Music Assistant 2.10.6"
   - tag: meta
     attrs:
       property: "og:image:author"
@@ -32,7 +24,7 @@ head:
 title: "Critical security update in Music Assistant 2.10.6"
 description: "Update Music Assistant to 2.10.6 now to fix critical orjson vulnerabilities. Here’s how to update the app or container, and what else to update."
 cover:
-    image: "https://assets.openhomefoundation.org/opengraph?url=https://www.music-assistant.io/blog/2026/12/11/critical-security-update-in-music-assistant-2-10-6"
+    image: "../../../../../../../public/images/blog/2026/12/11/critical-security-update-in-music-assistant-2-10-6/art.webp"
     alt: "Critical security update in Music Assistant 2.10.6"
 excerpt: "Please update your Music Assistant to 2.10.6 now to fix critical security vulnerabilities."
 date: 2026-12-11T00:00:00.000Z
