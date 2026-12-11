@@ -15,7 +15,7 @@ Two settings decide what playing a track from an album or from a playlist does. 
 
 ## Keeping or replacing the queue
 
-What happens to the queue when you press play on an item. There is one setting each for artists, albums, tracks, genres, playlists, and radio stations and live sources such as Spotify Connect and the AirPlay Receiver. Each either replaces the queue with the item, or plays the item straight away and keeps the rest of the queue. Tracks start out keeping the queue and everything else replacing it. These settings are only visible when the **Show advanced settings** toggle is on.
+What happens to the queue when you press play on an item. There is one setting each for artists, albums, tracks, genres, playlists, and radio stations and live sources such as Spotify Connect and the AirPlay Receiver. Each either replaces the queue with the item, or plays the item straight away and keeps the rest of the queue. Tracks also offer `Automatic [default]`, which keeps the queue while something is playing or paused and replaces it when the player is stopped. Everything else starts out replacing the queue. These settings are only visible when the **Show advanced settings** toggle is on.
 
 The [play menu](/ui/#play-button-) also lets you play an item next or add it to the end of the queue.
 
