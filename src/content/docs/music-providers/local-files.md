@@ -259,6 +259,7 @@ Artwork embedded in your audio files is supported and will be extracted. Artwork
     - For ID3v2.4 and APEv2 tags, multiple artists and album artists can be separated by the null character
 - Tag every track with its Album Artist, as that is the most reliable way to keep an album together. When the tag is missing, MA works out the album artist from all tracks of the album: the audio files in the album folder (including disc subfolders) that name the same album. When files of the album are added, changed or removed, the next scan works it out again for the whole album. MA uses the first of these that applies:
     - The album artist in an `album.nfo` file in the album folder
+    - The album artists of the album on MusicBrainz, when MA recognised it there, see [Files Without Tags](#files-without-tags)
     - Various Artists, when every track of the album is marked as a compilation
     - The artist that all tracks share as their first artist. A name that every track's artist starts with counts, so an album with tracks by `Queen` and by `Queen & David Bowie` gets `Queen`
     - Various Artists, when the tracks have several different artists. When tracks of different artists have the same disc and track number, the folder holds separate albums with the same name, such as two `Greatest Hits`, and each artist's tracks become an album of their own
@@ -408,6 +409,21 @@ A folder in which no file has an `album` tag can still become an album. MA looks
 - A folder needs at least two music files. The main folder of your music, a disc folder such as `CD1`, and a folder with a CUE sheet are not looked up
 - This happens during a sync, and only when **Enable metadata retrieval from online metadata sources** is on, see [Online Metadata Sources](/usage/#online-metadata-sources). When MusicBrainz cannot be reached, MA tries again at the next sync
 - A folder that MusicBrainz has no release for is looked up again when its files change, or when you use **Read all files again**. If MusicBrainz does not know your album, tag the files, or see <a href="https://contributors.music-assistant.io/without-code/improve-musicbrainz-data/" target="_blank" rel="noopener noreferrer">Improve MusicBrainz data</a> on the contributors site
+
+</details>
+
+An album whose files do have an `album` tag is looked up on MusicBrainz as well when other tags are missing: a file without a title, artist or track number, or no `album artist` on any file while the tracks are by different artists. When a release has exactly the same track list, the files get what they are missing. An album of several artists then gets the album artists of that release, instead of Various Artists.
+
+<details>
+<summary>How MA completes an album with missing tags</summary>
+
+- The album is the files in one folder that name the same album, with the files in that folder without an `album` tag that join it. Two albums in one folder are each looked up on their own
+- MA searches for the album tag and the artist that all files share, or for the album name alone when the files are by different artists
+- The same rules apply as for a folder without album tags: every file must be one track of the release, the album must be complete with nothing extra, and your tags always win
+- The `album` tag and an `album artist` tag stay as you wrote them, and so does the album artist in an `album.nfo` file in the album folder
+- An album whose files all have a title, an artist and a track number is not looked up, unless its tracks are by different artists and no file has an `album artist` tag. An `artist` tag that names several artists in one text, such as `Brian Eno & David Byrne`, is not a missing tag
+- An album that became a Various Artists album because its files have no `album artist` tag is looked up at the next sync. An album that only misses titles, artists or track numbers is looked up when one of its files changes, or when you use **Read all files again**
+- An album needs at least two music files in its folder. An album in the main folder of your music, in a disc folder such as `CD1`, or in a folder with a CUE sheet is not looked up
 
 </details>
 
