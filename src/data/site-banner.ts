@@ -16,6 +16,6 @@ export interface SiteBanner {
 
 export const siteBanner: SiteBanner | null = {
   title: "Critical security update",
-  message: "Update to Music Assistant 2.10.6 or later now.",
-  href: "/blog/2026/12/11/critical-security-update-in-music-assistant-2-10-6/",
+  message: "Update to Music Assistant 2.10.16 or later now.",
+  href: "/blog/2026/12/11/critical-security-update-in-music-assistant-2-10-16/",
 };
