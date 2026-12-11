@@ -315,7 +315,8 @@ export default defineConfig({
               label: "Audio Analysis",
               collapsed: true,
               items: [
-                { label: "AcoustID Lookup", slug: "audio-analysis/acoustid" },
+                { label: "Overview", slug: "audio-analysis" },
+				{ label: "AcoustID Lookup", slug: "audio-analysis/acoustid" },
                 {
                   label: "Loudness Analysis",
                   slug: "audio-analysis/loudness-analysis",
