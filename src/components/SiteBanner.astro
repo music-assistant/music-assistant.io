@@ -1,0 +1,103 @@
+---
+/*
+ * The announcement bar configured in src/data/site-banner.ts. Rendered inside
+ * the sticky header on marketing pages (marketing/Header.astro) and inside the
+ * fixed Starlight header on docs pages (PageFrame.astro), so it stays in view.
+ *
+ * It uses the logo blue in both themes, so its colours are set here rather
+ * than read from either site's theme tokens.
+ */
+import { siteBanner } from "../data/site-banner";
+---
+
+{
+  siteBanner && (
+    <a class="site-banner" href={siteBanner.href}>
+      <svg
+        class="icon"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.25"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <path d="M12 3 2 21h20L12 3Z" />
+        <path d="M12 10v4" />
+        <path d="M12 17.5h.01" />
+      </svg>
+      <strong class="title">{siteBanner.title}</strong>
+      <span class="message">{siteBanner.message}</span>
+      <span class="more">
+        More info<span aria-hidden="true"> →</span>
+      </span>
+    </a>
+  )
+}
+
+<style is:global>
+  /* Pages read this to make room for the bar. It is 0 when there is no bar. */
+  :root {
+    --site-banner-height: 0rem;
+  }
+  :root:has(.site-banner) {
+    --site-banner-height: 2.5rem;
+  }
+</style>
+
+<style>
+  .site-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    height: var(--site-banner-height);
+    padding-inline: 1rem;
+    overflow: hidden;
+    color: #0b0c0d;
+    background: #18bcf2;
+    font-size: 0.875rem;
+    line-height: 1.25;
+    white-space: nowrap;
+    text-decoration: none;
+  }
+  .site-banner:hover,
+  .site-banner:visited {
+    color: #0b0c0d;
+  }
+  .site-banner:focus-visible {
+    outline: 2px solid #0b0c0d;
+    outline-offset: -4px;
+  }
+  .icon {
+    flex: none;
+  }
+  .title {
+    font-weight: 700;
+  }
+  .message {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .more {
+    flex: none;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  .site-banner:hover .more {
+    text-decoration-thickness: 2px;
+  }
+
+  @media (max-width: 40rem) {
+    .message {
+      display: none;
+    }
+  }
+</style>

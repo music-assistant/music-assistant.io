@@ -1,5 +1,6 @@
 ---
 import latestRelease from "../../data/latest-release.json";
+import SiteBanner from "../SiteBanner.astro";
 import { getPosts } from "../../utils/blog";
 import Button from "./ui/Button.astro";
 import Icon from "./ui/Icon.astro";
@@ -23,6 +24,7 @@ const links = [
 ---
 
 <header class="site-header">
+  <SiteBanner />
   <div class="container inner">
     <div class="brand">
       <a href="/" class="home" aria-label="Music Assistant home">
@@ -133,7 +135,7 @@ const links = [
     display: flex;
     align-items: center;
     gap: var(--item-gap);
-    height: var(--header-height);
+    height: var(--header-bar-height);
   }
   .brand {
     display: flex;

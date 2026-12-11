@@ -352,6 +352,7 @@ export default defineConfig({
       ],
       components: {
         Head: "./src/components/Head.astro",
+        PageFrame: "./src/components/PageFrame.astro",
         PageTitle: "./src/components/PageTitle.astro",
         Footer: "./src/components/Footer.astro",
         ThemeProvider: "./src/components/ThemeProvider.astro",

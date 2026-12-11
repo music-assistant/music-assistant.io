@@ -65,7 +65,11 @@
   --container: 1200px;
   --gutter: clamp(1rem, 4vw, 2rem);
   --section: clamp(4.5rem, 10vw, 8rem);
-  --header-height: 4.25rem;
+  /* The navigation bar alone, and the whole sticky header with the banner. */
+  --header-bar-height: 4.25rem;
+  --header-height: calc(
+    var(--header-bar-height) + var(--site-banner-height, 0rem)
+  );
   --radius: 0.5rem;
 }
 
