@@ -1,0 +1,52 @@
+---
+/*
+ * Starlight's page frame with the site banner added to the top of its fixed
+ * header. Starlight positions the sidebar, the content and the mobile table of
+ * contents from --sl-nav-height, so we grow that by the banner's height and
+ * push the header's own contents down to match.
+ */
+import Default from "@astrojs/starlight/components/PageFrame.astro";
+import SiteBanner from "./SiteBanner.astro";
+---
+
+<Default>
+  <Fragment slot="header">
+    <SiteBanner />
+    <slot name="header" />
+  </Fragment>
+  <slot name="sidebar" slot="sidebar" />
+  <slot />
+</Default>
+
+<style is:global>
+  /* The navigation bar alone. These match Starlight's own --sl-nav-height. */
+  :root {
+    --ma-nav-bar-height: 3.5rem;
+    --sl-nav-height: calc(
+      var(--ma-nav-bar-height) + var(--site-banner-height)
+    );
+  }
+  @media (min-width: 50em) {
+    :root {
+      --ma-nav-bar-height: 4rem;
+    }
+  }
+
+  .page > .header {
+    padding-top: calc(var(--site-banner-height) + var(--sl-nav-pad-y));
+  }
+  .page > .header > .site-banner {
+    position: absolute;
+    inset: 0 0 auto;
+  }
+  /* These two are sized from --sl-nav-height, so size them from the bar. */
+  .site-title {
+    height: calc(var(--ma-nav-bar-height) - 2 * var(--sl-nav-pad-y));
+  }
+  starlight-menu-button button {
+    top: calc(
+      var(--site-banner-height) +
+        (var(--ma-nav-bar-height) - var(--sl-menu-button-size)) / 2
+    );
+  }
+</style>
