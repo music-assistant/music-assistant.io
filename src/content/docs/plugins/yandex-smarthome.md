@@ -10,6 +10,9 @@ This plugin adds your Music Assistant players to <a href="https://alice.yandex.r
 
 Once set up, you can say things like «Alice, pause in the kitchen» or «Alice, set volume to 50 in the kitchen» and Music Assistant will do it. No audio goes through Yandex — this only carries the commands.
 
+> [!NOTE]
+> From Music Assistant 2.11, this plugin comes from the [community catalog](/settings/marketplace/#the-community-catalog) and is maintained there by <a href="https://github.com/trudenboy" target="_blank" rel="noopener noreferrer">trudenboy</a>. A server that already has it set up [installs it from the community catalog by itself](/settings/marketplace/#something-moved-to-the-community-catalog), with its settings; to add it, [enable the community catalog](/settings/marketplace/#enabling-it) first. The full documentation, and the place to report a problem, is <a href="https://github.com/trudenboy/ma-provider-yandex-smarthome" target="_blank" rel="noopener noreferrer">github.com/trudenboy/ma-provider-yandex-smarthome</a>.
+
 > [!CAUTION]
 > This is an unofficial implementation and is not affiliated with or endorsed by Yandex.
 

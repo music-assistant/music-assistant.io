@@ -11,6 +11,9 @@ Music Assistant has the ability to expose its library, queue, playback and playe
 Music Assistant also has an MCP server built in, which is switched on and off with **Enable the built-in MCP server** on [**Settings → AI**](/settings/ai/#access-for-ai-assistants). This plugin is the extended server maintained by the community, listed in the Marketplace as **MCP Server (Community)**.
 
 > [!NOTE]
+> From Music Assistant 2.11, this plugin comes from the [community catalog](/settings/marketplace/#the-community-catalog) and is maintained there by <a href="https://github.com/trudenboy" target="_blank" rel="noopener noreferrer">trudenboy</a>. A server that already has it set up [installs it from the community catalog by itself](/settings/marketplace/#something-moved-to-the-community-catalog), with its settings; to add it, [enable the community catalog](/settings/marketplace/#enabling-it) first. The full documentation, and the place to report a problem, is <a href="https://github.com/trudenboy/ma-provider-mcp" target="_blank" rel="noopener noreferrer">github.com/trudenboy/ma-provider-mcp</a>.
+
+> [!NOTE]
 > This plugin is still in an early stage of development. Bugs may occur.
 
 ## Features
