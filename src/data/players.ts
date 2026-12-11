@@ -350,8 +350,7 @@ export const PLAYERS_PAGE = {
   // Pages under player-support/ that intentionally have no tile.
   knownUnlisted: [
     "player-support", // the overview page
-    // Retired provider. The page stays because the server still points at it,
-    // but there is nothing left to stream to.
+    // Page of the Local Audio app, which is a Sendspin player and not a provider.
     "player-support/local-audio",
   ],
   groups: PLAYER_GROUPS,
