@@ -25,7 +25,7 @@ provider at it, as described under [Configuration](#configuration).
 | Subscription FREE | Yes |
 | Self-Hosted Local Media  | No |
 | Media Types Supported | Podcasts |
-| [Recommendations](/ui/#view---discover) Supported | No |
+| [Recommendations](/ui/#view---discover) Supported | Yes |
 | Lyrics Supported | No |
 | [Endless Mix](/ui/#track-menu) | No |
 | Artist Top Tracks Support                       |            No                      |
@@ -39,6 +39,7 @@ provider at it, as described under [Configuration](#configuration).
 - Populates libraries with podcasts
 - Updates playlog on regular provider syncs
 - Transcripts are shown for episodes where the podcast publisher provides one
+- Adds a Newest Podcast Episodes row to the Discover view, showing the 20 most recent episodes across all your subscriptions. It is as current as the last provider sync
 
 ## Configuration
 ### gpodder.net compatible webservice
