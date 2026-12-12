@@ -45,7 +45,7 @@ Adding Plex is a step-by-step setup.
 
 ### Advanced Settings
 
-- <b>Extended recommendations.</b> Enabled by default. Adds extra rows on the [Discover](/ui/#view---discover) view to include <b>Mixes For You</b> (the personalised mixes Plex builds from the listening history), recent library playlists and <b>On This Day</b> releases, matching the rows Plex's own clients show. Changes take effect on the next recommendations refresh
+- <b>Extended recommendations.</b> Enabled by default. Adds extra rows on the [Discover](/ui/#view---discover) view to include <b>Mixes For You</b> (the personalised mixes Plex builds from the listening history), recent library playlists and <b>On This Day</b> releases, matching the rows Plex's own clients show. Only <b>Mixes For You</b> is shown by default; turn on the other Plex rows in [edit mode](/ui/#view---discover). Changes take effect on the next recommendations refresh
 
 ## Plex Configuration
 
