@@ -73,7 +73,7 @@ Until now, Music Assistant worked best when one person ran the show. Whoever con
 
 Every music source now has an owner and a sharing setting. Keep your streaming account to yourself, share it with the people you pick, or open it up to everyone, guests included. Household members can connect their own accounts too, and Music Assistant always plays from your own account first. Your recommendations stay yours, even when the kids find a new favorite song and play it forty times in a row.
 
-The same goes for the rest of your library. Playlists are private until you share them, favorites are personal, and a new thumbs-down keeps the music you dislike out of your radio, mixes and Autoplay. With everyone's music sorted, there's one question left: who is listening to what?
+The same goes for the rest of your library. Playlists you make are shared with the household unless you keep them to yourself, favorites are personal, and a new thumbs-down keeps the music you dislike out of your radio, mixes and Autoplay. With everyone's music sorted, there's one question left: who is listening to what?
 
 ## “Counting Stars”
 
@@ -174,6 +174,7 @@ Here's a rundown of everything else in 2.11:
 **Other noteworthy changes**
 
 * **Smart Fades:** smoother blends on tricky transitions, and Smart Shuffle now lines up tracks by tempo and key (by <a href="https://github.com/marcelveldt" target="_blank" rel="noopener">@marcelveldt</a> and <a href="https://github.com/leonkdk" target="_blank" rel="noopener">@leonkdk</a>)
+* **Autoplay on by default:** the music keeps going when your queue ends, and Autoplay's picks wait in their own section below the tracks you queued (by <a href="https://github.com/marcelveldt" target="_blank" rel="noopener">@marcelveldt</a>)
 * **Playlist reordering:** rearrange playlists on Spotify, Tidal, Qobuz, Deezer, YouTube Music, Jellyfin and more (by <a href="https://github.com/pcc0x" target="_blank" rel="noopener">@pcc0x</a>, <a href="https://github.com/apophisnow" target="_blank" rel="noopener">@apophisnow</a>, <a href="https://github.com/OzGav" target="_blank" rel="noopener">@OzGav</a>, <a href="https://github.com/jdaberkow" target="_blank" rel="noopener">@jdaberkow</a>, <a href="https://github.com/MarvinSchenkel" target="_blank" rel="noopener">@MarvinSchenkel</a>, <a href="https://github.com/fmunkes" target="_blank" rel="noopener">@fmunkes</a> and <a href="https://github.com/tobernguyen" target="_blank" rel="noopener">@tobernguyen</a>)
 * **Playlist migration:** move a playlist from one music service to another (by <a href="https://github.com/marcelveldt" target="_blank" rel="noopener">@marcelveldt</a>)
 * **Smart playlists from folders:** point a smart playlist at a folder and it keeps up as you add music (by <a href="https://github.com/DerGary" target="_blank" rel="noopener">@DerGary</a>)
