@@ -9,7 +9,7 @@ sidebar:
 **语言：** [English](/music-providers/qqmusic/) | **中文**
 
 Music Assistant 已支持 <a href="https://y.qq.com/" target="_blank" rel="noopener noreferrer">QQ 音乐</a>。  
-由 <a href="https://github.com/xiasi0" target="_blank" rel="noopener noreferrer">xiasi0</a> 贡献与维护。
+由 <a href="https://github.com/duanyudan86" target="_blank" rel="noopener noreferrer">duanyudan86</a> 贡献与维护。
 
 QQ 音乐是中国大陆最常用的流媒体音乐平台之一，拥有较完整的中文与国际曲库、歌单与推荐能力。
 

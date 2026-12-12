@@ -9,7 +9,7 @@ sidebar:
 **语言：** [English](/music-providers/netease-cloud-music/) | **中文**
 
 Music Assistant 已支持 <a href="https://music.163.com/" target="_blank" rel="noopener noreferrer">网易云音乐</a>。  
-由 <a href="https://github.com/xiasi0" target="_blank" rel="noopener noreferrer">xiasi0</a> 贡献与维护。
+由 <a href="https://github.com/duanyudan86" target="_blank" rel="noopener noreferrer">duanyudan86</a> 贡献与维护。
 
 网易云音乐是中国大陆主要流媒体平台之一，提供中文曲库、推荐内容与歌词能力。
 
