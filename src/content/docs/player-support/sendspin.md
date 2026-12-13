@@ -6,7 +6,7 @@ title: "Sendspin"
 
 <a href="https://www.sendspin-audio.com/" target="_blank" rel="noopener noreferrer">Sendspin</a> is Music Assistant's own way of sending audio to a player. It keeps several devices playing in sync with each other, closely enough that the same track can play in more than one room without any echo between them.
 
-It is built into Music Assistant and switched on from the start, so there is nothing to install. The web player you use in your browser is a Sendspin player, and Sendspin speakers and apps appear on their own once they are on your network.
+It is built into Music Assistant and switched on from the start, so there is nothing to install. Your browser becomes a Sendspin player when you switch on its [web player](#the-web-player), and Sendspin speakers and apps appear on their own once they are on your network.
 
 AirPlay and Squeezelite players (including Squeezebox hardware) can be grouped with Sendspin speakers and play in sync. Cast speakers can join too, see [Sendspin on Cast devices](/player-support/google-cast/#sendspin-on-cast-devices). If a device supports more than one of these, it gets one Sendspin output, and Music Assistant uses Squeezelite first, then AirPlay, then Cast for it. To make it use a different one, switch off the one you don't want in that player's [output protocol settings](/settings/individual-player/#output-protocols). When it moves, the output keeps its settings, but each of these protocols keeps its own sync delay. When Cast takes it over, it is switched off until you turn it on in those settings, as Sendspin on Cast is experimental. It does not move while the speaker is powered off or out of reach.
 
@@ -255,6 +255,8 @@ Several client types can connect to Music Assistant via Sendspin:
 ## The Web Player
 
 The player built into the Music Assistant web interface is itself a Sendspin player. It plays wherever the web interface works, at home or through [Remote Access](/settings/remote-access/).
+
+The web player starts switched off, and you switch it on in each browser you want to listen in. Until you have chosen, the [player list](/ui/#player-list) shows a **Play on this device** card. **Enable** switches the web player on and selects it, and it is then listed as **This device**. **No thanks** keeps it off. Your choice is kept in that browser, and you can change it with **Enable built-in (Sendspin) Web Player** in [**Settings → Profile → This device**](/settings/profile/#web-player).
 
 Like any other Sendspin player, the web player has a **Static playback delay (ms)** setting on its [Output protocols](/settings/individual-player/#output-protocols) page. It starts at 0 and may need adjusting if the web player is heard out of step with your other speakers.
 

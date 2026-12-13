@@ -88,6 +88,8 @@ The contents of the ⋮ menu vary depending upon player and queue state. When a 
 
 [![image](/assets/screenshots/UI-speakers-menu.png)](/assets/screenshots/UI-speakers-menu.png)
 
+A **Play on this device** card at the top of the list offers to use the browser as a player, until you choose **Enable** or **No thanks**. See [The Web Player](/player-support/sendspin/#the-web-player).
+
 > [!NOTE]
 > The volume shown against a player group is the MAXIMUM of the volumes of the child players. When the group volume is changed then each player is changed by a proportionate amount such that all speakers reach 0 when the group slider hits 0 and 100 when it hits 100. The relative balance between speakers is preserved such that returning the group slider to the original value will revert each child player to their original volumes
 

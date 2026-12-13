@@ -103,7 +103,7 @@ These configurations may work, but they are not officially supported and can int
 
 **Browser.** If it is a frontend issue or related to logging in to a provider or source which requires redirection to another website then try a different browser. If you are trying on a mobile device then try on a laptop or PC. Firefox and Safari are known to have deficiencies.
 
-**Isolate the fault.** Narrow the fault down to a single player or music source. Play the same content on a different player, then play something from a different music source on the original player. If you only have one player then [Sendspin](/player-support/sendspin/), the built-in web player, is always available; if you only have one music source then try a radio station. Knowing that a player works with one source but not another, or that one player fails where the others are fine, tells you where the problem is not.
+**Isolate the fault.** Narrow the fault down to a single player or music source. Play the same content on a different player, then play something from a different music source on the original player. If you only have one player then the [built-in web player](/player-support/sendspin/#the-web-player) can be switched on in any browser; if you only have one music source then try a radio station. Knowing that a player works with one source but not another, or that one player fails where the others are fine, tells you where the problem is not.
 
 **Provider documentation.** Every [player provider](/player-support/) and [music source](/music-providers/) page has its own Known Issues section, and several add troubleshooting steps for that device or service. Check the page for whichever one you are using before going further. 
 
