@@ -194,8 +194,9 @@ How you name and arrange your folders decides how much Music Assistant can work 
 - Supported file formats are: `.aa`, `.aax`, `.m4b`, `.m4a`, `.mp3`, `.mp4`, `.flac`, `.ogg`, `.opus`
 - Audiobooks in their own folder are always supported and is the preferred option. For untagged files this is mandatory, and filenames must sort alphabetically in chapter order
 - A single file with embedded chapters (e.g. `.m4b`) works in any folder
-- Multiple books can share a single folder if each file has an album tag (used as the book title to group chapters) and a track number tag. Multi-disc books also need a disc number tag. The title tag is used as the chapter name if present
-- Authors and narrators are read from the file tags and become artists in Music Assistant, so the audiobooks view offers author and narrator tabs. Optional but recommended
+- Multiple books can share a single folder if each file has an album tag (used as the book title to group chapters) and a track number tag. The title tag is used as the chapter name if present
+- For a book split over several files, the track numbers must either run through the whole book, or start again on each disc with a disc number tag on every file. If track numbers start again without a disc number tag, each file numbered 1 becomes a separate book
+- Authors and narrators are read from the file tags and become artists in Music Assistant, so the audiobooks view offers author and narrator tabs. Optional but recommended. A book whose track numbers start again on each disc needs an author tag, otherwise each disc can appear as a separate book
 - The series tags map to a collection, which enables "collapse collections" in the audiobooks view
 - Cover art will be obtained from an embedded image, or an image file (`.jpg`, `.jpeg`, `.png`, `.gif`) in the folder
 - A `.txt` file in the folder will be used as the book description
@@ -204,6 +205,9 @@ How you name and arrange your folders decides how much Music Assistant can work 
 
 | Value | Read from | Notes |
 |:--|:--|:--|
+| Book title | `album` | Groups the files of a multi-file book. Falls back to the folder name  |
+| Chapter name | `title` | For a multi-file book, the name of each file's chapter |
+| Chapter order | track number, then disc number | Track numbers run through the book, or start again per disc with a disc number on every file |
 | Author | `writers`, `writer`, then `albumartist`, then `artist` | For untagged files the name taken from the filename is not used as an author |
 | Narrator | `narrators`, `narrator`, `narratedby`, then `composer` | Many audiobooks name the narrator in the composer field, hence the fallback |
 | Series | `series` | Title of the collection the book belongs to |
