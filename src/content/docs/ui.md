@@ -151,7 +151,7 @@ Every item menu, for tracks, albums, artists, playlists and other items, has a *
 
 The Discover view provides quick access to different media types and recommendations. Recommendation rows load independently, so content appears one row at a time as it becomes available. Each enabled music source can supply its own rows.
 
-Select the pencil icon in the top right to enter edit mode. From there, show or hide rows and drag them into your preferred order. Some specialized or slower-loading rows are hidden by default to keep Discover fast; enable them in edit mode if you want to use them. Select `Leave edit mode` to return to the normal view.
+Select the pencil icon in the top right to enter edit mode. From there, show or hide rows and drag them into your preferred order. Each music source shows at most a few of its rows by default, such as personal mixes and new releases. Its other rows, and some specialized or slower-loading rows, are hidden to keep Discover fast and uncluttered; enable them in edit mode if you want to use them. Select `Leave edit mode` to return to the normal view.
 
 [![image](/assets/screenshots/homescreen_edit.png)](/assets/screenshots/homescreen_edit.png)
 
