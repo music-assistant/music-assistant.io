@@ -75,8 +75,6 @@ Announcements can be sent directly from the MA UI using the menu item shown abov
 
 ![Preview image](/assets/screenshots/play_announcement.png)
 
-When Autoplay is on the mode will be automatically enabled when the last track of the queue is reached. The added tracks will be based on the settings set globally unless overridden in the player's playback settings.
-
 Each player has a number of playback options which affect various behaviours. The defaults for all players are set in the [playback settings](/settings/playback/), and each player can override them. To change them for one player, open **Playback**, either from **Settings → Players →** *the player* **→ Playback**, or from the ⋮ menu in the [Now Playing view](/ui/#now-playing-view) under **Settings → Playback settings**. The **Open the defaults** button at the top of the page goes to the defaults for all players.
 
 Each setting starts at `Global [default]`, which uses the default for all players:
@@ -99,11 +97,23 @@ Turning Autoplay and crossfade on or off is done from the player controls. These
 
 As mentioned shuffle is treated as a setting on the queue, and it stays how you left it. The one exception is media that has its own track order: album, audiobook, podcast, podcast episode and radio/audio source. Starting one of these with play or replace switches shuffle off, so the tracks play in order.
 
-With shuffle on, what you pick with **Play next (keep queue)** still plays right after the current track, in its own order, unless the request itself asks for shuffle, as a Home Assistant action can. **Add to the queue** mixes the new tracks into the rest of the queue behind those picks, and **Play now (keep queue)** shuffles only the tracks you picked, with the rest of the queue behind them.
+With shuffle on, what you pick with **Play next (keep queue)** still plays right after the current track, in its own order, unless the request itself asks for shuffle, as a Home Assistant action can. **Add to the queue** mixes the new tracks into the rest of the queue behind those picks and in front of the [Autoplay](#autoplay) tracks, and **Play now (keep queue)** shuffles only the tracks you picked, with the rest of the queue behind them.
+
+### Autoplay
+
+Autoplay keeps the music playing when the queue ends, by adding more tracks. It is on by default, see [**Enable Autoplay by default**](/settings/playback/#autoplay). The Autoplay button in the [Now Playing view](/ui/#now-playing-view) turns it on or off for that queue, and a queue you have not changed follows the default. The tracks it adds come from the **Autoplay source**, set globally unless overridden in the player's playback settings.
+
+The tracks Autoplay adds are marked as Autoplay tracks, and the tracks you add play before them:
+
+- **Play Next** and **Add to the queue** put your tracks in front of the Autoplay tracks
+- **Move to end** puts a track behind your own tracks, in front of the Autoplay tracks
+- Turning shuffle on keeps your own tracks in front
+
+Turning Autoplay off, or turning repeat on, removes the Autoplay tracks that are still to play. Autoplay can't be on while repeat is on.
 
 ### Endless Mix
 
-Endless Mix keeps the music playing by adding tracks similar to what you started from, using the similar tracks features of your streaming sources (Apple Music, Deezer, Spotify, Subsonic, Tidal, or YouTube Music). When this is selected Autoplay is enabled and can't be disabled, and shuffle is disabled and can't be enabled.
+Endless Mix keeps the music playing by adding tracks similar to what you started from, using the similar tracks features of your streaming sources (Apple Music, Deezer, Spotify, Subsonic, Tidal, or YouTube Music). The queue keeps filling itself, so the Autoplay button is hidden, shuffle stays on and repeat is not available.
 
 <details>
 <summary>How Endless Mix picks tracks</summary>
@@ -138,7 +148,7 @@ There are also two pseudo-playlists, the Infinite Mixes (one based on the whole 
 
 ### Sharing a playlist
 
-A playlist you create on Music Assistant itself, rather than on a music source, belongs to you, and at first only you can see it. This includes a [smart playlist](/plugins/smart_playlist/#sharing). To share it, open the playlist and select the share icon, or **Share playlist** in its ⋮ menu. You can share it with **Selected users**, **All users except guests** or **Everyone, including guests**. Turn on **Collaborative** to let them add and remove tracks too, or change the rules of a smart playlist. Administrators can also change who owns a playlist.
+A playlist you create on Music Assistant itself, rather than on a music source, belongs to you, and starts out shared with **All users except guests**, so the other users, Home Assistant automations and voice requests can play it. This includes a [smart playlist](/plugins/smart_playlist/#sharing). To change who can see it, open the playlist and select the share icon, or **Share playlist** in its ⋮ menu. You can keep it to yourself with **Only me**, or share it with **Selected users**, **All users except guests** or **Everyone, including guests**. Turn on **Collaborative** to let them add and remove tracks too, or change the rules of a smart playlist. Administrators can also change who owns a playlist.
 
 The page of a Music Assistant playlist shows who it belongs to and who it is shared with. A playlist that comes from a music source, such as one of your Spotify playlists, is visible to everyone who can use that source. **Add to Playlist** only offers the playlists you can edit.
 

@@ -30,7 +30,7 @@ Smart Shuffle enhances standard shuffle behavior by intelligently reducing repet
 
 ## Autoplay
 
-A setting is available to enable Autoplay by default on all queues. Each queue can still turn it on or off from the player controls, and Autoplay is always active when a dynamic playlist is playing. The **Autoplay source** setting has five options as follows:
+**Enable Autoplay by default** starts out on, so a queue keeps playing after its last track. Each queue can still turn it on or off from the player controls, and a queue that was not changed follows this setting. Autoplay can't be on while repeat is on. A dynamic playlist, such as an [Endless Mix](/usage/#endless-mix), keeps filling the queue by itself, so Autoplay plays no part there. See [Autoplay](/usage/#autoplay) for where its tracks go in the queue. The **Autoplay source** setting has five options as follows:
 - <b>Automatic — similar tracks, falling back to your library (default).</b> New tracks similar to what was recently played are requested from the music providers. If no provider is able to supply similar-track recommendations (for example, when only local files are used), an endless mix drawn from the library is used instead, so playback will not stop
 
 - <b>Similar to what you played.</b> Tracks that resemble the most recently played items in the queue are fetched from the connected music providers and appended to the queue. This mode relies on a provider that offers similar-track recommendations; if none is available, no tracks are added
