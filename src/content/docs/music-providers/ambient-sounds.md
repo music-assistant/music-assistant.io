@@ -5,7 +5,7 @@ title: "Ambient Sounds"
 
 # Ambient Sounds <img src="/assets/icons/waves-icon.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for Ambient Sounds. This component is contributed and maintained by the <a href="https://github.com/music-assistant" target="_blank" rel="noopener noreferrer">Music Assistant</a> core team.
+Music Assistant has support for Ambient Sounds.
 
 This source gives Music Assistant users a small catalog of ambient sound loops, white, pink and brown noise plus ocean waves, that are generated locally on the server. They can be played directly like any other item, or used as the source for the queue [audio overlay](#using-ambient-sounds-as-audio-overlay) feature to mix a bed of ambient sound underneath the music.
 

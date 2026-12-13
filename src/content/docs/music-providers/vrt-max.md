@@ -5,7 +5,7 @@ title: "VRT MAX"
 
 # VRT MAX <img src="/assets/icons/vrt_max-icon.svg" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for [VRT MAX](https://www.vrt.be/vrtmax/), the streaming platform of the Flemish public broadcaster (VRT). Contributed and maintained by [bollewolle](https://github.com/bollewolle)
+Music Assistant has support for [VRT MAX](https://www.vrt.be/vrtmax/), the streaming platform of the Flemish public broadcaster (VRT).
 
 With VRT MAX you can stream the VRT radio stations live (Radio 1, Radio 2, Klara, Studio Brussel, MNM, VRT NWS and the digital-only channels), listen back to past radio broadcasts, and play the official podcasts. Live radio is free and needs no account; on-demand playback, your favourites and resume-where-you-left-off require a free VRT account. Some on-demand content may only be available to listeners in Belgium.
 

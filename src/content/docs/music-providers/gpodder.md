@@ -5,7 +5,7 @@ description: "Sync podcast subscriptions and listening progress between Music As
 
 # gPodder <img src="/assets/icons/gpodder-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for <a href="https://gpodder.github.io" target="_blank" rel="noopener noreferrer">gPodder</a>. Contributed and maintained by <a href="https://github.com/fmunkes" target="_blank" rel="noopener noreferrer">Fabian Munkes</a>
+Music Assistant has support for <a href="https://gpodder.github.io" target="_blank" rel="noopener noreferrer">gPodder</a>.
 
 gPodder is a synchronisation service for podcast apps rather than a place to discover podcasts. It keeps a
 shared record of the podcasts you subscribe to and how far through each episode you are, so that several apps

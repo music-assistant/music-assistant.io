@@ -6,7 +6,7 @@ pluginGroup: scrobbling
 
 # LastFM Scrobbler <img src="/assets/icons/audioscrobbler-icon.svg" alt="Preview image" style="width: 126px; float: right;"  loading="lazy" />
 
-Music Assistant has the ability to <a href="https://www.collinsdictionary.com/dictionary/english/scrobble" target="_blank" rel="noopener noreferrer">scrobble</a> to <a href="https://www.last.fm/" target="_blank" rel="noopener noreferrer">LastFM</a> or <a href="https://libre.fm/" target="_blank" rel="noopener noreferrer">LibreFM</a>. Contributed and maintained by <a href="https://github.com/wjzijderveld" target="_blank" rel="noopener noreferrer">Willem-Jan Zijderveld</a>
+Music Assistant has the ability to <a href="https://www.collinsdictionary.com/dictionary/english/scrobble" target="_blank" rel="noopener noreferrer">scrobble</a> to <a href="https://www.last.fm/" target="_blank" rel="noopener noreferrer">LastFM</a> or <a href="https://libre.fm/" target="_blank" rel="noopener noreferrer">LibreFM</a>. Contributed by <a href="https://github.com/wjzijderveld" target="_blank" rel="noopener noreferrer">Willem-Jan Zijderveld</a>
 
 ## Features
 

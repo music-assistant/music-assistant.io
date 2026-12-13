@@ -4,7 +4,7 @@ title: "Subsonic"
 
 # Open Subsonic <img src="/assets/icons/subsonic_icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for music servers which work to the <a href="https://opensubsonic.netlify.app/" target="_blank" rel="noopener noreferrer">Open Subsonic API definition</a>. The implementation has been tested against Gonic and Navidrome but should work with any implementation. This component is contributed and maintained by <a href="https://github.com/khers" target="_blank" rel="noopener noreferrer">khers</a>
+Music Assistant has support for music servers which work to the <a href="https://opensubsonic.netlify.app/" target="_blank" rel="noopener noreferrer">Open Subsonic API definition</a>. The implementation has been tested against Gonic and Navidrome but should work with any implementation.
 
 Subsonic started life as a music server you install on your own hardware and point at your own music files, with an API that other apps use to browse and stream that collection. Open Subsonic is a newer, community-maintained version of that API, looked after by the people who write the servers and the apps that use them.
 

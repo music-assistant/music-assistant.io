@@ -4,7 +4,7 @@ title: "Apple Music"
 
 # Apple Music <img src="/assets/icons/apple-music.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for <a href="https://music.apple.com/" target="_blank" rel="noopener noreferrer">Apple Music</a>! Contributed and maintained by <a href="https://github.com/MarvinSchenkel" target="_blank" rel="noopener noreferrer">MarvinSchenkel</a>
+Music Assistant has support for <a href="https://music.apple.com/" target="_blank" rel="noopener noreferrer">Apple Music</a>!
 
 Apple Music is Apple's subscription streaming service, with a catalogue of around 100 million songs plus curated playlists and stations. It is the same library you get in the Music app on an iPhone, iPad or Mac.
 

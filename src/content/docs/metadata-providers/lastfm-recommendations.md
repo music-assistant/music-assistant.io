@@ -5,7 +5,7 @@ description: Features and Notes for the LastFM Metadata Provider
 
 # LastFM Metadata Provider <img src="/assets/icons/audioscrobbler-icon.svg" alt="Preview image" style="width: 126px; float: right;"  loading="lazy" />
 
-Music Assistant has the ability to generate recommendation rows based on data available from Last.fm. Contributed and maintained by <a href="https://github.com/OzGav" target="_blank" rel="noopener noreferrer">Gavin</a>
+Music Assistant has the ability to generate recommendation rows based on data available from Last.fm.
 
 > [!NOTE]
 > This provider requires streaming providers to also be installed so that the recommendations can be linked to a playable source

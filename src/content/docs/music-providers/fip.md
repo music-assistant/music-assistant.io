@@ -4,7 +4,7 @@ title: "FIP"
 
 # FIP <img src="/assets/icons/fip-icon.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for <a href="https://www.radiofrance.fr/fip" target="_blank" rel="noopener noreferrer">FIP</a> which allows easy addition of its radio stations to Music Assistant. Contributed and maintained by <a href="https://github.com/culmat" target="_blank" rel="noopener noreferrer">Matthias</a>
+Music Assistant has support for <a href="https://www.radiofrance.fr/fip" target="_blank" rel="noopener noreferrer">FIP</a> which allows easy addition of its radio stations to Music Assistant.
 
 FIP is the music station of Radio France, the French public broadcaster, known for its eclectic mix of jazz, rock, world, electronic and chanson without advertising. Alongside the main station it runs twelve webradios, each dedicated to one style, from FIP Jazz and FIP Groove to FIP Metal and FIP Sacré français !
 

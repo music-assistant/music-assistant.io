@@ -331,8 +331,8 @@ beyond the page itself:
 
 There are no tiles for these, and for a metadata or audio analysis provider nothing fails the
 build if you forget something. Copy whichever existing page is closest in kind to yours and
-follow its shape. Most open with a heading and icon, an attribution line, a short `## Features`
-list and a `## Configuration` section, but the detail varies from page to page and that is fine.
+follow its shape. Most open with a heading and icon, a short `## Features` list and a
+`## Configuration` section, but the detail varies from page to page and that is fine.
 The [House style](#house-style) and [Icons](#icons) notes below still apply.
 
 ### When none of the groups fit
@@ -363,7 +363,7 @@ Open the page like this, and look at an existing source page for the full shape:
 ```markdown
 # Example <img src="/assets/icons/example-icon.svg" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for [Example](https://example.com). Contributed and maintained by [you](https://github.com/you)
+Music Assistant has support for [Example](https://example.com).
 
 Example is a subscription streaming service from Sweden, with a catalogue of around a million
 tracks. A monthly fee covers unlimited listening.
@@ -372,6 +372,9 @@ Connecting your account puts your Example library inside Music Assistant, with t
 there to search.
 ```
 
+- Do not write who maintains it: the "Maintained by" line under the title comes from `codeowners`
+  in the provider's `manifest.json` in the server repository. It reads "Looking for a maintainer"
+  while the `stage` there is `unmaintained`.
 - **One short paragraph on what the service is**, for a reader who has never heard of it, then
   **one on what the Music Assistant source gets you**. Keep both to a few sentences.
 - Do not restate the Features table in prose. The table already says what is supported.

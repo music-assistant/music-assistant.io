@@ -4,7 +4,7 @@ title: "Telmore Musik"
 
 # Telmore Musik Music <img src="/assets/icons/telmore.svg" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for [Telmore Musik](https://musik.telmore.dk). Contributed and maintained by [math625f](https://github.com/math625f)
+Music Assistant has support for [Telmore Musik](https://musik.telmore.dk).
 
 Telmore Musik is a streaming service from Telmore, the Danish telecoms company, included with some of its mobile and broadband subscriptions. It carries the usual international catalogue with a good deal of Danish music alongside it.
 

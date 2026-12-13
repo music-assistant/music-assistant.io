@@ -4,7 +4,7 @@ title: "BookOrbit"
 
 # BookOrbit <img src="/assets/icons/bookorbit-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for <a href="https://github.com/bookorbit/bookorbit" target="_blank" rel="noopener noreferrer">BookOrbit</a>. Contributed and maintained by <a href="https://github.com/justinwoodland" target="_blank" rel="noopener noreferrer">justinwoodland</a>
+Music Assistant has support for <a href="https://github.com/bookorbit/bookorbit" target="_blank" rel="noopener noreferrer">BookOrbit</a>.
 
 BookOrbit is a free, self-hosted server for your own audiobooks. You run it on your own hardware, it organises the library and remembers where you are in each book, and you can listen from its own apps.
 

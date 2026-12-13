@@ -6,7 +6,7 @@ pluginGroup: scrobbling
 
 # NetEase Cloud Music Scrobbler <img src="/assets/icons/netease-cloud-music-icon.png" alt="NetEase Cloud Music icon" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has the ability to check in the tracks you fully play through the [NetEase Cloud Music source](/music-providers/netease-cloud-music/) back to your NetEase account. Contributed and maintained by <a href="https://github.com/Kiranwin" target="_blank" rel="noopener noreferrer">Kiranwin</a>.
+Music Assistant has the ability to check in the tracks you fully play through the [NetEase Cloud Music source](/music-providers/netease-cloud-music/) back to your NetEase account.
 
 ## Features
 

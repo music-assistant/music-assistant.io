@@ -5,7 +5,7 @@ title: "iHeartRadio"
 
 # iHeartRadio <img src="/assets/icons/iheartradio-icon.svg" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for <a href="https://www.iheart.com/" target="_blank" rel="noopener noreferrer">iHeartRadio</a>. This component is contributed and maintained by [Gavin](https://github.com/ozgav)
+Music Assistant has support for <a href="https://www.iheart.com/" target="_blank" rel="noopener noreferrer">iHeartRadio</a>.
 
 iHeartRadio is a free radio and podcast service with thousands of live stations, a large podcast catalogue, and personalised stations built around an artist. It is available in Australia, Canada, Mexico, New Zealand and the United States.
 

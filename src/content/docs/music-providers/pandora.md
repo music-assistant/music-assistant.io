@@ -5,7 +5,7 @@ title: "Pandora"
 
 # Pandora <img src="/assets/icons/pandora.png" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for personal radio stations from [Pandora](https://www.pandora.com/). This component is contributed and maintained by [Gavin](https://github.com/ozgav)
+Music Assistant has support for personal radio stations from [Pandora](https://www.pandora.com/). This component is contributed by [Gavin](https://github.com/ozgav)
 
 Pandora provides personalized radio stations that play an endless stream of songs based on the user's musical preferences.
 

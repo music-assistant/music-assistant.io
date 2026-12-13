@@ -4,7 +4,7 @@ title: "ABC Radio Network"
 
 # ABC Radio Network <img src="/assets/icons/abc-radio-icon.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for the <a href="https://www.abc.net.au/listen" target="_blank" rel="noopener noreferrer">ABC Radio Network</a> which allows easy addition of their radio stations to Music Assistant. Contributed and maintained by <a href="https://github.com/ozgav" target="_blank" rel="noopener noreferrer">Gavin</a>
+Music Assistant has support for the <a href="https://www.abc.net.au/listen" target="_blank" rel="noopener noreferrer">ABC Radio Network</a> which allows easy addition of their radio stations to Music Assistant.
 
 The ABC is Australia's public broadcaster, funded by the government and free of advertising. Alongside its news and talk networks it runs a set of music stations, from triple j for new and Australian music through to ABC Classic, ABC Jazz, ABC Country and a channel just for young children - Kids Listen.
 
