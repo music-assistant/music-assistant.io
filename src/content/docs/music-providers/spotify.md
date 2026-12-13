@@ -24,6 +24,9 @@ Spotify audio can be played through two different engines. You choose one while 
 
 **librespot (deprecated)** — a community-built, reverse-engineered engine that Spotify is phasing out. The setup is a bit easier and it starts playing quicker, but it only works for accounts that already used it in the past year, and Spotify can refuse it at any time.
 
+> [!WARNING]
+> librespot will be removed in Music Assistant 2.12. If your Spotify source still uses it, re-run the setup and choose Spotify Soloist.
+
 ### Which one should I pick?
 
 |  | Spotify Soloist | librespot |
