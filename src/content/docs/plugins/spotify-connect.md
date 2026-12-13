@@ -19,6 +19,9 @@ The plugin can run on two different playback engines. You choose one while addin
 
 **go-librespot (deprecated)** — a community-built, reverse-engineered engine that Spotify is phasing out. No API key or download is needed, but it only works for Premium accounts that already used it in the past year, and Spotify can refuse it at any time.
 
+> [!WARNING]
+> go-librespot will be removed in Music Assistant 2.12. If your Spotify Connect plugin still uses it, re-run the setup and choose Spotify Soloist.
+
 ## Features
 
 - Any MA player can be exposed as a Spotify Connect device, including groups
