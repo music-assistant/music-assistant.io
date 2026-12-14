@@ -57,7 +57,7 @@ Select an entry to see its details: what it does, who created and maintains it, 
 - <b>Get help.</b> Where to ask questions and report problems: the maintainers' own page when they have one, otherwise the issue tracker of Music Assistant, or for something from the community catalog the issue tracker of its repository on GitHub
 - <b>Request a change.</b> Asks the Music Assistant team for a change in the feature requests. Only on what the team looks after: a change to something from the community catalog is for its maintainers
 
-Something from the community catalog also shows its version, which links to its release on GitHub when it is the newest on offer.
+Community entries also show their version number. If it's the latest version, it links to its release on GitHub.
 
 Missing something altogether? **Request it** at the bottom of the page opens the feature requests as well.
 
@@ -97,7 +97,7 @@ It names its maintainers, says that it runs as part of your server, and links to
 
 ![The Installed view with two updates waiting](/assets/screenshots/marketplace/installed.png)
 
-Your server looks for new versions once a day and every time it starts. **Check for changes** in the ⋮ menu looks right away. A new version shows as **Version … is available.** in the **Community catalog** section of the Installed view, and on the details of the entry. **What's new** under it, in both places, shows what changed in that version, as its maintainer wrote it, with a link to the full release on GitHub. **Update** installs it, also while music is playing: the entry, and what depends on it, stops and starts again, so music that plays through it stops. When more than one update waits, **Update all** installs them at once.
+Your server checks for new versions when it starts and once a day after that. To check immediately, choose **Check for changes** from the ⋮ menu. When a new version is out, **Version … is available.** appears in the Community catalog section of the Installed view and on the entry's details page. Below it, **What's new** shows the maintainer's release notes and links to the full release on GitHub. Select **Update** to install it. You can update while music is playing, but the entry and anything that depends on it will restart, so music playing through it will stop. If several updates are waiting, **Update all** installs them in one go.
 
 ![The menu of the Marketplace page](/assets/screenshots/marketplace/community-menu.png)
 
