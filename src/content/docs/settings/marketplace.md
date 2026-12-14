@@ -95,7 +95,7 @@ It names its maintainers, says that it runs as part of your server, and links to
 
 ![The Installed view with two updates waiting](/assets/screenshots/marketplace/installed.png)
 
-Your server looks for new versions once a day and every time it starts. **Check for changes** in the ⋮ menu looks right away. A new version shows as **Version … is available.** in the **Community catalog** section of the Installed view, and on the details of the entry. **Update** installs it, also while music is playing: the entry, and what depends on it, stops and starts again, so music that plays through it stops. When more than one update waits, **Update all** installs them at once.
+Your server looks for new versions once a day and every time it starts. **Check for changes** in the ⋮ menu looks right away. A new version shows as **Version … is available.** in the **Community catalog** section of the Installed view, and on the details of the entry. **What's new** under it in the Installed view shows what changed in that version, as its maintainer wrote it, with a link to the full release on GitHub. **Update** installs it, also while music is playing: the entry, and what depends on it, stops and starts again, so music that plays through it stops. When more than one update waits, **Update all** installs them at once.
 
 ![The menu of the Marketplace page](/assets/screenshots/marketplace/community-menu.png)
 
