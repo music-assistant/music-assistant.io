@@ -4,8 +4,10 @@
  * the sticky header on marketing pages (marketing/Header.astro) and inside the
  * fixed Starlight header on docs pages (PageFrame.astro), so it stays in view.
  *
- * It uses the logo blue in both themes, so its colours are set here rather
- * than read from either site's theme tokens.
+ * Its design is shared with home-assistant.io and esphome.io: Home Assistant
+ * Yellow with HA Black text, a warning icon and a pill-shaped call to action.
+ * It looks the same in both themes, so its colours are set here rather than
+ * read from either site's theme tokens.
  */
 import { siteBanner } from "../data/site-banner";
 ---
@@ -15,37 +17,76 @@ import { siteBanner } from "../data/site-banner";
     <a class="site-banner" href={siteBanner.href}>
       <svg
         class="icon"
-        width="16"
-        height="16"
+        width="18"
+        height="18"
         viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2.25"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        fill="currentColor"
         aria-hidden="true"
         focusable="false"
       >
-        <path d="M12 3 2 21h20L12 3Z" />
-        <path d="M12 10v4" />
-        <path d="M12 17.5h.01" />
+        <path d="M12 2.5c.7 0 1.3.4 1.7 1l8.6 15c.8 1.3-.2 3-1.7 3H3.4c-1.5 0-2.5-1.7-1.7-3l8.6-15c.4-.6 1-1 1.7-1Zm0 6a1 1 0 0 0-1 1v4.5a1 1 0 1 0 2 0V9.5a1 1 0 0 0-1-1Zm0 8.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z" />
       </svg>
-      <strong class="title">{siteBanner.title}</strong>
-      <span class="message">{siteBanner.message}</span>
+      <span class="message">
+        <strong>{siteBanner.title}:</strong>
+        {` ${siteBanner.message}`}
+      </span>
       <span class="more">
-        More info<span aria-hidden="true"> →</span>
+        More info
+        <svg
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path d="M5 12h14" />
+          <path d="m13 6 6 6-6 6" />
+        </svg>
       </span>
     </a>
   )
 }
 
+{
+  siteBanner && (
+    <script is:inline>
+      (() => {
+        // On narrow screens the message wraps, so the bar's height depends on
+        // its text. Keep --site-banner-height in step with it so the headers
+        // and page content make the right amount of room.
+        const banner = document.querySelector(".site-banner");
+        if (!banner || !("ResizeObserver" in window)) return;
+        new ResizeObserver(() => {
+          document.documentElement.style.setProperty(
+            "--site-banner-height",
+            `${banner.getBoundingClientRect().height}px`,
+          );
+        }).observe(banner);
+      })();
+    </script>
+  )
+}
+
 <style is:global>
-  /* Pages read this to make room for the bar. It is 0 when there is no bar. */
+  /*
+   * Pages read this to make room for the bar. It is 0 when there is no bar.
+   * The heights are fallbacks for before the script above has measured it.
+   */
   :root {
     --site-banner-height: 0rem;
   }
   :root:has(.site-banner) {
-    --site-banner-height: 2.5rem;
+    --site-banner-height: 2.75rem;
+  }
+  @media (max-width: 37.5rem) {
+    :root:has(.site-banner) {
+      --site-banner-height: 4.75rem;
+    }
   }
 </style>
 
@@ -54,50 +95,74 @@ import { siteBanner } from "../data/site-banner";
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 0.5rem;
-    height: var(--site-banner-height);
-    padding-inline: 1rem;
-    overflow: hidden;
-    color: #0b0c0d;
-    background: #18bcf2;
-    font-size: 0.875rem;
-    line-height: 1.25;
-    white-space: nowrap;
+    gap: 10px;
+    min-height: 44px;
+    padding: 8px 20px;
+    color: #1d2126;
+    background: #ffd502;
+    font-size: 14px;
+    line-height: 1.3;
     text-decoration: none;
   }
   .site-banner:hover,
   .site-banner:visited {
-    color: #0b0c0d;
+    color: #1d2126;
   }
   .site-banner:focus-visible {
-    outline: 2px solid #0b0c0d;
+    outline: 2px solid #1d2126;
     outline-offset: -4px;
   }
   .icon {
+    display: block;
     flex: none;
-  }
-  .title {
-    font-weight: 700;
   }
   .message {
-    min-width: 0;
     overflow: hidden;
     text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .message strong {
+    font-weight: 700;
   }
   .more {
+    display: inline-flex;
     flex: none;
+    align-items: center;
+    gap: 6px;
+    /* The arrow icon has a little space built in, so the right padding is
+       smaller to make both sides look equal. */
+    padding: 4px 10px 4px 12px;
+    border-radius: 999px;
+    background: #1d2126;
+    color: #ffd502;
+    font-size: 13px;
     font-weight: 600;
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 0.2em;
+    transition: background-color 0.15s;
+  }
+  .more svg {
+    display: block;
   }
   .site-banner:hover .more {
-    text-decoration-thickness: 2px;
+    background: #454b55;
   }
 
-  @media (max-width: 40rem) {
+  /*
+   * On narrow screens, show the full message, left-aligned, over as many lines
+   * as it needs. The icon lines up with the first line of text and the button
+   * stays centered.
+   */
+  @media (max-width: 37.5rem) {
+    .site-banner {
+      align-items: flex-start;
+      padding: 10px 16px;
+    }
     .message {
-      display: none;
+      flex: 1;
+      text-align: start;
+      white-space: normal;
+    }
+    .more {
+      align-self: center;
     }
   }
 </style>
