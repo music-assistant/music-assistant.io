@@ -8,7 +8,7 @@
 export interface SiteBanner {
   /** Short bold lead, always shown. */
   title: string;
-  /** Extra detail, hidden on narrow screens so the bar stays on one line. */
+  /** Extra detail after the title. Wraps onto more lines on narrow screens. */
   message: string;
   /** Usually the blog post with the details. */
   href: string;
