@@ -61,6 +61,19 @@ The [Audio Pipeline](/audiopipeline/) selectable label shows, via a colored icon
 
 The overflow menu holds a number of useful options. Of note, for podcasts and audiobooks, there is a `Change playback speed` option which when selected will open a dialog with five preset speeds and a slider. The slider ranges from 0.5x to 2.0x and a preset is available for a boosted speed of 3.0x.
 
+When nothing plays on the selected player, the bar shows the player's name with **Nothing playing**.
+
+### Moving or joining music
+
+Every player has its own music, so selecting another player moves nothing: what plays on the other players keeps playing. When you select a player that is idle while another player is playing, a thin line above the player bar says what plays where. On a phone the line sits at the top of the mini player.
+
+[![image](/assets/screenshots/UI-player-bar-move-or-join.png)](/assets/screenshots/UI-player-bar-move-or-join.png)
+
+- **Move here** moves the music to the selected player. It takes over the queue, your place in it and the shuffle and repeat settings, and the other player stops.
+- **Join** has the selected player play along with the other one, the same as [grouping](#grouping-players) the two. It is offered when the two players can be grouped.
+
+The line is about the player you controlled before, or about the only player that is playing. The ✕ turns the offer off, in the player list as well. **Offer to move or join music** in the Display options of the [Player List](#player-list) turns it back on.
+
 ## Now Playing View
 [![image](/assets/screenshots/now-playing-view.png)](/assets/screenshots/now-playing-view.png)
 
@@ -90,10 +103,16 @@ The contents of the ⋮ menu vary depending upon player and queue state. When a 
 
 A **Play on this device** card at the top of the list offers to use the browser as a player, until you choose **Enable** or **No thanks**. See [The Web Player](/player-support/sendspin/#the-web-player).
 
+The ⋮ menu at the top of the list holds the **Display options**. **Show active players first** is on to start with, and gives the list the headings **Active** and **Idle** when it has players of both kinds.
+
+While the selected player has music, every idle player shows an arrow, **Move playback here**. It moves the music to that player and selects it, so there is no need to select the player first and choose **Move here** in the [player bar](#moving-or-joining-music). **Offer to move or join music** in the Display options turns both the arrow and the line above the player bar off or on.
+
+[![image](/assets/screenshots/UI-player-list-move-here.png)](/assets/screenshots/UI-player-list-move-here.png)
+
 > [!NOTE]
 > The volume shown against a player group is the MAXIMUM of the volumes of the child players. When the group volume is changed then each player is changed by a proportionate amount such that all speakers reach 0 when the group slider hits 0 and 100 when it hits 100. The relative balance between speakers is preserved such that returning the group slider to the original value will revert each child player to their original volumes
 
-When a [player group](/faq/groups/) is powered on the members of that group will disappear from the player list and individual playback to those players will not be possible. In order to playback to an individual player, then either power off the group or remove the player from the group.
+When a [player group](/faq/groups/) is powered on the members of that group will disappear from the player list and individual playback to those players will not be possible. In order to playback to an individual player, then either power off the group or remove the player from the group. With **Show grouped players** on in the Display options, grouped players stay in the list, marked **Grouped with** and the name of the player or group they play along with.
 
 > [!NOTE]
 > The icon shown against each player (a <a href="https://pictogrammers.com/library/mdi/" target="_blank" rel="noopener noreferrer">Material Design Icon</a>) can be changed in the player settings.
