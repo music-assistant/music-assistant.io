@@ -25,7 +25,7 @@ It reaches the lights in one of two ways. Through a Hue bridge, where each enter
 
 ## Configuration
 
-- The lights can only follow a [Sendspin](/player-support/sendspin/) player, so you need at least one of those. Sendspin is built into Music Assistant, and the web player in your browser is one
+- The lights can only follow a [Sendspin](/player-support/sendspin/) player, so you need at least one of those. Sendspin is built into Music Assistant, and the [web player](/player-support/sendspin/#the-web-player) in your browser is one once you switch it on
 - In Music Assistant, go to **Settings → Plugins → Add a plugin** and select **Hue Lights Sync**
 - Choose where your Hue lights are connected: **Hue Bridge**, or **ZHA via Ziggurat (experimental)**, then follow the steps for that choice below
 - Join a Hue light player to any active Sendspin player or group and the lights will start reacting to the music

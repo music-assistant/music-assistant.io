@@ -25,7 +25,7 @@ Music Assistant talks to the lights directly over your local network, so no LIFX
 
 ## Configuration
 
-- The lights can only follow a [Sendspin](/player-support/sendspin/) player, so you need at least one of those. Sendspin is built into Music Assistant, and the web player in your browser is one
+- The lights can only follow a [Sendspin](/player-support/sendspin/) player, so you need at least one of those. Sendspin is built into Music Assistant, and the [web player](/player-support/sendspin/#the-web-player) in your browser is one once you switch it on
 - Make sure the lights are powered and on the same network as Music Assistant. They can be switched off in the LIFX app
 - In Music Assistant, go to **Settings → Plugins → Add a plugin** and select **LIFX Lights Sync**
 - Music Assistant searches the network for LIFX lights. If some are not found, enter your network's broadcast address (for example `192.168.1.255`) or the lights' IP addresses and search again

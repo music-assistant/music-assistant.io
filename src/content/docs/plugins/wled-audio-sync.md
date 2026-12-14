@@ -15,7 +15,7 @@ Each sync zone you add shows up in Music Assistant as a light player, which you 
 
 ## Requirements
 
-- At least one [Sendspin](/player-support/sendspin/) player. Sendspin is built into Music Assistant, and the web player in your browser is one
+- At least one [Sendspin](/player-support/sendspin/) player. Sendspin is built into Music Assistant, and the [web player](/player-support/sendspin/#the-web-player) in your browser is one once you switch it on
 - WLED devices with audio sync receive support, which is included in the standard builds. This works on ESP8266 as well as ESP32, because the device only receives the audio information from Music Assistant and does not need to process audio itself
 
 ## Configuration

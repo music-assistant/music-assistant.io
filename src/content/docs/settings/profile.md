@@ -50,7 +50,7 @@ Settings that only apply on this device. They are kept in the browser, so anothe
 
 ### Web Player
 
-- <b>Enable built-in (Sendspin) Web Player.</b> Allows playback to THIS DEVICE using [Sendspin](/player-support/sendspin/), MA's built-in web player. Not shown in the desktop companion app
+- <b>Enable built-in (Sendspin) Web Player.</b> Allows playback to THIS DEVICE using [Sendspin](/player-support/sendspin/), MA's built-in web player. Off by default, and **Enable** on the **Play on this device** card in the [player list](/ui/#player-list) switches it on too. Not shown in the desktop companion app
 
 ## Security
 
