@@ -5,6 +5,8 @@ import starlightBlog from "starlight-blog";
 import mdx from "@astrojs/mdx";
 import { remarkAlert } from "remark-github-blockquote-alert";
 import { authors } from "./src/authors.mjs";
+import { rehypeProviderMaintainers } from "./src/utils/rehype-provider-maintainers.mjs";
+import maintainers from "./src/data/provider-maintainers.json" with { type: "json" };
 
 const isProduction =
   process.env.CONTEXT === "production" || !process.env.CONTEXT;
@@ -17,6 +19,10 @@ export default defineConfig({
   },
   markdown: {
     remarkPlugins: [remarkAlert],
+    // Passed as an option rather than imported by the plugin, so that it is
+    // part of the config Astro hashes: a change to the list then clears the
+    // cache of rendered pages instead of leaving the old lines in place.
+    rehypePlugins: [[rehypeProviderMaintainers, { maintainers }]],
   },
   integrations: [
     starlight({

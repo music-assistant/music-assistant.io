@@ -4,7 +4,7 @@ title: "CBC Listen"
 
 # CBC Listen <img src="/assets/icons/cbc-listen-icon.svg" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for <a href="https://www.cbc.ca/listen" target="_blank" rel="noopener noreferrer">CBC Listen</a>, the audio service of Canada's public broadcaster CBC. Contributed and maintained by <a href="https://github.com/iwismer" target="_blank" rel="noopener noreferrer">Isaac Wismer</a>
+Music Assistant has support for <a href="https://www.cbc.ca/listen" target="_blank" rel="noopener noreferrer">CBC Listen</a>, the audio service of Canada's public broadcaster CBC.
 
 CBC is Canada's national public broadcaster, and CBC Listen gathers its English-language audio in one place: live regional streams for CBC Radio One and CBC Music, original CBC Podcasts, and on-demand episodes from CBC radio shows. Listening is free and needs no account.
 

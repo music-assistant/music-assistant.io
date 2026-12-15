@@ -4,7 +4,7 @@ title: "SoundCloud"
 
 # SoundCloud <img src="/assets/icons/soundcloud-icon.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for Soundcloud. Contributed by <a href="https://github.com/gieljnssns" target="_blank" rel="noopener noreferrer">gieljnssns</a>. Maintained by <a href="https://github.com/robsonke" target="_blank" rel="noopener noreferrer">robsonke</a>
+Music Assistant has support for Soundcloud. Contributed by <a href="https://github.com/gieljnssns" target="_blank" rel="noopener noreferrer">gieljnssns</a>.
 
 SoundCloud is a site where anyone can upload and share audio, so a great deal of what is on it comes straight from the artist. It is where DJ mixes, remixes, demos and music that has not been released anywhere else tend to turn up.
 

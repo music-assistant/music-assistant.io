@@ -8,8 +8,6 @@ pluginGroup: shared
 
 Share Links lets you send someone a track, album or artist without requiring them to use the same music service as you. They can open the shared item through their own Music Assistant instance, or follow one of its public music-service links.
 
-Contributed and maintained by <a href="https://github.com/dmoo500" target="_blank" rel="noopener noreferrer">dmoo500</a>.
-
 > [!NOTE]
 > This plugin is in beta. Playlist sharing and playlist import are not supported.
 

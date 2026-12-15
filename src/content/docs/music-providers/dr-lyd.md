@@ -4,7 +4,7 @@ title: "DR LYD"
 
 # DR LYD <img src="/assets/icons/dr-lyd-icon.svg" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for <a href="https://www.dr.dk/lyd" target="_blank" rel="noopener noreferrer">DR LYD</a>, the audio service of the Danish public broadcaster DR. Contributed and maintained by <a href="https://github.com/mikkelke" target="_blank" rel="noopener noreferrer">Mikkel Eskildsen</a>
+Music Assistant has support for <a href="https://www.dr.dk/lyd" target="_blank" rel="noopener noreferrer">DR LYD</a>, the audio service of the Danish public broadcaster DR.
 
 DR is Denmark's public broadcaster, and DR LYD is where it gathers its audio: the live radio channels, such as DR P1, DR P3, DR P6 Beat and DR P8 Jazz, and hundreds of podcasts. Most of it is in Danish. Listening is free and needs no account.
 

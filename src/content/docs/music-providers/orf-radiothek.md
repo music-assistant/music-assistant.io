@@ -5,7 +5,7 @@ title: "ORF Radiothek"
 
 # ORF Radiothek <img src="/assets/icons/orf_radiothek-icon.svg" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for [ORF Radiothek](https://sound.orf.at) which allows easy addition of their radio stations to Music Assistant. Contributed and maintained by [DButter](https://github.com/)
+Music Assistant has support for [ORF Radiothek](https://sound.orf.at) which allows easy addition of their radio stations to Music Assistant.
 
 ORF is Austria's public broadcaster and the Radiothek is its audio platform. It carries the national and regional ORF stations live, along with programmes to catch up on after broadcast and official podcasts. Listening is free and no ORF account is involved, though some content may only be available to listeners in Austria.
 

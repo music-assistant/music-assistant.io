@@ -4,7 +4,7 @@ title: "Yoto"
 
 # Yoto <img src="/assets/icons/yoto-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for streaming from <a href="https://yotoplay.com/" target="_blank" rel="noopener noreferrer">Yoto</a>. Contributed and maintained by <a href="https://github.com/pantsman0" target="_blank" rel="noopener noreferrer">Pantsman0</a>
+Music Assistant has support for streaming from <a href="https://yotoplay.com/" target="_blank" rel="noopener noreferrer">Yoto</a>.
 
 Yoto is a smart audio player for kids. It uses physical cards that slot into the player to play audiobooks, music, podcasts, radio, and more! These cards can be downloaded or streamed to the player from the Yoto cloud service, and now to Music Assistant too.
 

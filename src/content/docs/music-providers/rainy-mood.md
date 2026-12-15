@@ -5,7 +5,7 @@ title: "Rainy Mood"
 
 # Rainy Mood <img src="/assets/icons/rainy-mood-icon.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for Rainy Mood. This component is contributed and maintained by <a href="https://github.com/jlpouffier" target="_blank" rel="noopener noreferrer">jlpouffier</a>.
+Music Assistant has support for Rainy Mood.
 
 This source offers the rain ambience from <a href="https://rainymood.com" target="_blank" rel="noopener noreferrer">rainymood.com</a> as a sound effect. It can be played directly like any other item, or used as the source for the queue [audio overlay](#using-rainy-mood-as-audio-overlay) feature to mix the sound of rain underneath the music.
 

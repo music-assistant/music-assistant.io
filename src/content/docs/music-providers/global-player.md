@@ -4,7 +4,7 @@ title: "Global Player"
 
 # Global Player <img src="/assets/icons/global-player-icon.svg" alt="Global Player logo" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for <a href="https://www.globalplayer.com" target="_blank" rel="noopener noreferrer">Global Player</a>, bringing UK radio stations from Global Media into Music Assistant. Contributed and maintained by <a href="https://github.com/scarrington76" target="_blank" rel="noopener noreferrer">scarrington76</a>
+Music Assistant has support for <a href="https://www.globalplayer.com" target="_blank" rel="noopener noreferrer">Global Player</a>, bringing UK radio stations from Global Media into Music Assistant.
 
 Global is one of the UK's premier commercial radio broadcasters. Its platform, Global Player, offers live streams of well-known national and regional radio stations across music, news, and entertainment, including Capital, Heart, Classic FM, Smooth, Radio X, LBC, and Gold, along with their regional variations and brand spin-offs.
 

@@ -6,7 +6,7 @@ pluginGroup: incoming
 
 # Yandex Music Connect (Ynison)
 
-This plugin makes your Music Assistant players show up inside the official [Yandex Music](https://music.yandex.ru) app, in the same list you would pick a speaker from. Choose one there and the music plays on it, the way Spotify Connect works. Contributed and maintained by [TrudenBoy](https://github.com/TrudenBoy).
+This plugin makes your Music Assistant players show up inside the official [Yandex Music](https://music.yandex.ru) app, in the same list you would pick a speaker from. Choose one there and the music plays on it, the way Spotify Connect works.
 
 Set up the [Yandex Music](/music-providers/yandex-music/) source first. This plugin only handles the player side of things — the music itself comes from that source, and so does the sound quality.
 

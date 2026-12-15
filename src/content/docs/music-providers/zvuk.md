@@ -4,7 +4,7 @@ title: "Zvuk Music"
 
 # Zvuk Music <img src="/assets/icons/zvuk-icon.svg" alt="Preview image" style="width: 50px; float: right;" loading="lazy" />
 
-Music Assistant has support for [Zvuk Music](https://zvuk.com). Contributed and maintained by [TrudenBoy](https://github.com/TrudenBoy).
+Music Assistant has support for [Zvuk Music](https://zvuk.com).
 
 Zvuk is a Russian music streaming service with a large Russian language catalogue alongside international releases, and lossless audio for subscribers.
 

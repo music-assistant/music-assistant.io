@@ -4,7 +4,7 @@ title: "Podcast Index"
 
 # Podcast Index <img src="/assets/icons/podcast-index-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for streaming podcasts from the <a href="https://podcastindex.org/" target="_blank" rel="noopener noreferrer">Podcast Index</a>. Contributed and maintained by <a href="https://github.com/ozgav" target="_blank" rel="noopener noreferrer">Gavin</a>
+Music Assistant has support for streaming podcasts from the <a href="https://podcastindex.org/" target="_blank" rel="noopener noreferrer">Podcast Index</a>.
 
 The Podcast Index is a free and open directory of podcast feeds, run as a non-profit and paid for by donations. Anyone can add a feed and anyone can search it, with no company in the middle deciding what gets listed.
 

@@ -5,7 +5,7 @@ title: "Internet Archive"
 
 # Internet Archive <img src="/assets/icons/internet-archive-logo.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for the Internet Archive. This component is contributed and maintained by <a href="https://github.com/ozgav" target="_blank" rel="noopener noreferrer">Gavin</a>
+Music Assistant has support for the Internet Archive.
 
 The Internet Archive is a non-profit digital library. It has been preserving web pages, books, film and audio since 1996 and makes all of it free to the public, with no account needed.
 

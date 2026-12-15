@@ -4,7 +4,7 @@ title: "Sunshine Live"
 
 # Sunshine Live <img src="/assets/icons/sunshine-live-icon.png" alt="Sunshine Live logo" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for <a href="https://www.sunshine-live.de" target="_blank" rel="noopener noreferrer">Sunshine Live</a>. Contributed and maintained by <a href="https://github.com/jordiboehme" target="_blank" rel="noopener noreferrer">jordiboehme</a>
+Music Assistant has support for <a href="https://www.sunshine-live.de" target="_blank" rel="noopener noreferrer">Sunshine Live</a>.
 
 Sunshine Live is a German radio station for electronic music, from Mannheim. Next to its main program it has channels for single styles and decades, like Techno, Trance, House and the 90s, and for festivals like Mayday and Nature One.
 

@@ -5,7 +5,7 @@ description: "Bring the podcasts you follow in Overcast, and how far through eac
 
 # Overcast <img src="/assets/icons/overcast-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for <a href="https://overcast.fm" target="_blank" rel="noopener noreferrer">Overcast</a>. Contributed and maintained by <a href="https://github.com/OzGav" target="_blank" rel="noopener noreferrer">OzGav</a>
+Music Assistant has support for <a href="https://overcast.fm" target="_blank" rel="noopener noreferrer">Overcast</a>. Contributed by <a href="https://github.com/OzGav" target="_blank" rel="noopener noreferrer">OzGav</a>
 
 Overcast is a podcast player for iPhone, iPad and the web. It keeps the list of podcasts you follow and
 remembers how far through each episode you are, so you can put an episode down on one device and pick it up

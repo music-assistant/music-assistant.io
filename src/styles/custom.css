@@ -112,6 +112,17 @@ main > .content-panel:has(.overview-anchor) + .content-panel {
   }
 }
 
+/* The "Maintained by" line under a provider page title, see
+   utils/rehype-provider-maintainers.mjs */
+.sl-markdown-content .provider-maintainers {
+  font-size: var(--sl-text-sm);
+  color: var(--sl-color-gray-3);
+}
+
+.sl-markdown-content .provider-maintainers a {
+  color: inherit;
+}
+
 /* Details/Summary Accordion Styling - Scoped to main content only */
 .sl-markdown-content details {
   border: 1px solid var(--sl-color-gray-5);

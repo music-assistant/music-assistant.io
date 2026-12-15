@@ -5,7 +5,7 @@ description: Documentation for using the Emby music source
 
 # Emby <img src="/assets/icons/emby-icon.svg" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for accessing music hosted on an [Emby Server](https://emby.media/). This component was contributed and is maintained by [hatharry](https://github.com/hatharry).
+Music Assistant has support for accessing music hosted on an [Emby Server](https://emby.media/).
 
 Emby is a media server you run yourself. It indexes the music, films and other media held on your own storage and streams them to apps on your devices.
 

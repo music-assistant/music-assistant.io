@@ -4,7 +4,7 @@ title: "BBC Sounds"
 
 # BBC Sounds <img src="/assets/icons/bbcsounds-logo.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for streaming from BBC Sounds. Contributed and maintained by <a href="https://github.com/kieranhogg" target="_blank" rel="noopener noreferrer">Kieran Hogg</a>
+Music Assistant has support for streaming from BBC Sounds.
 
 BBC Sounds is the BBC's free audio service. It carries the live BBC radio stations, programmes to catch up on after broadcast, podcasts and music mixes.
 

@@ -5,7 +5,7 @@ description: Play personal music, audiobooks, and podcasts stored on Yandex Disk
 
 # Yandex Disk <img src="/assets/icons/yandex-disk-icon.svg" alt="Yandex Disk" style="width: 50px; float: right;" loading="lazy" />
 
-Music Assistant can browse, sync, and play audio files stored in your personal Yandex Disk. Contributed and maintained by [TrudenBoy](https://github.com/TrudenBoy).
+Music Assistant can browse, sync, and play audio files stored in your personal Yandex Disk.
 
 > [!CAUTION]
 > This is an unofficial integration and is not affiliated with or endorsed by Yandex.
