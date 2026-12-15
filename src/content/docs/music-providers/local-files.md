@@ -194,6 +194,7 @@ How you name and arrange your folders decides how much Music Assistant can work 
 - Supported file formats are: `.aa`, `.aax`, `.m4b`, `.m4a`, `.mp3`, `.mp4`, `.flac`, `.ogg`, `.opus`
 - Audiobooks in their own folder are always supported and is the preferred option. For untagged files this is mandatory, and filenames must sort in chapter order. Numbers in filenames sort by their value, so `Part 2` comes before `Part 10`
 - A single file with embedded chapters (e.g. `.m4b`) works in any folder
+- The files of a book can also be split over disc folders inside the book's folder, named `Disc`, `Disk` or `CD` with a number (e.g. `CD1`, `Disc 2`). They are read as one book, disc by disc. Folders named `Volume` or `Part` hold books of their own
 - Multiple books can share a single folder if each file has an album tag (used as the book title to group chapters) and a track number tag. The title tag is used as the chapter name if present
 - For a book split over several files, the chapters follow the disc and track number tags. If the track numbers start again without a disc number tag, the chapters follow the filenames instead
 - Authors and narrators are read from the file tags and become artists in Music Assistant, so the audiobooks view offers author and narrator tabs. Optional but recommended
