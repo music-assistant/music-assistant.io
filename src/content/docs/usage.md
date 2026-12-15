@@ -67,7 +67,7 @@ The queue order can be adjusted by selecting and dragging the six dot icon or vi
     
 The options in the menu available in the top right is shown below. 
 
-Transferring the queue will also transfer the shuffle and repeat setting to the new player.
+Transferring the queue will also transfer the shuffle and repeat setting to the new player. The queue can also be moved from the player bar and the player list, see [Moving or joining music](/ui/#moving-or-joining-music).
 
 ![Preview image](/assets/screenshots/now_playing_menu.png)
 
