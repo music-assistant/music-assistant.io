@@ -192,11 +192,11 @@ How you name and arrange your folders decides how much Music Assistant can work 
 ### Audiobooks
 
 - Supported file formats are: `.aa`, `.aax`, `.m4b`, `.m4a`, `.mp3`, `.mp4`, `.flac`, `.ogg`, `.opus`
-- Audiobooks in their own folder are always supported and is the preferred option. For untagged files this is mandatory, and filenames must sort alphabetically in chapter order
+- Audiobooks in their own folder are always supported and is the preferred option. For untagged files this is mandatory, and filenames must sort in chapter order. Numbers in filenames sort by their value, so `Part 2` comes before `Part 10`
 - A single file with embedded chapters (e.g. `.m4b`) works in any folder
 - Multiple books can share a single folder if each file has an album tag (used as the book title to group chapters) and a track number tag. The title tag is used as the chapter name if present
-- For a book split over several files, the track numbers must either run through the whole book, or start again on each disc with a disc number tag on every file. If track numbers start again without a disc number tag, each file numbered 1 becomes a separate book
-- Authors and narrators are read from the file tags and become artists in Music Assistant, so the audiobooks view offers author and narrator tabs. Optional but recommended. A book whose track numbers start again on each disc needs an author tag, otherwise each disc can appear as a separate book
+- For a book split over several files, the chapters follow the disc and track number tags. If the track numbers start again without a disc number tag, the chapters follow the filenames instead
+- Authors and narrators are read from the file tags and become artists in Music Assistant, so the audiobooks view offers author and narrator tabs. Optional but recommended
 - The series tags map to a collection, which enables "collapse collections" in the audiobooks view
 - Cover art will be obtained from an embedded image, or an image file (`.jpg`, `.jpeg`, `.png`, `.gif`) in the folder
 - A `.txt` file in the folder will be used as the book description
