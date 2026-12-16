@@ -145,7 +145,7 @@ These numbers cover everything you play in Music Assistant, whichever source it 
 
 *Your music, in your pocket.*
 
-The official Music Assistant app for Android is now available on <a href="https://play.google.com/store/apps/details?id=io.music_assistant.client" target="_blank" rel="noopener">Google Play</a>, and the iOS version on the <a href="https://apps.apple.com/app/id6799323687" target="_blank" rel="noopener">App Store</a>🎉
+The official Music Assistant app for Android is now available on <a href="https://play.google.com/store/apps/details?id=io.music_assistant.client" target="_blank" rel="noopener">Google Play</a>, and the iOS version on the <a href="https://apps.apple.com/app/id6799323687" target="_blank" rel="noopener">App Store</a> 🎉
 
 It’s a native app, built by <a href="https://github.com/formatBCE" target="_blank" rel="noopener">@formatBCE</a>, <a href="https://github.com/seadowg" target="_blank" rel="noopener">@seadowg</a>, and <a href="https://github.com/teancom" target="_blank" rel="noopener">@teancom</a> with a growing group of contributors – all working to give you greater control of your home music setup.
 
