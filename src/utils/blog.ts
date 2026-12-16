@@ -1,7 +1,7 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import { authors } from "../authors.mjs";
 import { ogImageUrl } from "./og-image";
-import { liveSortTime } from "../lib/live-updates.mjs";
+import { liveSortTime } from "./live-updates.mjs";
 
 export type BlogPost = CollectionEntry<"docs"> & { data: { date: Date } };
 
@@ -14,7 +14,7 @@ export async function getPosts() {
         entry.data.date instanceof Date,
     )
     // Newest first. A live post is placed by its newest update. See
-    // src/lib/live-updates.mjs.
+    // src/utils/live-updates.mjs.
     .sort((a, b) => liveSortTime(b) - liveSortTime(a));
 }
 

@@ -5,7 +5,7 @@ import Icon from "../../components/marketing/ui/Icon.astro";
 import MarketingLayout from "../../layouts/MarketingLayout.astro";
 import { getPosts, coverImage, formatDate } from "../../utils/blog";
 import { authors } from "../../authors.mjs";
-import { formatUpdateTime, getLiveUpdates } from "../../lib/live-updates.mjs";
+import { formatUpdateTime, getLiveUpdates } from "../../utils/live-updates.mjs";
 
 export async function getStaticPaths() {
   // Crossposts keep their existing Starlight routes and redirects to the original.
@@ -21,7 +21,7 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 const cover = coverImage(post);
 // Live posts: a status pill and the newest update's time. The timeline itself
-// is built by remarkLiveUpdates (src/lib/live-updates.mjs).
+// is built by remarkLiveUpdates (src/utils/live-updates.mjs).
 const live = post.data.live === true;
 const resolved = post.data.status === "resolved";
 const latestUpdate = getLiveUpdates(post)[0];

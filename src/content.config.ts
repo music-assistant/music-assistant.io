@@ -61,7 +61,7 @@ export const collections = {
 					.optional(),
 				/**
 				 * A live post, updated as an event develops with `live-update`
-				 * blocks. See src/lib/live-updates.mjs.
+				 * blocks. See src/utils/live-updates.mjs.
 				 */
 				live: z.boolean().optional(),
 				/** Whether a live post's event is ongoing or resolved. */

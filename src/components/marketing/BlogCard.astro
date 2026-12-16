@@ -6,7 +6,7 @@ import {
   type BlogPost,
 } from "../../utils/blog";
 import Icon from "./ui/Icon.astro";
-import { formatUpdateTime, getLiveUpdates } from "../../lib/live-updates.mjs";
+import { formatUpdateTime, getLiveUpdates } from "../../utils/live-updates.mjs";
 
 interface Props {
   post: BlogPost;
@@ -16,7 +16,7 @@ const { post, featured = false } = Astro.props;
 const cover = coverImage(post);
 const url = `/${post.id}/`;
 const tag = post.data.tags?.[0];
-// Live posts show their status and newest update. See src/lib/live-updates.mjs.
+// Live posts show their status and newest update. See src/utils/live-updates.mjs.
 const live = post.data.live === true;
 const resolved = post.data.status === "resolved";
 const latestUpdate = getLiveUpdates(post)[0];

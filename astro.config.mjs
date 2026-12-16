@@ -5,7 +5,7 @@ import starlightBlog from "starlight-blog";
 import mdx from "@astrojs/mdx";
 import { remarkAlert } from "remark-github-blockquote-alert";
 import { authors } from "./src/authors.mjs";
-import { remarkLiveUpdates } from "./src/lib/live-updates.mjs";
+import { remarkLiveUpdates } from "./src/utils/live-updates.mjs";
 
 const isProduction =
   process.env.CONTEXT === "production" || !process.env.CONTEXT;

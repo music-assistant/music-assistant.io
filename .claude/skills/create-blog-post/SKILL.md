@@ -362,7 +362,7 @@ How live posts work:
 - Each update has its own link, such as `#update-20261211-143000`, so people can share a specific update.
 - The newest update sets the post's **Updated** time and moves the post up the blog list, where it shows the latest update's time and title. The post's URL and date never change.
 - Times are always UTC. Write them as `YYYY-MM-DDTHH:MM:SSZ`. Each update needs its own time: the build stops if two updates in a post have the same time, or if a post has updates without `live: true`.
-- The code is in `src/lib/live-updates.mjs`, with the pill, the **Updated** time and the timeline styles in `src/pages/blog/[...slug].astro`, and the blog card parts in `src/components/marketing/BlogCard.astro`.
+- The code is in `src/utils/live-updates.mjs`, with the pill, the **Updated** time and the timeline styles in `src/pages/blog/[...slug].astro`, and the blog card parts in `src/components/marketing/BlogCard.astro`.
 
 ### Example
 
