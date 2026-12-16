@@ -84,6 +84,8 @@ URLs remain unchanged.
 The blog pages render the existing `src/content/docs/blog/` collection at its
 original URLs. Starlight Blog still provides RSS, tag/author pages, and crosspost
 redirects. The release badge uses the same build-time release data as the docs.
+A stable server release rebuilds `main` and `beta` through Netlify build hooks
+(`.github/workflows/rebuild-on-release.yml`), so the badge follows it.
 
 ---
 
