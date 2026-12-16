@@ -39,6 +39,33 @@ export const collections = {
 				 * are the page's own title and description. See PluginList.astro.
 				 */
 				pluginGroup: z.enum(pluginGroupIds).optional(),
+				/**
+				 * Turns on the banner at the top of every page, linking to this
+				 * post. Only the newest post with a banner is shown. See
+				 * src/data/site-banner.ts. The same field works on
+				 * home-assistant.io and esphome.io.
+				 */
+				sitewide_banner: z
+					.union([
+						z.literal('security'),
+						z.object({
+							type: z.literal('security'),
+							/** Bold start of the banner. Defaults to the post title. */
+							title: z.string().optional(),
+							/** One short sentence after the title. */
+							message: z.string().optional(),
+							/** The last day the banner is shown, in UTC. */
+							until: z.coerce.date().optional(),
+						}),
+					])
+					.optional(),
+				/**
+				 * A live post, updated as an event develops with `live-update`
+				 * blocks. See src/lib/live-updates.mjs.
+				 */
+				live: z.boolean().optional(),
+				/** Whether a live post's event is ongoing or resolved. */
+				status: z.enum(['ongoing', 'resolved']).optional(),
 			}),
 		}),
 	}),

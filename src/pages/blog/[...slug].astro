@@ -5,6 +5,7 @@ import Icon from "../../components/marketing/ui/Icon.astro";
 import MarketingLayout from "../../layouts/MarketingLayout.astro";
 import { getPosts, coverImage, formatDate } from "../../utils/blog";
 import { authors } from "../../authors.mjs";
+import { formatUpdateTime, getLiveUpdates } from "../../lib/live-updates.mjs";
 
 export async function getStaticPaths() {
   // Crossposts keep their existing Starlight routes and redirects to the original.
@@ -19,6 +20,11 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { post } = Astro.props;
 const { Content } = await render(post);
 const cover = coverImage(post);
+// Live posts: a status pill and the newest update's time. The timeline itself
+// is built by remarkLiveUpdates (src/lib/live-updates.mjs).
+const live = post.data.live === true;
+const resolved = post.data.status === "resolved";
+const latestUpdate = getLiveUpdates(post)[0];
 const byline = (
   Array.isArray(post.data.authors) ? post.data.authors : [post.data.authors]
 )
@@ -63,7 +69,20 @@ const previewTags = (post.data.head ?? []).filter(
           {formatDate(post.data.date)}
         </time>
         {byline && <span>· By {byline}</span>}
+        {latestUpdate && (
+          <span>
+            · Updated{" "}
+            <time datetime={latestUpdate.time.toISOString()}>
+              {formatUpdateTime(latestUpdate.time)}
+            </time>
+          </span>
+        )}
       </p>
+      {live && (
+        <p class:list={["live-status", { "live-status-resolved": resolved }]}>
+          {resolved ? "Resolved" : "Live updates"}
+        </p>
+      )}
       <h1>{post.data.title}</h1>
       {post.data.description && <p class="lead">{post.data.description}</p>}
     </header>
@@ -117,6 +136,102 @@ const previewTags = (post.data.head ?? []).filter(
     border-radius: 0.75rem;
   }
 
+  /* The "Live updates" or "Resolved" pill above a live post's title. */
+  .live-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0 0 0.75rem;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background: var(--text);
+    color: var(--page);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1;
+  }
+  .live-status::before {
+    content: "";
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: #ffd502;
+  }
+  .live-status-resolved::before {
+    background: #528c77;
+  }
+  /* A live post's note and timeline, built by remarkLiveUpdates. */
+  .prose :global(.live-notice) {
+    margin: 0 0 1.75rem;
+    padding: 0.875rem 1rem;
+    border-radius: 0.75rem;
+    background: var(--page-alt);
+  }
+  .prose :global(.live-notice p) {
+    margin: 0;
+  }
+  .prose :global(.live-timeline) {
+    position: relative;
+  }
+  .prose :global(.live-timeline::before) {
+    content: "";
+    position: absolute;
+    inset-block: 0.6rem 0;
+    inset-inline-start: 4px;
+    width: 1px;
+    background: var(--line);
+  }
+  .prose :global(.live-update) {
+    position: relative;
+    padding-inline-start: 1.75rem;
+    scroll-margin-top: calc(var(--header-height) + 1rem);
+  }
+  .prose :global(.live-update + .live-update) {
+    margin-top: 1.75rem;
+  }
+  .prose :global(.live-update::before) {
+    content: "";
+    position: absolute;
+    top: 0.55rem;
+    inset-inline-start: 0;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--muted);
+  }
+  .prose :global(.live-update:first-child::before) {
+    background: var(--text);
+  }
+  .prose :global(.live-update-when) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.75rem;
+    margin-bottom: 0.5rem;
+  }
+  .prose :global(.live-update-when time) {
+    font-weight: 700;
+  }
+  .prose :global(.live-update-link) {
+    font-size: 0.875rem;
+  }
+  .prose :global(.live-update-card) {
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    background: var(--card);
+  }
+  .prose :global(.live-update-card > :first-child),
+  .prose :global(.live-update-card > .sl-heading-wrapper:first-child) {
+    margin-top: 0;
+  }
+  .prose :global(.live-update-card > :last-child) {
+    margin-bottom: 0;
+  }
+  .prose :global(.live-update-card .sl-heading-wrapper.level-h3) {
+    margin-bottom: 0.5rem;
+    font-size: 1.125rem;
+  }
   /* Blog content is Markdown, so it is styled by element. */
   .prose {
     margin-top: 2.5rem;

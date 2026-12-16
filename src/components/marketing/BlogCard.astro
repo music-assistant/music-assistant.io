@@ -6,6 +6,7 @@ import {
   type BlogPost,
 } from "../../utils/blog";
 import Icon from "./ui/Icon.astro";
+import { formatUpdateTime, getLiveUpdates } from "../../lib/live-updates.mjs";
 
 interface Props {
   post: BlogPost;
@@ -15,6 +16,10 @@ const { post, featured = false } = Astro.props;
 const cover = coverImage(post);
 const url = `/${post.id}/`;
 const tag = post.data.tags?.[0];
+// Live posts show their status and newest update. See src/lib/live-updates.mjs.
+const live = post.data.live === true;
+const resolved = post.data.status === "resolved";
+const latestUpdate = getLiveUpdates(post)[0];
 ---
 
 <article class:list={["post", { featured }]}>
@@ -35,6 +40,11 @@ const tag = post.data.tags?.[0];
     )}
   </div>
   <div class="body">
+    {live && (
+      <p class:list={["live-status", { "live-status-resolved": resolved }]}>
+        {resolved ? "Resolved" : "Live updates"}
+      </p>
+    )}
     <p class="meta">
       {tag && <span class="chip">{tagLabel(tag)}</span>}
       <time datetime={post.data.date.toISOString()}>
@@ -51,6 +61,17 @@ const tag = post.data.tags?.[0];
       <a href={url}>{post.data.title}</a>
     </h2>
     {post.data.description && <p class="excerpt">{post.data.description}</p>}
+    {latestUpdate && (
+      <a class="live-latest" href={`${url}#${latestUpdate.anchor}`}>
+        <span class="live-latest-when">
+          {resolved ? "Final update" : "Latest update"} ·{" "}
+          {formatUpdateTime(latestUpdate.time)}
+        </span>
+        {latestUpdate.title && (
+          <span class="live-latest-title">{latestUpdate.title}</span>
+        )}
+      </a>
+    )}
   </div>
 </article>
 
@@ -144,6 +165,54 @@ const tag = post.data.tags?.[0];
     font-size: 0.9375rem;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 3;
+  }
+
+  /* Live posts: status pill and the newest update. */
+  .live-status {
+    display: inline-flex;
+    align-self: flex-start;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0 0 0.75rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 999px;
+    background: var(--text);
+    color: var(--page);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1;
+  }
+  .live-status::before {
+    content: "";
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: #ffd502;
+  }
+  .live-status-resolved::before {
+    background: #528c77;
+  }
+  /* Above the title link's full-card overlay, so it links to the update. */
+  .live-latest {
+    position: relative;
+    z-index: 1;
+    display: block;
+    margin-top: 1rem;
+    padding: 0.625rem 0.875rem;
+    border-radius: 0.625rem;
+    background: var(--page-alt);
+    color: var(--fg);
+    font-size: 0.875rem;
+    text-decoration: none;
+  }
+  .live-latest-when {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+  }
+  .live-latest-title {
+    font-weight: 600;
   }
 
   .featured {
