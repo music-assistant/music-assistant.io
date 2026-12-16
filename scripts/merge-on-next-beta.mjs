@@ -16,11 +16,11 @@ const MERGEABLE_UNKNOWN = "GitHub has not worked out yet whether it can merge";
 const SERVER_RELEASES =
   "https://api.github.com/repos/music-assistant/server/releases?per_page=100";
 
-// A beta (2.11.0b9) or the first stable release of a version (2.11.0).
-// Nightlies (2.11.0.dev2026111703) never count, and neither do stable patch
-// releases (2.10.12): those come from the stable branch and do not carry what
-// is in the nightly build.
-const SERVER_RELEASE_TAG = /^\d+\.\d+\.(\d+b\d+|0)$/;
+// A beta (2.11.0b9), a release candidate (2.11.0rc1) or the first stable
+// release of a version (2.11.0). Nightlies (2.11.0.dev2026111703) never count,
+// and neither do stable patch releases (2.10.12): those come from the stable
+// branch and do not carry what is in the nightly build.
+const SERVER_RELEASE_TAG = /^\d+\.\d+\.(\d+(b|rc)\d+|0)$/;
 
 /**
  * The newest server release that counts, or null.
