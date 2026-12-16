@@ -53,7 +53,9 @@ This release sees more than 2,500 changes made by more than 150 amazing communit
 
 **A setup wizard for new users**
 
-<img src="/images/blog/2026/12/16/music-assistant-2-11/image3.webp" alt="Animation of the Music Assistant setup wizard: the welcome screen, the question 'How would you like to use Music Assistant?', the 'Add your music sources' step and the 'Finish setup' recap.">
+<video controls autoplay loop muted playsinline width="1440" height="960" poster="/images/blog/2026/12/16/music-assistant-2-11/image3.webp" aria-label="Animation of the Music Assistant setup wizard: the welcome screen, the question 'How would you like to use Music Assistant?', the 'Add your music sources' step and the 'Finish setup' recap.">
+  <source src="/images/blog/2026/12/16/music-assistant-2-11/image3.mp4" type="video/mp4" />
+</video>
 
 *From first launch to first song.*
 
@@ -65,7 +67,9 @@ It opens with a simple question: how would you like to use Music Assistant? For 
 
 **A new look for artists, albums, tracks, and playlists**
 
-<img src="/images/blog/2026/12/16/music-assistant-2-11/image1.webp" alt="Animation cycling through the redesigned artist, album and track pages in Music Assistant: the Queen artist page, the album News Of The World and the track We Will Rock You, each with a full-width artwork header above rows such as top tracks, albums, the track list and lyrics.">
+<video controls autoplay loop muted playsinline width="1440" height="960" poster="/images/blog/2026/12/16/music-assistant-2-11/image1.webp" aria-label="Animation cycling through the redesigned artist, album and track pages in Music Assistant: the Queen artist page, the album News Of The World and the track We Will Rock You, each with a full-width artwork header above rows such as top tracks, albums, the track list and lyrics.">
+  <source src="/images/blog/2026/12/16/music-assistant-2-11/image1.mp4" type="video/mp4" />
+</video>
 
 *Your music, front and center.*
 
@@ -141,7 +145,9 @@ These numbers cover everything you play in Music Assistant, whichever source it 
 
 **The official app arrives on Android and iOS**
 
-<img src="/images/blog/2026/12/16/music-assistant-2-11/image5.webp" alt="Animation of the Music Assistant mobile app on Android and iOS, each with three phone screens side by side: the Discover page, the artist page of Queen and the player with the album News Of The World.">
+<video controls autoplay loop muted playsinline width="1440" height="960" poster="/images/blog/2026/12/16/music-assistant-2-11/image5.webp" aria-label="Animation of the Music Assistant mobile app on Android and iOS, each with three phone screens side by side: the Discover page, the artist page of Queen and the player with the album News Of The World.">
+  <source src="/images/blog/2026/12/16/music-assistant-2-11/image5.mp4" type="video/mp4" />
+</video>
 
 *Your music, in your pocket.*
 
