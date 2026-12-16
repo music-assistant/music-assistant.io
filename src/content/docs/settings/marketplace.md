@@ -129,6 +129,10 @@ Now and then something that came with Music Assistant moves to the community cat
 
 Once it is installed, a note, **… moved to the community catalog**, says so at the top of the Marketplace and on the settings page of its kind. **Details** shows the entry, or the Installed view when it does not run, and **Dismiss** puts the note away.
 
+### Something moved into Music Assistant
+
+Now and then something from the community catalog becomes part of Music Assistant itself. If you had installed it from the community catalog, Music Assistant removes that copy by itself the next time it starts. What you set up with it stays and keeps working with the one that now comes with Music Assistant, and the Marketplace no longer lists it.
+
 ### Safe mode
 
 Nothing from the community catalog runs while Music Assistant is in [safe mode](/faq/troubleshooting/#ma-is-failing-to-start). The Marketplace then says that the community catalog is not available: what you installed from it does not show there until you start Music Assistant normally again.
