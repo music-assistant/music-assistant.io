@@ -4,7 +4,7 @@ title: "SiriusXM"
 
 # SiriusXM <img src="/assets/icons/siriusxm-logo.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for streaming live radio stations from SiriusXM. Contributed and maintained by <a href="https://github.com/btoconnor" target="_blank" rel="noopener noreferrer">btoconnor</a>
+Music Assistant has support for streaming live radio stations from SiriusXM.
 
 SiriusXM is a subscription radio service in the United States and Canada, best known from car dashboards. It carries hundreds of channels of music, talk, news and sport, most of them presented live.
 

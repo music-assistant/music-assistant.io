@@ -4,7 +4,7 @@ title: "YouTube Music"
 
 # YouTube Music <img src="/assets/icons/ytm-icon.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for Youtube Music. Contributed and maintained by <a href="https://github.com/MarvinSchenkel" target="_blank" rel="noopener noreferrer">MarvinSchenkel</a>
+Music Assistant has support for Youtube Music.
 
 YouTube Music is Google's streaming service, built on top of YouTube itself. As well as the usual catalogue it reaches material uploaded to YouTube, so live sets, covers and rarities that other services do not carry are often there.
 
@@ -29,7 +29,7 @@ With your account connected, your library and playlists appear in Music Assistan
 | Lyrics Supported | No |
 | [Endless Mix](/ui/#track-menu) | Yes |
 | Artist Top Tracks Support                       |            Yes                     |
-| Similar Artists Support                         |            No                      |
+| Similar Artists Support                         |            Yes                     |
 | Similar Tracks Support                          |            Yes                      |
 | Maximum Stream Quality | AAC 256kbps |
 | Login Method | Token + Cookie |
@@ -84,8 +84,8 @@ YouTube rotates account cookies frequently on open YouTube browser tabs as a sec
 
 ### Step 3: Configure the source
 
-1. In Music Assistant, go to **Settings → Music Sources → Add a music source** and select 'Youtube Music'.
-2. Fill out the fields in the Generic Settings section as follows:
+1. In Music Assistant, go to **Settings → Music → Add a music source** and select 'Youtube Music'.
+2. Fill out the fields in the General Settings section as follows:
     - <b>Username.</b> Use your gmail address or use a brand account (see [brand account](#using-brand-accounts))
     - <b>Login Cookie.</b> Paste the value you copied in Step 2
     - <b>PO Token Server URL.</b> Leave this setting as the default if you run the PO server as an App on the same host as the MA App. If you run the PO token server separately, adjust the IP address and port accordingly
@@ -98,7 +98,9 @@ YouTube rotates account cookies frequently on open YouTube browser tabs as a sec
 
 ### Settings
 
-Refer to the [Library Import Control](/music-providers/#library-import-control) settings.
+- <b>Authenticate on search.</b> Off by default (advanced). Searches with your YouTube Music account instead of signed out. Turn it on if searches miss results, such as songs in regions where signed-out YouTube Music hides them, or to find your own uploads in search. Your searches are then added to your YouTube search history.
+
+See also the [Library Import Control](/music-providers/#library-import-control) settings.
 
 ## Using brand accounts
 A brand account is a sub-account that lives under your main Google account. You need to find your brand account id if you want to login using your brand account.
@@ -108,13 +110,16 @@ A brand account is a sub-account that lives under your main Google account. You 
 - Look at the URL and copy the 21-digit number
 - Use this number in the 'Username' field when setting up the source
 
+A source keeps the account entered as its 'Username'. To change from your main account to a brand account, or back, remove the source and add it again with the other username.
+
 ## Known Issues / Notes
 
 - This source mimics YouTube Music. Do not expect to see the same search results as you see if using YouTube
 - It is not possible to have more than three concurrent streams
 - YouTube Music does not tell Music Assistant which disc a track is on, so tracks are simply numbered in the order they arrive. That is usually right, but a multi-disc album may come out in the wrong order
 - Whether music videos are selected for playback fully depends on what you are playing. If you have saved a specific album in your library, then that exact version will show up in MA and thus you will have the album version. However, if you start a radio on, for example, a playlist, then Youtube Music decides which songs will be played in a 'dynamic radio' playlist which could include videos
-- Uploaded Music should be able to be found when it is in a playlist. If it's just a single track being searched for then it may not be found, since often those uploaded songs don't have proper metadata. It will be hard to find them via the UI in MA
+- With <b>Authenticate on search</b> turned on, every search you do in Music Assistant shows up in the search history of your YouTube Music app, so it fills up with Music Assistant searches. Turn the option off if you do not need it
+- Music you uploaded to YouTube Music is added to the Music Assistant library on every library sync, together with its albums and artists. Uploads without tags show up without an artist. Searching YouTube Music only includes your uploads with <b>Authenticate on search</b> turned on, otherwise look for them in your library
 - Expect some blurry artwork. YouTube Music sends low quality images when Music Assistant asks for a whole album or playlist, and only sends the good one when a single track is asked for. Music Assistant works around this where it can by fetching the artwork for the next track in advance, but some of it will still look poor
 - By default, only the liked music and 'episodes for later' playlists are added to the YTM library and thus will appear in MA. In order to see other personal playlists in the MA library, you have to go into the YT Music web app and add those personal playlists to your library
-- Other Versions is populated on a best effort basis and may not include any or all versions of an item than can be found by manually searching
+- Podcast transcripts are not available

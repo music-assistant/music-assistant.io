@@ -4,7 +4,7 @@ title: "Plex"
 
 # Plex <img src="/assets/icons/plex-icon.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for using Plex (MusicLibrary). Contributed by <a href="https://github.com/micha91" target="_blank" rel="noopener noreferrer">micha91</a> and maintained by <a href="https://github.com/anatosun" target="_blank" rel="noopener noreferrer">anatosun</a>
+Music Assistant has support for using Plex (MusicLibrary). Contributed by <a href="https://github.com/micha91" target="_blank" rel="noopener noreferrer">micha91</a>
 
 Plex is a media server you run yourself, paired with apps for phones, TVs and browsers. It indexes the music and video held on your own storage and streams it to you wherever you are.
 
@@ -35,17 +35,17 @@ This source connects Music Assistant to the music library on your Plex server. E
 
 [![Preview image](/assets/screenshots/plex/plex-config-opts.png)](/assets/screenshots/plex/plex-config-opts.png)
 
-- Click the `Use Plex GDM to discover local servers` button, this **should** discover your local server and prefill the `local_server_ip` and `local_server_port` fields
-- If GDM discovery fails, the 2 fields mentioned above will be filled with **"Discovery failed.... "**. In this case, please add the IP address (without any http:// prefix) of your server, and the port (usually 32400) that you are exposing it on
-- Select the `SSL (HTTPS)` toggle if required. If this setting is enabled an option in the Advanced Settings will be activated which requires the certificate to be verified (default is on)
-- If you login to Plex via MYPLEX.TV, click the `Authenticate on MYPLEX.TV` button, this may trigger your browser `pop-up` detection, so watch out for that, authenticate as you normally would for Plex
-- If you have configured Plex to allow local connection without authentication (see below), click the `Authenticate Locally` button
-- Select the library and type (Music, Audiobook, or Podcast) that you would like to use; options will be auto-selected based on your existing configuration, but you can change as needed.
-- Save the settings
+Adding Plex is a step-by-step setup.
+
+1. <b>Plex server details.</b> Enter the **Local server IP** (without any http:// prefix) and the **port** (usually 32400) your server is exposed on. When Music Assistant finds a Plex server on your network, it offers it so you don't have to type the details. Switch on **SSL (HTTPS)** if your server needs it. **Verify certificate** (on by default) is shown with **Show advanced settings**. Select **Next**
+2. <b>Authentication.</b> Sign in with your Plex account (MYPLEX.TV) as you normally would for Plex, which may open a pop-up, so watch for your browser's pop-up blocker. If you have configured Plex to allow local connections without authentication (see [Plex Configuration](#plex-configuration) below), you can connect locally instead
+3. <b>Library.</b> Select the library and type (Music, Audiobook, or Podcast) that you would like to use, then finish the setup
+
+<!-- TODO(Gavin): only the "Plex server details" step was checked against the app. Confirm the names and order of the authentication and library steps. -->
 
 ### Advanced Settings
 
-- <b>Extended recommendations.</b> Enabled by default. Adds extra rows on the [Discover](/ui/#view---discover) view to include <b>Mixes For You</b> (the personalised mixes Plex builds from the listening history), recent library playlists and <b>On This Day</b> releases, matching the rows Plex's own clients show. Changes take effect on the next recommendations refresh
+- <b>Extended recommendations.</b> Enabled by default. Adds extra rows on the [Discover](/ui/#view---discover) view to include <b>Mixes For You</b> (the personalised mixes Plex builds from the listening history), recent library playlists and <b>On This Day</b> releases, matching the rows Plex's own clients show. Only <b>Mixes For You</b> is shown by default; turn on the other Plex rows in [edit mode](/ui/#view---discover). Changes take effect on the next recommendations refresh
 
 ## Plex Configuration
 
@@ -57,3 +57,4 @@ This source connects Music Assistant to the music library on your Plex server. E
 - If you have multiple libraries and/or library types, you need to add the Plex provider multiple times
 - If you have multiple Plex accounts, which have their own playlists, you can also add them as separate provider instances
 - If a Plex Media Server is running on the same host as MA, the Plex Connect plugin will fail to start because both attempt to bind to the GDM discovery port (32412). This is a known incompatibility. To resolve this it is necessary to run MA in Docker and remap the port, or run Plex and MA on separate hosts
+- Podcast transcripts are not available

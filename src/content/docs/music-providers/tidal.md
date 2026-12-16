@@ -4,7 +4,7 @@ title: "Tidal"
 
 # Tidal <img src="/assets/icons/tidal-icon.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for <a href="https://tidal.com" target="_blank" rel="noopener noreferrer">Tidal</a>. Contributed and maintained by <a href="https://github.com/jozefKruszynski" target="_blank" rel="noopener noreferrer">jozefKruszynski</a>
+Music Assistant has support for <a href="https://tidal.com" target="_blank" rel="noopener noreferrer">Tidal</a>.
 
 Tidal is a subscription streaming service that streams everything in lossless quality, with hi-res and immersive versions of many albums.
 
@@ -33,6 +33,7 @@ Sign in and your Tidal favourites and playlists appear in Music Assistant, with 
 - Marking an item as a "Favourite" from the Music Assistant interface will also mark it as favourite in Tidal
 - On playback, the highest quality FLAC HiFi version will be selected
 - Multiple Tidal accounts can be added. 
+- The tracks of your own Tidal playlists can be [reordered](/usage/#changing-the-order) from Music Assistant, and the new order is saved in Tidal
 
 ## Configuration
 

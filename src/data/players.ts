@@ -239,6 +239,12 @@ export const PLAYERS: TileItem[] = [
     categories: ["software"],
   },
   {
+    name: "Teufel Raumfeld",
+    slug: "player-support/raumfeld",
+    icon: "/assets/icons/raumfeld-icon.svg",
+    categories: ["speakers"],
+  },
+  {
     name: "WiiM",
     slug: "player-support/wiim",
     icon: "/assets/icons/wiim.svg",
@@ -325,6 +331,7 @@ export const PLAYER_PROVIDERS: PlayerProvider[] = [
   { name: "Snapcast", slug: "player-support/snapcast", icon: "/assets/icons/snapcast-icon.svg" },
   { name: "Sonos", slug: "player-support/sonos", icon: "/assets/icons/sonos-icon.svg" },
   { name: "Squeezelite", slug: "player-support/squeezelite", icon: "/assets/icons/slim-icon.svg" },
+  { name: "Teufel Raumfeld", slug: "player-support/raumfeld", icon: "/assets/icons/raumfeld-icon.svg" },
   { name: "WiiM", slug: "player-support/wiim", icon: "/assets/icons/wiim.svg" },
   { name: "Yandex Station", slug: "player-support/yandex-station", icon: "/assets/icons/yandex-station-icon.svg" },
 ];
@@ -343,8 +350,7 @@ export const PLAYERS_PAGE = {
   // Pages under player-support/ that intentionally have no tile.
   knownUnlisted: [
     "player-support", // the overview page
-    // Retired provider. The page stays because the server still points at it,
-    // but there is nothing left to stream to.
+    // Page of the Local Audio app, which is a Sendspin player and not a provider.
     "player-support/local-audio",
   ],
   groups: PLAYER_GROUPS,

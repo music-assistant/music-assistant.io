@@ -7,7 +7,7 @@ title: "NetEase Cloud Music"
 **Language:** **English** | [中文](/music-providers/netease-cloud-music-zh/)
 
 Music Assistant has support for <a href="https://music.163.com/" target="_blank" rel="noopener noreferrer">NetEase Cloud Music</a>.  NetEase Cloud Music is a major streaming platform in Mainland China with a large Chinese catalog, recommendations, and lyrics support.
-Contributed and maintained by <a href="https://github.com/xiasi0" target="_blank" rel="noopener noreferrer">xiasi0</a>.
+Contributed by <a href="https://github.com/xiasi0" target="_blank" rel="noopener noreferrer">xiasi0</a>.
 
 This source signs Music Assistant in to your NetEase account, so the music and playlists you have saved there appear in Music Assistant and the catalogue can be searched. It does need a separate API service running on your own network, as described below.
 
@@ -36,7 +36,7 @@ This source signs Music Assistant in to your NetEase account, so the music and p
 
 - Search support for tracks, artists, albums, and playlists
 - Library sync for liked/favorited content and user playlists
-- Dynamic recommendation/radio entries include Daily songs, Daily playlists, Private FM, and Heart Mode
+- Personalized recommendations are grouped in a single **Personal Recommendations** row: Daily Recommendations, Private FM, Personal Radar, Time Radar, and Heart Mode
 - Library sync is currently one-way (NetEase Cloud Music -> Music Assistant)
 
 ## Configuration
@@ -49,7 +49,7 @@ Home Assistant users can now install the companion App directly from the App sto
 
 ### QR Login Flow (NetEase App)
 
-1. Open **Settings → Music Sources → Add a music source → NetEase Cloud Music**
+1. Open **Settings → Music → Add a music source → NetEase Cloud Music**
 2. Set **API base URL** to your local API service
 3. Click **QR Login**. A new QR page will open
 4. Scan with the **NetEase Cloud Music app** and confirm login in the app

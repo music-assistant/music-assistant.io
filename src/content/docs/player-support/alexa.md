@@ -6,7 +6,7 @@ title: "Alexa"
 
 <img src="/assets/label-expert.png" alt="Expert icon" style="width: 128px;"  loading="lazy" /> <img src="/assets/label-experimental.png" alt="Experimental icon" style="width: 133px;"  loading="lazy" />
 
-Music Assistant has support for Alexa devices. This component is contributed and maintained by <a href="https://github.com/alams154" target="_blank" rel="noopener noreferrer">Sameer Alam</a>.
+Music Assistant has support for Alexa devices.
 
 Amazon does not let anything play to an Echo the way it lets you play to a Chromecast or a Sonos. The only way in is to build your own Alexa skill, so that is what this does — your Echo devices turn up in Music Assistant as players and you can send music to them like any other speaker.
 
@@ -76,7 +76,7 @@ Run with Docker Compose (recommended):
 
 ## Settings
 
-In addition to the [Player Provider Settings](/settings/player-provider/) when setting up this provider the following settings are available:
+In addition to the [Player Support Settings](/settings/player-provider/) when setting up this provider the following settings are available:
 
 - <b>URL.</b> Amazon subdomain (region-specific) (e.g. amazon.com, amazon.co.uk)
 - <b>E-mail.</b> Amazon account linked to Echo devices
@@ -92,7 +92,8 @@ Alexa players use the standard [Individual Player Settings](/settings/individual
 ## Known Issues / Notes
 
 -	Commands sometimes fail in controlling devices if used too often (this is a limitation of the Alexa API)
--	State reporting is problematic therefore the playback status and volume shown in the MA UI may not reflect reality
+-	State reporting is problematic therefore the playback status shown in the MA UI may not reflect reality
+-	Volume changes made on the device show in MA within a few seconds while playing, and within 30 s otherwise
 -	Announcements and custom commands may have limited support depending on the device and region
 
 ## Not Yet Supported

@@ -1,15 +1,67 @@
 ---
-title: "Profile Settings"
+title: "Profile"
 ---
 
-# MA Profile Settings <img src="/assets/icons/profile-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
+# Profile <img src="/assets/icons/profile-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-This page relates to the currently logged in user. User name, display name and password can be changed here.
+This page relates to the currently logged in user, and every user has it. At the top are your avatar, your name and your role. **Edit profile** changes your **Username**, **Display name** and **Avatar URL**, and **Sign out** signs you out. Both are hidden when Music Assistant is opened from the Home Assistant sidebar, as Home Assistant signs you in there.
 
-## Active Sessions
+## Theme and language
+
+Both are saved to your user straight away.
+
+- <b>Theme.</b> Allow selection of a light or dark theme. Options are `Automatic [default]`, `Light`, and `Dark`
+- <b>Language.</b> Allow selection of the language used by the user interface. Options are `Auto (follow system configuration) [default]`, or a wide variety of languages. Translations are <a href="https://contributors.music-assistant.io/without-code/translate/" target="_blank" rel="noopener noreferrer">contributed by the community</a>. Note that the AUTO setting takes the language from the Browser's settings. Changing it reloads the app
+
+## Interface
+
+Preferences that follow your user on every device.
+
+### Preferences
+
+- <b>Expert mode.</b> Shows every option and technical detail. With it off, the [play menu](/ui/#play-button-) offers **Play Now**, **Play Next** and **Add to the queue**, and the [source details](/ui/#source-details) of an item show each source without its technical line. With it on, the play menu has every way to play, and the source details also show the audio format, the item's link at the source and a button to play a sample. Until you change them yourself, **Show advanced settings** on the settings pages, the waveform progress bar and the [MilkDrop visualizer](/plugins/milkdrop-visualizer/) are on in Expert mode and off without it. An administrator starts in Expert mode, unless Music Assistant was set up with **Connect my music apps to my speakers**; everyone else starts with it off. The [welcome](/first-run/#the-first-time-a-user-signs-in) asks the same as **Standard** or **Expert**
+- <b>Customize menu.</b> This button enables the edit mode for the menu
+- <b>Prefer waveform progress bar</b> Show a waveform-style progress bar in the now playing view when audio analysis data is available for the playing track. The data comes from the [Sonic Analysis](/audio-analysis/sonic-analysis/) provider, so the bar only appears on tracks it has analysed. On in Expert mode, off otherwise, until you change it
+- <b>Show A to Z index</b> Show the letters of the alphabet vertically on the right hand side of the artists, albums and tracks views which are used to quickly jump to that starting letter of the items in the list. The index is removed if a search query is entered
+
+### Audiobooks
+
+- <b>Show chapter progress.</b> Shows the elapsed and remaining time of the current chapter of an audiobook or podcast episode, instead of the whole item. On by default
+
+### Volume control
+
+- <b>Volume slider behavior</b> Absolute (default) results in tapping or dragging the bar sets the volume to that position. Relative adjusts up or down from the current volume at half speed
+- <b>Volume haptic feedback.</b> On mobile devices with vibration, enables feedback during volume changes. On by default
+
+## Tap & play
+
+What clicking an item does, with one setting each for artists, albums, playlists, genres, tracks, radio stations and podcast episodes. `Open it` opens the item, `Play it` starts playing it straight away. Tracks, radio stations and podcast episodes start out playing, everything else opening. Your choices follow your user on every device. How a track from an album or a playlist plays is set on [Play & queue](/settings/play-and-queue/#album-and-playlist-tracks). Guests don't see this page, as they can't play.
+
+## This device
+
+Settings that only apply on this device. They are kept in the browser, so another browser or device has its own.
+
+### Display
+
+- <b>Browser media controls.</b> Allow control of playback using the browser's and the operating system's media controls, such as keyboard media keys and lock-screen controls. `Any actively selected player` controls the player selected in Music Assistant, including speakers elsewhere in your home. `Built-in web player only [default]` controls only what the built-in web player plays on this device. `Disabled` leaves these controls alone. Device events such as a phone call, sleep, or closing a laptop lid may pause the controlled player. Not shown in the [desktop companion app](/companion-app/)
+- <b>Force mobile layout.</b> The mobile layout has the menu at the bottom and has icons for HOME, and SEARCH and the remainder of the items are accessed via a single library icon
+- <b>Mobile sidebar side.</b> Which side the navigation menu opens from. Default is left
+- <b>Use the full screen in Home Assistant.</b> Hides the Home Assistant header and sidebar so Music Assistant gets the whole screen. The Home Assistant button in the menu brings them back. On by default. Only shown when Music Assistant is opened from the Home Assistant sidebar
+
+### Web Player
+
+- <b>Enable built-in (Sendspin) Web Player.</b> Allows playback to THIS DEVICE using [Sendspin](/player-support/sendspin/), MA's built-in web player. Off by default, and **Enable** on the **Play on this device** card in the [player list](/ui/#player-list) switches it on too. Not shown in the desktop companion app
+
+## Security
+
+### Change password
+
+**Update password** sets a new password for your user. When you use Music Assistant from the Home Assistant sidebar, you need this password to sign in anywhere else.
+
+### Active Sessions
 
 A list of active sessions that have been logged in with this user are shown and can be logged out by using the bin icon
 
-## Long-lived access tokens
+### Long-lived access tokens
 
-Tokens can be created here which can be used with the [API](/api/), with external applications, or to allow frontend access from [devices that have not been logged in](/faq/how-to/#access-the-ma-views-directly-via-url).
+Tokens can be created here with **Create new token**, which can be used with the [API](/api/), with external applications, or to allow frontend access from [devices that have not been logged in](/faq/how-to/#access-the-ma-views-directly-via-url).

@@ -4,7 +4,7 @@ title: "YouSee Musik"
 
 # YouSee Musik Music <img src="/assets/icons/yousee.svg" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for [YouSee Musik](https://musik.yousee.dk). Contributed and maintained by [math625f](https://github.com/math625f)
+Music Assistant has support for [YouSee Musik](https://musik.yousee.dk).
 
 YouSee Musik is a streaming service from YouSee, the Danish telecoms company, included with some of its mobile and broadband subscriptions. It carries the usual international catalogue with a good deal of Danish music alongside it.
 
@@ -54,4 +54,4 @@ Refer also to the [Library Import Control](/music-providers/#library-import-cont
 
 ## Known Issues / Notes
 
-Support for YouSee Musik is still experimental, please report if you experience any issues or unexpected behaviour.
+Support for YouSee Musik is still experimental, please <a href="https://contributors.music-assistant.io/without-code/report-a-bug/" target="_blank" rel="noopener noreferrer">report</a> if you experience any issues or unexpected behaviour.

@@ -4,7 +4,7 @@ title: "Storytel"
 
 # Storytel <img src="/assets/icons/storytel.svg" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for <a href="https://www.storytel.com" target="_blank" rel="noopener noreferrer">Storytel</a>, which in some countries is sold as <a href="https://www.mofibo.com" target="_blank" rel="noopener noreferrer">Mofibo</a>. Contributed and maintained by <a href="https://github.com/jonasbp2011" target="_blank" rel="noopener noreferrer">Jonas Pedersen</a>
+Music Assistant has support for <a href="https://www.storytel.com" target="_blank" rel="noopener noreferrer">Storytel</a>, which in some countries is sold as <a href="https://www.mofibo.com" target="_blank" rel="noopener noreferrer">Mofibo</a>.
 
 Storytel is a subscription service for audiobooks and podcasts, and one of the largest of its kind. A monthly fee covers unlimited listening rather than buying titles one at a time, and the catalogue is strongest in the Nordic languages alongside the usual English titles.
 
@@ -56,3 +56,4 @@ In addition to the default options, the Storytel provider also has the following
 ## Known Issues / Notes
 
 - Browse support is not currently implemented for Storytel. Instead, use the audiobook and podcast libraries to access your media.
+- Podcast transcripts are not available

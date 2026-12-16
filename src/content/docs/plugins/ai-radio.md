@@ -25,6 +25,7 @@ AI Radio is in alpha. The show and host editors, the bundled hosts and the gener
 - Decide when the host speaks, from every song to once an hour
 - Let the host look things up on the web for segments that need current information
 - Add weather to any segment through Open-Meteo
+- Let a segment keep talking over the start of the next song, with the music turned down under the voice
 - Turn on an AI DJ for any queue straight from the queue menu
 - Duplicate a show to make a variation without starting again
 
@@ -38,7 +39,7 @@ AI Radio is in alpha. The show and host editors, the bundled hosts and the gener
 
 1. Go to **Settings → Plugins → Add a plugin**.
 2. Add **AI Radio**.
-3. Setup opens at **Set up AI Radio**. Choose the AI engine that writes the host's lines and the text-to-speech engine that voices them.
+3. Setup opens at **Set up AI Radio**. Choose the AI engine that writes the host's lines and the text-to-speech engine that voices them. Both start on the default engine from [**Settings → AI**](/settings/ai/), shown by its name, so you can keep them as they are.
 4. If you want weather in your shows, fill in the weather city and country on the same screen. You can leave them empty and add them later.
 5. **AI Radio** then appears in the main navigation.
 
@@ -127,7 +128,7 @@ Select **Edit** on a host card, or **Add host** to build one from scratch. You c
 |---|---|
 | **Host name** | The name shown wherever you pick a host |
 | **Voice** | The text-to-speech voice this host speaks with. **Default** uses the engine chosen during setup |
-| **Language** | The language the host speaks. **Follow server language** uses the **Preferred language** from [**Settings → System → Metadata**](/settings/core/#metadata) |
+| **Language** | The language the host speaks. **Follow server language** uses the **Preferred language** from [**Settings → Music → Metadata**](/settings/metadata-provider-settings/#metadata-settings) |
 | **Host and Program Instructions** | The personality and writing style. This goes to the AI with every segment |
 
 ### Segments
@@ -141,6 +142,7 @@ A segment is one spoken part. **Add segment** offers ready-made ones for **Intro
 | **Web Search Mode** | Whether the host may look things up for this segment |
 | **Character Limit** | Roughly how long the spoken text may get |
 | **Plays** | When and how often the segment is used |
+| **Talk over the intro** | Off by default. Lets the end of this segment play over the start of the next song. See [talking over the intro](#talking-over-the-intro) |
 
 **Plays** offers **Once at start**, **Once at end**, **Every song**, **Every ~N songs**, **Every ~N min** and **Occasionally**, the last with a percentage.
 
@@ -156,6 +158,16 @@ If two between-song segments fall at the same point, AI Radio writes them separa
 
 Music Assistant does not search the web itself. These settings add a line to the prompt asking the AI to use current information, and it is up to your AI engine whether it acts on it. Engines with their own built-in search will but local models and models without search will not, and may answer from what they were trained on instead, which can be out of date or wrong.
 Use it sparingly. Searching makes a segment slower to prepare, and what it can do depends on your AI engine.
+
+### Talking over the intro
+
+With **Talk over the intro** on, a segment's break does not have to finish before the next song starts. The last few seconds of the break play over the song's intro, with the music turned down under the voice and brought back up as the break ends, just before the singing starts. When several segments are merged into one break, the host only talks over the intro if every one of them has the switch on.
+
+Music Assistant only does this when it knows where the singing starts. It takes that from the [Smart Fades](/audio-analysis/smart-fades/#how-analysis-runs) analysis of a song it has played before, or from the song's [synced lyrics](/metadata/lyrics/). Without either, or when the intro or the break is too short to fit, the break plays whole and the song starts after it, as usual.
+
+The host talks over the start of the song on players that queue up the next song themselves and play songs back to back with no gap, such as Sonos. They also do it on players set to [Continuous stream](/settings/individual-player/#playback-method). On other players, such as Chromecast, the host finishes talking before the song starts. To have the host talk over the song there, set the player's **Playback method** to **Continuous stream**. If you try to turn on an AI DJ that talks over the song on one of those players, a message tells you which setting to change.
+
+While the host is talking over the intro, the [Audio Pipeline](/audiopipeline/) label on the player shows the transition as **Voice-over**.
 
 ### Placeholders
 
@@ -246,6 +258,12 @@ Check the text-to-speech engine works at its source. With Home Assistant, test t
 
 If the host has **Advanced text-to-speech options** set, try removing them. A key the engine does not understand can make it reject the clip.
 
+### The host went quiet after a while
+
+Every break is one request to the text-to-speech engine, and a DJ makes roughly 20 to 30 of them an hour. The free tier of a cloud engine runs out fast at that rate, and a voice assistant that uses the same engine shares the quota.
+
+When the engine fails three breaks in a row, Music Assistant stops asking it for 15 minutes and then tries one break again. The music keeps playing in the meantime. The Music Assistant log says which engine failed. For a Home Assistant engine, the reason is in the Home Assistant log, and with a cloud engine that is usually a used-up quota.
+
 ### A show will not start
 
 The show needs a player, and that player has to be enabled and available. If the show has no default playback device, pick one before pressing **Play**.
@@ -253,6 +271,14 @@ The show needs a player, and that player has to be enabled and available. If the
 ### The AI DJ is on but never speaks
 
 Check the queue is actually playing. The DJ fills the gaps between tracks, so it has nothing to do while the queue is stopped. If a show is on air on that queue, the show has taken it over and the menu will say so.
+
+### The host never talks over the intro
+
+**Talk over the intro** is off by default, so check it's turned on for the segment. Even when it's on, the host finishes talking before the song starts if:
+
+- Music Assistant doesn't know where the singing starts, which happens with a song it hasn't played before and that has no synced lyrics
+- the song's intro or the host's break is too short
+- the player isn't set to [Continuous stream](/settings/individual-player/#playback-method), and it either can't play songs back to back with no gap, such as Chromecast, or is set to **Track by track, started by Music Assistant**. Set its **Playback method** to **Continuous stream** to fix that
 
 ### Weather segments are empty or skipped
 

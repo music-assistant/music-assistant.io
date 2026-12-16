@@ -8,24 +8,25 @@ Documentation site for Music Assistant built with Astro Starlight.
 
 ## Contributing
 
-Opening a pull request? See **[CONTRIBUTING.md](CONTRIBUTING.md)** first. Documentation pull
-requests go to the `beta` branch, and adding a music source or player provider takes a few steps
-beyond writing the page.
+Opening a pull request? See **[CONTRIBUTING.md](CONTRIBUTING.md)** first: it says which branch to
+use and what a new music source or player needs beyond the page. New to editing these docs?
+[Write documentation](https://contributors.music-assistant.io/without-code/write-docs/) on the
+contributors site walks you through it.
 
 ## Quick Start
 
 ```bash
 # Install dependencies
-npm install
+pnpm install
 
 # Start development server
-npm run dev
+pnpm dev
 
 # Build for production
-npm run build
+pnpm build
 
 # Preview production build
-npm run preview
+pnpm preview
 ```
 
 ## Development
@@ -83,18 +84,6 @@ URLs remain unchanged.
 The blog pages render the existing `src/content/docs/blog/` collection at its
 original URLs. Starlight Blog still provides RSS, tag/author pages, and crosspost
 redirects. The release badge uses the same build-time release data as the docs.
-
-## Contributing
-
-1. Edit markdown files in `src/content/docs/`
-2. Add YAML frontmatter with a `title` field
-3. Use [Starlight syntax](https://starlight.astro.build/guides/authoring-content/) for special elements
-4. Reference images with absolute paths: `/assets/image.png`
-5. Internal links use extensionless format: `/installation` (not `/installation.md`)
-
-## Beta Documentation
-
-Beta can be worked on from the `beta` branch of the repo and preview on [beta.music-assistant.io](https://beta.music-assistant.io).
 
 ---
 

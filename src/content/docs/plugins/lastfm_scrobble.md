@@ -6,7 +6,7 @@ pluginGroup: scrobbling
 
 # LastFM Scrobbler <img src="/assets/icons/audioscrobbler-icon.svg" alt="Preview image" style="width: 126px; float: right;"  loading="lazy" />
 
-Music Assistant has the ability to <a href="https://www.collinsdictionary.com/dictionary/english/scrobble" target="_blank" rel="noopener noreferrer">scrobble</a> to <a href="https://www.last.fm/" target="_blank" rel="noopener noreferrer">LastFM</a> or <a href="https://libre.fm/" target="_blank" rel="noopener noreferrer">LibreFM</a>. Contributed and maintained by <a href="https://github.com/wjzijderveld" target="_blank" rel="noopener noreferrer">Willem-Jan Zijderveld</a>
+Music Assistant has the ability to <a href="https://www.collinsdictionary.com/dictionary/english/scrobble" target="_blank" rel="noopener noreferrer">scrobble</a> to <a href="https://www.last.fm/" target="_blank" rel="noopener noreferrer">LastFM</a> or <a href="https://libre.fm/" target="_blank" rel="noopener noreferrer">LibreFM</a>. Contributed by <a href="https://github.com/wjzijderveld" target="_blank" rel="noopener noreferrer">Willem-Jan Zijderveld</a>
 
 ## Features
 
@@ -22,7 +22,7 @@ For LastFM, Music Assistant includes the required API credentials. You do not ne
 - The UI will indicate a successful login. Ensure to click SAVE to complete the configuration
 
 > [!NOTE]
-> The LastFM authorization callback uses the Music Assistant Base URL from [**Settings → System → Webserver**](/settings/core/#webserver). If authorization does not return to Music Assistant, set the Base URL to the same URL that you use to open Music Assistant in your browser.
+> The LastFM authorization callback uses the Music Assistant **Internal URL** from the **Music Assistant URL** card in [**Settings → System → Network**](/settings/core/#music-assistant-url). If authorization does not return to Music Assistant, set the Internal URL to the same URL that you use to open Music Assistant in your browser.
 
 For LibreFM, or to use your own LastFM API application, open the advanced settings and enter the API Key and Shared secret before authorizing. LibreFM always requires custom API credentials.
 

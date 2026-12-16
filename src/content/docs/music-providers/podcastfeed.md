@@ -4,7 +4,7 @@ title: "Podcast RSS Feed"
 
 # Podcast RSS Feed <img src="/assets/icons/rss-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for streaming podcasts from RSS feeds. Contributed and maintained by <a href="https://github.com/saeugetier" target="_blank" rel="noopener noreferrer">saeugetier</a>
+Music Assistant has support for streaming podcasts from RSS feeds.
 
 Every podcast is published as an RSS feed, which is simply a web address listing the episodes and where the audio for each one sits. Podcast apps all work from these feeds, and most podcasts publish theirs openly.
 
@@ -29,10 +29,11 @@ This source follows one feed, which means one podcast. To follow several podcast
 ### Other
 
 - Reads a standard podcast RSS feed from a web address you provide
+- Transcripts are shown for episodes where the podcast publisher provides one
 
 ## Configuration
 
-In the Generic Settings add the full address of the podcast's RSS feed, including the `https://`.
+In the General Settings add the full address of the podcast's RSS feed, including the `https://`.
 
 Most podcasts publish their feed address somewhere on their own website, and podcast directories list it as well.
 
