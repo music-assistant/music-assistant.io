@@ -21,7 +21,7 @@ The audio is not held in the figurine. It sits on a server, and TeddyCloud is th
 | Lyrics Supported | No |
 | [Endless Mix](/ui/#track-menu) | No |
 | Maximum Stream Quality | Opus 96kbps |
-| Login Method | None |
+| Login Method | None or Password |
 
 ### Other
 
@@ -36,10 +36,12 @@ The audio is not held in the figurine. It sits on a server, and TeddyCloud is th
 The following is needed to setup this provider:
 
 - <b>Server.</b> A server URL (e.g. `http://teddycloud.local` or `http://192.168.1.50:8080` for a local server) of a TeddyCloud instance. Include the port if it is not on 80
+- <b>Username and Password.</b> Only needed when the login for the TeddyCloud web interface is turned on. Enter the username and password of a TeddyCloud user. Leave both empty otherwise
 
 ## Known Issues / Notes
 
 - Series, episode and artwork come from TeddyCloud's tonies.json data — custom or unrecognised Tonies are still playable but show a generic title and no cover
+- With the TeddyCloud login turned on, TeddyCloud blocks logins for 10 minutes after 5 failed attempts. If Music Assistant reports this, wait 10 minutes before trying again
 - Tonies configured to stream from an external live source are skipped, as there is no stored file to serve
 - Your place in a story is not shared with the Toniebox. Music Assistant keeps its own position and the box keeps its own, so a story started on one does not resume where it left off on the other. Nothing is written back to TeddyCloud
 - A Tonie's chapter marks and its story names come from two different places. Where they cannot be lined up with confidence the chapters are numbered instead of named, rather than risk a name landing on the wrong story
