@@ -5,7 +5,7 @@ description: Documentation for using the Jellyfin music source
 
 # Jellyfin <img src="/assets/icons/jellyfin-logo.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for Jellyfin servers. This component was contributed by <a href="https://github.com/lokiberra" target="_blank" rel="noopener noreferrer">lokiberra</a> and is maintained by <a href="https://github.com/afeldman1" target="_blank" rel="noopener noreferrer">afeldman1</a>.
+Music Assistant has support for Jellyfin servers.
 
 Jellyfin is a free, open source media server you run on your own hardware. It catalogues the music, films and other media you already have and streams them to apps on your devices, with nothing held on someone else's servers.
 
