@@ -40,6 +40,8 @@ Enter a name and choose a source mode:
 - **From selected sources**: choose individual tracks, albums, saved playlists, and folders from file-based music sources. Tracks and albums can also come directly from your music sources. The playlist draws from those items rather than finding similar music.
 - **Discover mode**: use one or more seed items (tracks, artists, albums, or playlists) and fetch similar content from supported music sources.
 
+![Create Smart Playlist dialog with From selected sources selected](/assets/screenshots/smart_playlist/create_smart_playlist_selected_sources.png)
+
 ## Rule model
 
 Smart playlists use include/exclude style rules. In **From my library** and **From selected sources** modes they are added with **Add a rule**, and in **Discover mode** with **Add a filter**:
@@ -131,6 +133,8 @@ Choose any combination of tracks, albums, saved playlists, and folders, then add
 Some providers do not supply all the metadata needed for every filter. Where a rule cannot be checked, the track is kept. Playlists must be saved in your library before they can be used as sources; individual tracks and albums can also be chosen directly from providers. A dynamic source playlist supplies its own changing sample, rather than a complete list. Individual provider tracks are cached for up to three hours.
 
 Enable **Preserve album and playlist track order** to shuffle the sources each time while keeping each album and playlist in its own track order. Filters remove tracks without reshuffling the rest, and duplicates are kept only at their first occurrence. This mode prepares the full matching tracklist without the dynamic sample limit; audio is streamed as needed, and no endless mix is generated. Dynamic playlists cannot be used as sources in this mode. Queue shuffle can override the order. You can only enable this option when all saved sources are visible to your account.
+
+![Two albums selected with album and playlist track order preserved](/assets/screenshots/smart_playlist/selected_sources_album_order.png)
 
 Folders include music tracks that have been synced to the library, including tracks in subfolders. In ordered mode, albums found in folders are shuffled as groups, with their tracks ordered by disc and track number. Tracks without sufficient album or track information, or without a matching local album folder, are grouped by folder and sorted by filename. Recognized disc subfolders stay together in disc-number order. Album matching is best effort when a track has copies from multiple sources. Audiobooks and podcasts are not supported as folder sources.
 
