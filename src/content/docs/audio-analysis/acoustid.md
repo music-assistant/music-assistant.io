@@ -39,6 +39,7 @@ For each analysed track:
 - **MusicBrainz Recording Id** — A unique identifier for the recording
 - **ISRC(s)** — Stands for International Standard Recording Code, a unique 12-character alphanumeric code assigned by labels and distributors to identify specific sound recordings. Having one linked to a track improves matching against streaming providers that expose ISRC in their catalogue
 - **MusicBrainz Artist Id(s)** — A unique identifier for an artist. These are only written to file tags (see the *Write tags back* setting)
+- **Title and artists** — Only for a track from [Local files](/music-providers/local-files/) that is missing them: a file without a `title` tag or without an artist gets them from the recording, see [Files Without Tags](/music-providers/local-files/#files-without-tags)
 
 For each analysed album, once enough of its tracks have been identified:
 
@@ -46,7 +47,7 @@ For each analysed album, once enough of its tracks have been identified:
 
 ## When analysis runs
 
-- During the nightly audio-analysis scan, around local midnight. Tracks from [Local files](/music-providers/local-files/) sources only, including those on a network share
+- During the nightly audio-analysis scan, around local midnight. Tracks from [Local files](/music-providers/local-files/) sources only, including those on a network share. Files that MA found no artist for go first
 - During playback of an eligible track. Local files are always eligible; streaming-provider tracks are eligible when *Analyse tracks from streaming providers* is enabled and the track is in the MA library
 
 Large libraries may take several nights to work through. A well tagged library will see almost nothing happen, because any track that already carries a MusicBrainz Recording Id or an ISRC is skipped. Tracks from streaming services are picked up gradually as you play them rather than all at once.

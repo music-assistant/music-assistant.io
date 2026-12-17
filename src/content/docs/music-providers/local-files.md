@@ -431,6 +431,21 @@ An album whose files do have an `album` tag is looked up on MusicBrainz as well 
 
 </details>
 
+A file that has no `title` tag and that MA found no artist for can still get its name from its sound. With [AcoustID Lookup](/audio-analysis/acoustid/) enabled, MA takes the title and artists of the recording that AcoustID recognises in the file. A file such as `track07.mp3` in a folder of loose tracks then shows up under its real name.
+
+<details>
+<summary>How MA names a file by its sound</summary>
+
+- AcoustID Lookup has to be enabled. It listens to your files in the nightly analysis, files without an artist first, and whenever you play one. The track gets its name at the next sync after that
+- MA only takes a name that AcoustID leaves no doubt about. A recording counts when it is about as long as your file and at least two submissions to AcoustID link it to this sound. All recordings that count must have the same title and the same artists, otherwise the file stays as it is
+- Your tags always win. A `title` tag stays as you wrote it, and a file only gets artists this way when it has none from a tag, its filename or its album
+- A version in the filename, such as `(Live)`, stays with the title
+- A file that has a `title` tag but no artist gets the artists of the recording, when AcoustID finds a recording with that title for its sound
+- A file gets a title and artists this way, never an album
+- To correct a name that is wrong, give the file a `title` and an `artist` tag
+
+</details>
+
 ---
 
 ## CUE Sheet Support
