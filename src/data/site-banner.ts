@@ -16,8 +16,9 @@ import { getCollection } from "astro:content";
  * `title` defaults to the post title, and `message` and `until` are optional.
  * `sitewide_banner: security` on its own also works. Only the newest post with
  * a banner is shown. A banner with `until` is left out of builds after that
- * day, and SiteBanner.astro also hides it in the browser from midnight UTC
- * after that day. The same field works on home-assistant.io and esphome.io.
+ * day, so it disappears with the first deploy after that day. It is not hidden
+ * in the browser, so the banner never shows and then vanishes as a page loads.
+ * The same field works on home-assistant.io and esphome.io.
  */
 export interface SiteBanner {
   /** Short bold lead, always shown. */
@@ -26,8 +27,6 @@ export interface SiteBanner {
   message?: string;
   /** The blog post that turned the banner on. */
   href: string;
-  /** The last day the banner is shown, as YYYY-MM-DD in UTC. */
-  until?: string;
 }
 
 export async function getSiteBanner(): Promise<SiteBanner | null> {
@@ -56,6 +55,6 @@ export async function getSiteBanner(): Promise<SiteBanner | null> {
     .sort((a, b) => b.date - a.date);
 
   if (!banners.length) return null;
-  const { date: _date, ...banner } = banners[0];
+  const { date: _date, until: _until, ...banner } = banners[0];
   return banner;
 }

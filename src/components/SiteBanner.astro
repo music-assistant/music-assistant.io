@@ -16,7 +16,7 @@ const siteBanner = await getSiteBanner();
 
 {
   siteBanner && (
-    <a class="site-banner" href={siteBanner.href} data-until={siteBanner.until}>
+    <a class="site-banner" href={siteBanner.href}>
       <svg
         class="icon"
         width="18"
@@ -66,14 +66,6 @@ const siteBanner = await getSiteBanner();
         // and page content make the right amount of room.
         const banner = document.querySelector(".site-banner");
         if (!banner) return;
-
-        // Hide the bar after its last day (UTC), even if the site hasn't been
-        // built again since then.
-        const until = banner.dataset.until;
-        if (until && new Date().toISOString().slice(0, 10) > until) {
-          banner.remove();
-          return;
-        }
 
         // Count banner clicks in Plausible, with the page the bar links to,
         // so we can see how much each banner is used.
