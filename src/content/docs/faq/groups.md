@@ -74,7 +74,7 @@ Both the members and this option can be changed later in the group settings on t
 
 ## Temporary Sync Group
 
-A temporary group joins other speakers to the speaker that is playing. Use the group button in the player bar, or the <a href="https://www.home-assistant.io/integrations/media_player/#action-media_playerjoin" target="_blank" rel="noopener noreferrer">media_player.join</a> and <a href="https://www.home-assistant.io/integrations/media_player/#action-media_playerunjoin" target="_blank" rel="noopener noreferrer">media_player.unjoin</a> actions in Home Assistant. As with group players, only the speakers that can play in sync with the one that is playing are offered.
+A temporary group joins other speakers to the speaker that is playing. Use the group button in the player bar, or the <a href="https://www.home-assistant.io/integrations/media_player/#action-media_playerjoin" target="_blank" rel="noopener noreferrer">media_player.join</a> and <a href="https://www.home-assistant.io/integrations/media_player/#action-media_playerunjoin" target="_blank" rel="noopener noreferrer">media_player.unjoin</a> actions in Home Assistant. As with group players, only the speakers that can play in sync with the one that is playing are offered. A player with [Hide this player in the user interface](/settings/individual-player/#general-settings) on is not offered.
 
 ### Features
 

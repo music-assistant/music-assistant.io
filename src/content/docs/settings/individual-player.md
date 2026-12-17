@@ -52,7 +52,7 @@ Some players (e.g. [MusicCast](/player-support/musiccast/) have [unique control 
 
 ## General Settings
 
-- <b>Hide this player in the UI.</b> This setting determines when the player will not be shown in the [Player List](/ui/#player-list) and other areas of the UI
+- <b>Hide this player in the user interface.</b> Leaves the player out of the [Player List](/ui/#player-list) and every other place where you pick a player, including the players offered to add to a group. A hidden player keeps working. It stays listed in a group it is already in, so you can take it out again, and the settings of a group still offer it as a member. Off by default, except for the web player or app of a device, which still shows on that device itself. To take a player out of use altogether, [disable it](#disabling-and-deleting-players)
 - <b>Expose this player to Home Assistant</b>. If disabled the player will not be imported into HA
 - <b>Icon.</b> A material design icon is used in some parts of the UI and this can be configured on a per player basis
 - <b>Play media overrides active group.</b> When this player is currently captured by an active group or sync session, an explicit Play Media command (e.g. starting a new playlist or track from Home Assistant) will release this player from the group/sync and play the new media directly on this player. Disable this to keep the legacy behaviour where Play Media is redirected to the group leader. Other commands (next/prev/pause/resume) are always forwarded to the group leader as they act on the existing playback
