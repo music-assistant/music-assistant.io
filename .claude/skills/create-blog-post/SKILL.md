@@ -1,11 +1,13 @@
 ---
 name: create-blog-post
-description: Use this if the user wants to convert a blog post from Google Docs markdown to the format used in the Music Assistant website.
+description: Use this if the user wants to convert a blog post from Google Docs markdown to the format used in the Music Assistant website, or wants to put a security, emergency, or other site-wide banner or alert on the website, or post live updates about an ongoing incident.
 ---
 
 # Create Blog Post
 
 Convert a draft markdown file into a properly formatted Music Assistant blog post.
+
+If the user asks for a security, emergency, or other site-wide banner or alert, or for live updates on an incident, follow the [Site-wide banners and live updates](#site-wide-banners-and-live-updates) section instead.
 
 ## Usage
 
@@ -295,6 +297,101 @@ This would create:
 
 - `www.music-assistant.io` and `music-assistant.io` links must be converted to relative paths (e.g., `https://www.music-assistant.io/foo` → `/foo`)
 - All other domains/subdomains → HTML `<a>` tags with `target="_blank" rel="noopener"`
+
+## Site-wide banners and live updates
+
+The banner across the top of every page is never added by editing the site's components. It's always turned on from a blog post, and it links to that post. If someone asks to put a security, emergency, or other important banner or alert on the website, tell them:
+
+1. The banner comes from a blog post. They write a post explaining what's happening and what readers need to do, then add `sitewide_banner` to its frontmatter.
+2. For an ongoing event, such as a security incident, the post can optionally be a live post. Readers then see a timeline of updates that the team adds as the event develops.
+
+Then help them write or update the post. If they don't have a post yet, ask for the content, or offer to draft one for them to review. Don't publish a banner that links to a placeholder post.
+
+The same frontmatter fields work on home-assistant.io and esphome.io.
+
+### Turn on the banner
+
+Add `sitewide_banner` to the post's frontmatter:
+
+```yaml
+sitewide_banner:
+  type: security
+  title: Critical security update
+  message: Update to Music Assistant 2.10.16 or later now.
+  until: 2026-12-17
+```
+
+- `type` (required): the banner's style. Only `security` is supported: HA Yellow with HA Black text, a warning icon, and a **More info** button. The build fails if the type is missing or unknown.
+- `title` (optional): the bold text at the start of the banner. Defaults to the post title. Keep it short, such as "Critical security update", because post titles are usually too long for a banner.
+- `message` (optional): one short sentence after the title that says what readers need to do. Use sentence case and end with a period.
+- `until` (optional): the last day the banner is shown, as `YYYY-MM-DD` in UTC. For example, for a banner that stays up for a week from a post dated December 11, use `until: 2026-12-17`. Without it, the banner stays until someone removes `sitewide_banner` from the post.
+
+`sitewide_banner: security` on its own also works, with the post title as the banner text.
+
+How the banner works:
+
+- The whole banner is one link to the post. On phones, it shows the full message over several lines rather than cutting it short.
+- Only one banner is shown at a time. If several posts have `sitewide_banner`, the post with the newest date wins. Live updates don't change which post that is.
+- The banner is set when the site is built. It appears or changes with the next deploy after the post is merged. A banner with `until` is left out of every build after that day, so it disappears with the first deploy after that day. If the banner must be gone at a set time, trigger a deploy then.
+- Removing the banner is a separate step from resolving the event. After a security incident is resolved, people still need to update, so keep the banner up until most people have. Then remove `sitewide_banner` or set `until`.
+- Each click on the banner sends a **Site Banner** event to Plausible, with a `link` property set to the post's URL.
+- The code is in `src/data/site-banner.ts` and `src/components/SiteBanner.astro`.
+
+### Make the post a live post (optional)
+
+A live post is updated as an event develops. It suits security incidents and outages, where the team posts what they know and adds more as they learn it. Use it only when updates are expected. A one-off announcement is a normal post.
+
+1. Add `live: true` and `status: ongoing` to the frontmatter.
+2. Write the post as usual. The content outside the updates is the summary: what happened, who is affected, and what readers need to do. Keep it current as the event develops.
+3. Wrap each update in a `live-update` block, with its time in UTC and an optional short title:
+
+   ```md
+   :::live-update{time="2026-12-11T14:30:00Z" title="Fix released"}
+   Music Assistant **2.10.16** is out with the fix.
+   :::
+   ```
+
+   Anything that works in a post works inside an update: formatting, lists, links, images, code blocks, and alerts such as `> [!NOTE]`.
+
+4. When the event is over, set `status: resolved` and add a final update that says so.
+
+How live posts work:
+
+- The updates show as a timeline below the summary, under an **Updates** heading, newest first. They can be written in any order in the file.
+- A **Live updates** pill shows above the title. A note above the timeline says the post will be updated as the event is ongoing. When the post is resolved, both change to say so.
+- Each update has its own link, such as `#update-20261211-143000`, so people can share a specific update.
+- The newest update sets the post's **Updated** time and moves the post up the blog list, where it shows the latest update's time and title. The post's URL and date never change.
+- Times are always UTC. Write them as `YYYY-MM-DDTHH:MM:SSZ`. Each update needs its own time: the build stops if two updates in a post have the same time, or if a post has updates without `live: true`.
+- The code is in `src/utils/live-updates.mjs`, with the pill, the **Updated** time and the timeline styles in `src/pages/blog/[...slug].astro`, and the blog card parts in `src/components/marketing/BlogCard.astro`.
+
+### Example
+
+A security post with a banner and live updates:
+
+```md
+---
+title: "Critical security update in Music Assistant 2.10.16"
+description: "Update Music Assistant to 2.10.16 now to fix a critical vulnerability."
+date: 2026-12-11T00:00:00.000Z
+authors:
+  - marcel
+tags:
+  - security
+live: true
+status: ongoing
+sitewide_banner:
+  type: security
+  title: Critical security update
+  message: Update to Music Assistant 2.10.16 or later now.
+  until: 2026-12-17
+---
+
+Please update Music Assistant to 2.10.16 now to fix a critical security vulnerability.
+
+:::live-update{time="2026-12-11T09:00:00Z" title="Fix released"}
+Music Assistant 2.10.16 is out with the fix.
+:::
+```
 
 ## Post-processing summary
 

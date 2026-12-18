@@ -32,6 +32,11 @@ authors:
   - marcel
 tags:
   - security
+sitewide_banner:
+  type: security
+  title: Critical security update
+  message: Update to Music Assistant 2.10.16 or later now.
+  until: 2026-12-17
 ---
 
 Please update your Music Assistant to 2.10.16 or 2.11.0rc6 now to fix critical security vulnerabilities.

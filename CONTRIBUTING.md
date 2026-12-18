@@ -412,6 +412,14 @@ markdown, and two things catch people out:
 - `<` starts a tag, so a bare `<100` breaks the build. Write `&lt;100`.
 - Every tag must be closed, so `<br>` must be `<br />`.
 
+## Site-wide banner and live posts
+
+The yellow banner at the top of every page is turned on from a blog post, not by editing a
+component. Add `sitewide_banner` to the post's frontmatter, with an optional `until` date to take
+it down automatically. For an ongoing event, such as a security incident, the post can also be a
+live post (`live: true`), with timestamped updates shown as a timeline. Both are explained, with
+an example, in `.claude/skills/create-blog-post/SKILL.md`.
+
 ## Anything else
 
 Ask on [Discord](https://discord.gg/kaVm8hGpne). A pull request that is not quite right is much
