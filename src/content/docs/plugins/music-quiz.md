@@ -31,7 +31,7 @@ Music Quiz is experimental. Its game types, settings, and behavior may change be
 
 ## Requirements
 
-- At least one configured music source containing playable tracks
+- At least one configured music source containing playable tracks, shared with **Everyone, including guests** (see [Music sources](#music-sources))
 - For **Venue mode**, an available, enabled Music Assistant player, stereo pair, or group
 - For **Remote mode**, the Sendspin provider must be available; each player also needs a device and browser that can play web audio
 - For **Music Timeline**, enough unique tracks with usable release years: one initial anchor plus one track per configured round
@@ -147,6 +147,8 @@ Every game requires at least one source. The source picker supports:
 - Genres from the Music Assistant library
 
 Music Assistant combines the tracks from all selected sources, removes duplicates, and randomly chooses unused tracks for the rounds. Choose sources with more unique tracks than the configured round count so unplayable items or missing metadata do not prevent the game from being created or continued.
+
+Music Quiz plays for its guests, so it can only play music from a music source that is shared with **Everyone, including guests**. Music that is only on a source shared with fewer people, such as a personal source set to **Only me**, can't be played in the quiz. A source an administrator adds is shared with everyone, including guests, from the start. See [Personal and shared music sources](/settings/user-management/#personal-and-shared-music-sources).
 
 ### Include similar music
 
