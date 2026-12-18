@@ -76,6 +76,7 @@ Everything can appear to work (volume changes, song info shows, the device respo
 - Apple TVs will be discovered but require pairing. In the player settings, **Start setup** displays a code on the screen of the Apple TV
 - If your player is going unavailable while still powered on then it may not be sending its keep alive message. A timeout can be configured for each player. Some users have reported they have needed to set it as long as one hour
 - If the AirPlay device incorrectly responds to change volume commands or randomly changes volume, try changing the `Volume control` option in the `Player controls` section and set it to `None`
+- If a volume change reverts after a few seconds, the device usually cannot reach Music Assistant's AirPlay remote service. Some devices, Sonos among them, wait for that service to confirm a volume change. It listens on TCP 39831, or the next free port up to 49830, and is announced over mDNS as service type `_dacp._tcp`. With the device on another VLAN, which is [not supported](/faq/networking/#checklist-my-players-are-not-being-discovered), the firewall must allow that port and your mDNS reflector must forward `_dacp._tcp`
 
 ### Technical notes
 
