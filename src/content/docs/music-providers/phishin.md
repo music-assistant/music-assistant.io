@@ -4,7 +4,7 @@ title: "Phish.in"
 
 # Phish.in <img src="/assets/icons/phish-logo.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for <a href="https://phish.in/" target="_blank" rel="noopener noreferrer">Phish.in</a>. This component is contributed and maintained by <a href="https://github.com/ozgav" target="_blank" rel="noopener noreferrer">Gavin</a>
+Music Assistant has support for <a href="https://phish.in/" target="_blank" rel="noopener noreferrer">Phish.in</a>.
 
 Phish.in provides a comprehensive platform for fans to discover, stream, and share live audience recordings of the band Phish, which is known for its improvisational rock music.
 

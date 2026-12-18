@@ -9,7 +9,7 @@ sidebar:
 **语言：** [English](/music-providers/netease-cloud-music/) | **中文**
 
 Music Assistant 已支持 <a href="https://music.163.com/" target="_blank" rel="noopener noreferrer">网易云音乐</a>。  
-由 <a href="https://github.com/xiasi0" target="_blank" rel="noopener noreferrer">xiasi0</a> 贡献与维护。
+由 <a href="https://github.com/xiasi0" target="_blank" rel="noopener noreferrer">xiasi0</a> 贡献。
 
 网易云音乐是中国大陆主要流媒体平台之一，提供中文曲库、推荐内容与歌词能力。
 
@@ -37,7 +37,7 @@ Music Assistant 已支持 <a href="https://music.163.com/" target="_blank" rel="
 
 - 支持搜索：歌曲、歌手、专辑、歌单
 - 支持同步：喜欢/收藏内容与用户歌单
-- 动态推荐/电台条目包括：每日推荐歌曲、每日推荐歌单、私人 FM、心动模式
+- 个性化推荐集中在「个性化推荐 Personal Recommendations」一个栏目：每日推荐歌曲、私人 FM、私人雷达、时光雷达、心动模式
 - 库同步当前按单向（网易云音乐 -> Music Assistant）使用
 
 ## 配置
@@ -50,7 +50,7 @@ Home Assistant 用户现在可以直接在应用商店中搜索 `NetEase Cloud M
 
 ### 扫码登录流程（网易云 App）
 
-1. 打开 **设置 -> 音乐源 -> 添加音乐源 -> 网易云音乐**。
+1. 打开 **设置 -> 音乐 -> 添加音乐源 -> 网易云音乐**。
 2. 将 **API base URL** 设置为你的本地 API 服务地址。
 3. 点击 **QR Login**，会弹出新的二维码页面。
 4. 使用 **网易云音乐 App** 扫码，并在 App 内确认登录。

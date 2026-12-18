@@ -9,7 +9,7 @@ sidebar:
 **语言：** [English](/music-providers/qqmusic/) | **中文**
 
 Music Assistant 已支持 <a href="https://y.qq.com/" target="_blank" rel="noopener noreferrer">QQ 音乐</a>。  
-由 <a href="https://github.com/xiasi0" target="_blank" rel="noopener noreferrer">xiasi0</a> 贡献与维护。
+由 <a href="https://github.com/duanyudan86" target="_blank" rel="noopener noreferrer">duanyudan86</a> 贡献。
 
 QQ 音乐是中国大陆最常用的流媒体音乐平台之一，拥有较完整的中文与国际曲库、歌单与推荐能力。
 
@@ -57,7 +57,7 @@ QQ 音乐是中国大陆最常用的流媒体音乐平台之一，拥有较完�
 
 ### 扫码登录流程
 
-1. 打开 **设置 → 音乐源 → 添加音乐源 → QQ 音乐**。
+1. 打开 **设置 → 音乐 → 添加音乐源 → QQ 音乐**。
 2. 使用 **QQ 音乐** App 扫描显示的二维码，并在 App 内确认登录。
 3. 等待设置完成。
 

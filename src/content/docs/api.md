@@ -4,13 +4,15 @@ title: "API"
 
 # API <img src="/assets/icons/api-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant provides a powerful API to control your music library, manage players, and stream audio. Whether you're building a custom interface, integrating with home automation, or creating a music app, the API gives you complete control.
+Music Assistant has an API to control your library, your players and their queues. The examples on this page work from a terminal with `curl`, or from Home Assistant automations with `rest_command`.
+
+Building a client, a dashboard or an integration of your own? <a href="https://contributors.music-assistant.io/api/" target="_blank" rel="noopener noreferrer">Build on the API</a> on the contributors site explains how to connect, sign in and keep up with changes to the API.
 
 The API documentation is automatically generated and available at http://YOUR_MA_SERVER_IP:8095/api-docs
 
 ## Before you start
 
-- Every request needs an authentication token. Create a long lived access token in the MA UI via [**Settings → Profile**](/settings/profile/#long-lived-access-tokens) and send it in the `Authorization: Bearer <token>` header (the examples below show a truncated token)
+- Every request needs an authentication token. Create a long lived access token in the MA UI via [**Settings → Profile → Security**](/settings/profile/#long-lived-access-tokens) and send it in the `Authorization: Bearer <token>` header (the examples below show a truncated token)
 - The `message_id` is any string of your choosing; it is echoed back in the response so you can match responses to requests
 - Each example below is shown in two forms: a `curl` command you can run from any terminal, and the equivalent Home Assistant <a href="https://www.home-assistant.io/integrations/rest_command/" target="_blank" rel="noopener noreferrer">rest_command</a> YAML for use in automations
 
@@ -356,18 +358,13 @@ rest_command:
 
 <details><summary>Refresh a podcast and play the latest episode</summary>
 
-Firstly, note that this only works with RSS based feeds such as podcastfeed (RSS), iTunes Podcasts, gPodder and Overcast. For others, they may already always return the latest episode on request. For yet others, it may not be possible to update the list more frequently due to caching of the episode list (e.g. Deezer, iHeartradio, Spotify, Storytel)
+A podcast's episode list is cached, so a new episode can take a while to show up. Fetching the episodes with `force_refresh` gets the list from the provider again, without any cache. The call returns once the new list is in, so the latest episode can be played right after it.
 
-Considerations:
-
-- The token has to belong to an admin user.
-- The `provider_instance_id` is shown in the provider's settings.
-- Nothing happens if podcast sync is turned off for that provider.
-- With many subscribed podcasts, 10 seconds may not be long enough for the sync to reach the one you want.
+The podcast is given by its id and provider, the same as in its URI: `library://podcast/2` is `item_id` `2` on provider `library`.
 
 ```yaml
 rest_command:
-  ma_sync_podcast:
+  ma_refresh_podcast_episodes:
     url: http://192.168.1.1:8095/api
     method: POST
     headers:
@@ -376,13 +373,16 @@ rest_command:
     payload: >
       {
         "message_id": "1",
-        "command": "music/sync",
+        "command": "music/podcasts/podcast_episodes",
         "args": {
-          "media_types": ["podcast"],
-          "providers": ["{{ provider_instance_id }}"]
+          "item_id": "{{ item_id }}",
+          "provider_instance_id_or_domain": "{{ provider }}",
+          "limit": 1,
+          "force_refresh": true
         }
       }
     content_type: 'application/json; charset=utf-8'
+    timeout: 60
 
   ma_play_podcast_latest:
     url: http://192.168.1.1:8095/api
@@ -396,7 +396,7 @@ rest_command:
         "command": "player_queues/play_media",
         "args": {
           "queue_id": "{{ queue_id }}",
-          "media": "{{ media }}",
+          "media": "library://podcast/{{ item_id }}",
           "start_item": "latest"
         }
       }
@@ -404,26 +404,23 @@ rest_command:
 
 script:
   ma_play_latest_podcast_fresh:
-    alias: Sync podcast and play latest episode
+    alias: Refresh podcast and play latest episode
     fields:
       queue_id:
         description: MA queue id (same as the player_id unless the player is grouped)
         required: true
-      provider_instance_id:
-        description: Provider instance to sync, e.g. podcastfeed--abc123
-        required: true
-      podcast_uri:
-        description: MA URI of the podcast, e.g. library://podcast/2
+      item_id:
+        description: Library id of the podcast, e.g. 2 for library://podcast/2
         required: true
     sequence:
-      - action: rest_command.ma_sync_podcast
+      - action: rest_command.ma_refresh_podcast_episodes
         data:
-          provider_instance_id: "{{ provider_instance_id }}"
-      - delay: "00:00:10"
+          item_id: "{{ item_id }}"
+          provider: library
       - action: rest_command.ma_play_podcast_latest
         data:
           queue_id: "{{ queue_id }}"
-          media: "{{ podcast_uri }}"
+          item_id: "{{ item_id }}"
 ```
 Example call:
 
@@ -431,8 +428,7 @@ Example call:
 action: script.ma_play_latest_podcast_fresh
 data:
   queue_id: 115ee854-3ac5-38c1-277d-7bdb4f3c126d
-  provider_instance_id: podcastfeed--abc123
-  podcast_uri: library://podcast/2
+  item_id: 2
 ```
 </details>
 

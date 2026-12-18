@@ -19,12 +19,10 @@ This is the last of the three Home Assistant pieces; it needs the [Home Assistan
 
 ## Configuration
 
-Before the Player Provider can be added the [Plugin](/ha-plugin/) must be installed. The following image shows what a successful installation looks like
+Before the Player Provider can be added the [Plugin](/ha-plugin/) must be installed. Once it is, **Settings → System → Home Assistant** shows the connection as **Connected**.
 
-![screenshot](/assets/screenshots/plugin-provider.png)
-
-- In Music Assistant, go to **Settings → Player Providers**, click **Add a player provider** and select `Home Assistant Media Players`
-- In the provider settings, select which players are desired to be utilised. These can be changed at any time.
+- In Music Assistant, go to **Settings → System → Home Assistant** and select **Add** on the **Home Assistant players** row, or go to **Settings → Players → Player support**, click **Add player support** and select `Home Assistant Media Players`
+- Choose which players to use under **Player entities**. After **Add** on the Home Assistant page this choice opens by itself, and **Choose** on the **Home Assistant players** row opens it again at any time.
 
 > [!CAUTION]
 > Features are most likely limited with these players. Always prefer a native player provider, if it exists in MA, as that is optimised
@@ -33,13 +31,13 @@ Before the Player Provider can be added the [Plugin](/ha-plugin/) must be instal
 
 Home Assistant Media Players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols). One of those differs here:
 
-- <b>[Output codec to use for streaming audio to the player](/settings/individual-player/#output-codec-to-use-for-streaming-audio-to-the-player).</b> Defaults to MP3 here rather than FLAC, as it has the broadest compatibility across Home Assistant player integrations
+- <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Starts on **High quality, compressed** here, as it has the broadest compatibility across Home Assistant player integrations
 
-Flow mode streams audio as a continuous flow rather than individual tracks, which avoids gaps between tracks. For HA media players flow mode is always used and there is no setting to turn it off, because the wide variation in HA player capabilities makes it the most reliable playback method.
+Home Assistant media players use **Continuous stream** as their [Playback method](/settings/individual-player/#playback-method) by default. This plays the queue as one long stream, so there are no gaps between songs. Home Assistant players vary a lot in what they can do, and this is the option that works on the most of them. You can change it to **Track by track, started by Music Assistant**.
 
 ### ESPHome Media Players
 
-Newer ESPHome based players such as the Voice PE are configured from the capabilities they report, so several of the settings above are set for you and do not appear. The output codec is fixed to what the device asks for, the HTTP profile is fixed to Profile 2, metadata injection is switched off, and the sample rates come from the device rather than the list above. Output channel mode and the low latency WAV setting are still available.
+Newer ESPHome based players such as the Voice PE are configured from the capabilities they report, so several of the settings above are set for you and do not appear. **Playback quality** offers only the level of the format the device asks for, metadata injection is switched off, and the sample rates come from the device rather than the list above. Output channel mode and **Playback quality for live sources** are still available; **Playback quality for radio** is not, as there is only one level.
 
 ### MA Natively Supported Media Players
 
@@ -51,5 +49,4 @@ If the player you imported also has a native Music Assistant provider, a notice 
 - Only players that support `play_media` can be used, other players will be filtered out
 - MA players will be filtered out
 - Synchronisation between this player type and any others is not possible
-- In order to support a greater number of players, different streaming profiles are available. If the player doesn't work, stops mid stream or has other playback issues then change the player setting `HTTP Profile used for sending audio` and try each option until the player works
 - There are regular reports of issues with the HA integrations `VLC Telnet` and `MPD`. If possible, avoid the use of players supplied by those integrations

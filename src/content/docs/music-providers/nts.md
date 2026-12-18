@@ -4,7 +4,7 @@ title: "NTS Radio"
 
 # NTS Radio <img src="/assets/icons/nts-icon.svg" alt="NTS logo" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for [NTS Radio](https://www.nts.live/). This component is contributed and maintained by <a href="https://github.com/mike-sheppard" target="_blank" rel="noopener noreferrer">Mike Sheppard</a>. This is an unofficial, best-effort implementation. NTS is not affiliated with or endorsed by this provider.
+Music Assistant has support for [NTS Radio](https://www.nts.live/). This is an unofficial, best-effort implementation. NTS is not affiliated with or endorsed by this provider.
 
 NTS is a free online radio station broadcasting from London. Its shows are hosted by DJs, artists and record collectors playing whatever they like, which tends towards music you will not hear on commercial radio.
 

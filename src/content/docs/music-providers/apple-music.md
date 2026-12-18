@@ -4,7 +4,7 @@ title: "Apple Music"
 
 # Apple Music <img src="/assets/icons/apple-music.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for <a href="https://music.apple.com/" target="_blank" rel="noopener noreferrer">Apple Music</a>! Contributed and maintained by <a href="https://github.com/MarvinSchenkel" target="_blank" rel="noopener noreferrer">MarvinSchenkel</a>
+Music Assistant has support for <a href="https://music.apple.com/" target="_blank" rel="noopener noreferrer">Apple Music</a>!
 
 Apple Music is Apple's subscription streaming service, with a catalogue of around 100 million songs plus curated playlists and stations. It is the same library you get in the Music app on an iPhone, iPad or Mac.
 
@@ -34,7 +34,8 @@ This source signs Music Assistant in to your Apple Music account, so your saved 
 
 - Searching the Apple Music catalogue
 - Browsing playlists organised in folders
-- Artist radio stations available via Browse and the [Discover view](/ui/#view---discover); live broadcast stations are not supported
+- Artist radio stations available via Browse and the [Discover view](/ui/#view---discover)
+- Live stations such as Apple Music 1 and Apple Music Club available via Browse and search. A live station uses the one stream of the account for as long as it plays. To play something else in another room, add a second Apple Music account
 - Similar tracks are supported, shown in the track detail view and available for Endless Mix
 - Similar artists are supported and shown in the artist detail view
 
@@ -44,7 +45,7 @@ This source signs Music Assistant in to your Apple Music account, so your saved 
 Click the **Authenticate with Apple Music** button, then in the pop-up window sign in with your Apple ID and give Music Assistant access to your Apple Music library. Everything needed is collected for you.
 
 > [!IMPORTANT]
-> For Apple to hand you back to Music Assistant afterwards, you have to be on Music Assistant's own web address while you do this — that is `http://<YOUR_MA_IP>:8095`. If you have installed Music Assistant as an app, that port has to be opened first, as described in the [core settings](/settings/core/#webserver). You can close it again once Apple Music is working.
+> For Apple to hand you back to Music Assistant afterwards, you have to be on Music Assistant's own web address while you do this — that is `http://<YOUR_MA_IP>:8095`. If you have installed Music Assistant as an app, that port has to be opened first, as described in the [network settings](/settings/core/#web-interface-and-api). You can close it again once Apple Music is working.
 
 [![Preview image](/assets/screenshots/apple-music-auth-0.png)](/assets/screenshots/apple-music-auth-0.png)
 

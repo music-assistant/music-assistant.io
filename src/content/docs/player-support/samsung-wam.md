@@ -4,7 +4,7 @@ title: "Samsung WAM"
 
 # Samsung WAM <img src="/assets/icons/samsung-wam.svg" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for Samsung's Wireless Audio Multiroom (WAM) speakers. This provider is contributed and maintained by [Oliver Stevens](https://github.com/Oliver-Stevens)
+Music Assistant has support for Samsung's Wireless Audio Multiroom (WAM) speakers.
 
 ## Features
 
@@ -19,26 +19,26 @@ Music Assistant has support for Samsung's Wireless Audio Multiroom (WAM) speaker
 
 ## Configuration
 
-1. In Music Assistant, go to **Settings → Player Providers**, click **Add a player provider** and select `Samsung WAM`.
+1. In Music Assistant, go to **Settings → Players → Player support**, click **Add player support** and select `Samsung WAM`.
 2. Your Samsung WAM speakers will be discovered automatically and will appear in the player list, usually within a minute.
 
 If a device does not appear, work through the [discovery checklist](/faq/networking/#checklist-my-players-are-not-being-discovered).
 
 ## Settings
 
-In addition to the [Player Provider Settings](/settings/player-provider/) when setting up this provider the following settings are available:
+In addition to the [Player Support Settings](/settings/player-provider/) when setting up this provider the following settings are available:
 
 - <b>Manual IP addresses for discovery.</b> Specify one or more IP addresses to add speakers that aren't discovered automatically. Only needed in non-standard network setups, for example, if your speakers are on a different subnet from the MA server.
 
 Samsung WAM players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols).
 
-WAM speakers always play the queue as one continuous stream, because they cannot queue the next track themselves. The stream starts at the first track's sample rate and only resamples later tracks upward, and there is no setting to change that. There is also no sample rates setting, as WAM speakers report their own support of 44.1kHz through to 192kHz at 16 or 24 bits.
+WAM speakers always play the queue as one continuous stream, because they cannot queue the next track themselves, so **Continuous stream** is the only option of their [Playback method](/settings/individual-player/#playback-method). The stream plays in the sample rate of its first track, and later tracks are converted to it. There is also no sample rates setting, as WAM speakers report their own support of 44.1kHz through to 192kHz at 16 or 24 bits.
 
-The HTTP profile and metadata injection settings are set by the provider and hidden, so they do not appear on WAM players.
+The metadata injection setting is set by Music Assistant and hidden, so it does not appear on WAM players.
 
 ## Known Issues / Notes
 
-- Flow mode is always active for WAM players as the WAM API does not support native URL enqueuing. All tracks are sent as a continuous stream, which is what enables gapless playback and crossfade.
+- WAM players always play a continuous stream, as the WAM API does not support native URL enqueuing. All tracks are sent as one stream, which is what enables gapless playback and crossfade.
 - MA cannot display track metadata for audio it didn't initiate. Bluetooth, AUX, Optical, TV SoundConnect, and externally-initiated Wi-Fi streams appear as active but without now-playing information. Volume and mute state are tracked normally for all sources.
 - The WAM API has no discrete stop command for URL playback. Stop is implemented as pause, so the player appears paused rather than idle after a stop command.
 - After pausing or stopping playback, MA shows the player as muted. Resuming playback unmutes automatically.

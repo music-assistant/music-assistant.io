@@ -4,7 +4,7 @@ title: "Radio Paradise"
 
 # Radio Paradise <img src="/assets/icons/radioparadise-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for <a href="https://radioparadise.com/" target="_blank" rel="noopener noreferrer">Radio Paradise</a> which allows easy addition of their radio stations to Music Assistant. Contributed and maintained by <a href="https://github.com/ozgav" target="_blank" rel="noopener noreferrer">Gavin</a>
+Music Assistant has support for <a href="https://radioparadise.com/" target="_blank" rel="noopener noreferrer">Radio Paradise</a> which allows easy addition of their radio stations to Music Assistant.
 
 Radio Paradise is a listener-supported internet radio station from California, running since 2000. Its channels are put together by hand rather than by an algorithm, carry no advertising, and stream at high quality including lossless FLAC.
 

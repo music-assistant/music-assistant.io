@@ -4,7 +4,7 @@ title: "Mamma Mi Radio"
 
 # Mamma Mi Radio <img src="/assets/icons/mamma-mi-radio-icon.png" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for <a href="https://github.com/florianhorner/mammamiradio" target="_blank" rel="noopener noreferrer">Mamma Mi Radio</a>, a self-hosted radio station whose hosts notice what is happening in your home and work it into the show. Contributed and maintained by <a href="https://github.com/florianhorner" target="_blank" rel="noopener noreferrer">Florian Horner</a>.
+Music Assistant has support for <a href="https://github.com/florianhorner/mammamiradio" target="_blank" rel="noopener noreferrer">Mamma Mi Radio</a>, a self-hosted radio station whose hosts notice what is happening in your home and work it into the show.
 
 Two Italian hosts. One very opinionated smart home. The App runs on your own hardware and puts out a continuous station: music, host talk, news flashes, and gloriously fake ads. The hosts are Italian characters who broadcast mostly in English, slipping into Italian for greetings, asides, and the occasional dramatic moment.
 

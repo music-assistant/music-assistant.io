@@ -4,7 +4,7 @@ title: "KION Music"
 
 # KION Music <img src="/assets/icons/kion-music-icon.svg" alt="Preview image" style="width: 50px; float: right;" loading="lazy" />
 
-Music Assistant has support for [KION Music](https://music.mts.ru) (MTS Music). Contributed and maintained by [TrudenBoy](https://github.com/TrudenBoy).
+Music Assistant has support for [KION Music](https://music.mts.ru) (MTS Music).
 
 KION Music is a music streaming service run by MTS (Mobile TeleSystems), one of the largest telecoms companies in Russia and the CIS.
 

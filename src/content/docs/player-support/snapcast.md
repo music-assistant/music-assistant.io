@@ -6,7 +6,7 @@ description: Details for the Snapcast Player Provider
 # Snapcast <img src="/assets/icons/snapcast-icon.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
 Music Assistant supports Snapcast, a powerful solution for synchronized multi-room audio streaming. Snapcast enables seamless playback across various devices, creating an immersive audio experience.
-Whether using Snapcast-compatible speakers or devices like the Raspberry Pi, synchronized audio playback can be enjoyed effortlessly. This component is contributed and maintained by <a href="https://github.com/Santiagosotoc" target="_blank" rel="noopener noreferrer">SantiagoSotoC</a>.
+Whether using Snapcast-compatible speakers or devices like the Raspberry Pi, synchronized audio playback can be enjoyed effortlessly. This component is contributed by <a href="https://github.com/Santiagosotoc" target="_blank" rel="noopener noreferrer">SantiagoSotoC</a>.
 
 MA includes a built-in Snapserver although an external server can also be used. The diagram below shows a possible combination of outputs. In the diagram a Raspberry Pi runs the server which communicates to MA and all of the clients. The server running Pi is also running Snapclient and is connected to a set of speakers. Then there is another Pi running Snapclient in another room, a phone running Snapdroid and a laptop running Snapweb.
 
@@ -19,7 +19,7 @@ MA includes a built-in Snapserver although an external server can also be used. 
 
 ## Configuration
 
-1. In Music Assistant, go to **Settings → Player Providers**, click **Add a player provider** and select `Snapcast`. This starts the built-in Snapcast server; no further server setup is needed. To use an external Snapcast server instead, enable `Show Advanced Settings` and enter its IP and port (see Settings below and note the version requirements in Known Issues / Notes).
+1. In Music Assistant, go to **Settings → Players → Player support**, click **Add player support** and select `Snapcast`. This starts the built-in Snapcast server; no further server setup is needed. To use an external Snapcast server instead, enable `Show Advanced Settings` and enter its IP and port (see Settings below and note the version requirements in Known Issues / Notes).
 2. Connect your players (clients) by pointing a browser or the Snapdroid app at `<YOUR_MA_IP_ADDRESS>:1780`. Each connected client appears in the MA player list.
 
 ## Settings
@@ -43,7 +43,7 @@ The Built-in Snapserver Settings appear while the built-in server is in use and 
 - <b>Snapserver chunk size.</b> How much audio the server reads from the source at a time before passing it to the encoder and sending it to the clients. The default is 26 ms and it can be set between 10 and 100. Some codecs need more data than others, FLAC needs around 26 ms, which is where the default comes from
 - <b>Snapserver initial volume.</b> The volume new clients start at. The default is 25
 - <b>Send audio to muted clients.</b> Off by default. Keeps a stream running to clients that are muted
-- <b>Snapserver default transport codec.</b> Options are FLAC (the default), OGG, OPUS and PCM
+- <b>Snapserver default transport codec.</b> Options are FLAC (the default), OGG, OPUS and PCM. It decides the [Playback quality](#player) of every Snapcast player
 
 One setting applies whichever server you use:
 
@@ -51,7 +51,10 @@ One setting applies whichever server you use:
 
 ### Player
 
-Snapcast players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols).
+Snapcast players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols). Snapcast does not stream over HTTP, so of those these players show only **Output channel mode**, **Playback quality** and **Playback method**:
+
+- <b>[Playback quality](/settings/individual-player/#playback-quality).</b> With the built-in Snapserver this has one fixed level, the one of the **Snapserver default transport codec**: FLAC is **Lossless, compressed**, PCM is **Lossless, uncompressed**, and OGG and OPUS are **High quality, compressed**. The other levels are greyed out with a note that the codec is set in the Snapcast provider settings. With an existing Snapserver there is no **Playback quality** setting
+- <b>[Playback method](/settings/individual-player/#playback-method).</b> **Continuous stream** is the only option, as Snapcast players always play the queue as one stream
 
 ## Known Issues / Notes
 

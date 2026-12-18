@@ -5,7 +5,7 @@ pluginGroup: incoming
 ---
 
 # AriaCast Receiver <img src="/assets/icons/ariacast_icon.svg" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
-The **AriaCast Receiver** plugin allows for streaming of high-quality audio wirelessly from Android devices to any Music Assistant player. This plugin was contributed and is maintained by [Lorenzo](https://github.com/AirPlr)
+The **AriaCast Receiver** plugin allows for streaming of high-quality audio wirelessly from Android devices to any Music Assistant player.
 
 > [!NOTE]
 > This plugin is still in an early stage of development. Functionality is limited and bugs may occur
@@ -13,8 +13,8 @@ The **AriaCast Receiver** plugin allows for streaming of high-quality audio wire
 --- 
 
 ## Configuration
-1. Add the **AriaCast Receiver** plugin via **Settings → Plugins → Add a plugin**.
-2. Choose the **Connected Music Assistant Player** that AriaCast audio should play on. The receiver announces itself to AriaCast senders under this player's name.
+1. Add the **AriaCast Receiver** plugin via **Settings → Music → Add a music source**.
+2. Choose the **Connected Music Assistant player** that AriaCast audio should play on. The receiver announces itself to AriaCast senders under this player's name.
 
 ## Usage
 1. Install the [AriaCast Android app](https://github.com/AriaCast/AriaCast-app/releases/latest).

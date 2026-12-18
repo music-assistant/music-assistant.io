@@ -4,7 +4,7 @@ title: "iTunes Podcast Search"
 
 # iTunes Podcast Search <img src="/assets/icons/itunes-podcast-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for <a href="https://podcasts.apple.com/us/browse" target="_blank" rel="noopener noreferrer">iTunes Podcast Searching</a>. Contributed and maintained by <a href="https://github.com/fmunkes" target="_blank" rel="noopener noreferrer">Fabian Munkes</a>
+Music Assistant has support for <a href="https://podcasts.apple.com/us/browse" target="_blank" rel="noopener noreferrer">iTunes Podcast Searching</a>.
 
 Apple's podcast directory is the largest index of podcasts on the internet, and the one the Podcasts app on an iPhone searches. Anyone publishing a feed can be listed in it, free of charge.
 
@@ -29,6 +29,7 @@ This source lets you search that directory from Music Assistant and add anything
 ### Other
 
 - Search for podcasts via the iTunes API
+- Transcripts are shown for episodes where the podcast publisher provides one
 
 ## Configuration
 

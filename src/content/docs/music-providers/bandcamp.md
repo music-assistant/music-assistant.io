@@ -4,7 +4,7 @@ title: "Bandcamp"
 
 # Bandcamp Music <img src="/assets/icons/bandcamp.svg" alt="Preview image" style="width: 70px; float: right;" loading="lazy" />
 
-Music Assistant has support for Bandcamp. Contributed and maintained by [ALERTua](https://github.com/ALERTua) and [teancom](https://github.com/teancom)
+Music Assistant has support for Bandcamp.
 
 Bandcamp is a shop and streaming site where artists and labels publish their own music and sell it directly to listeners. Most of the catalogue can be streamed for free before you decide to buy.
 

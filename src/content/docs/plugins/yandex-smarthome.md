@@ -10,6 +10,9 @@ This plugin adds your Music Assistant players to <a href="https://alice.yandex.r
 
 Once set up, you can say things like «Alice, pause in the kitchen» or «Alice, set volume to 50 in the kitchen» and Music Assistant will do it. No audio goes through Yandex — this only carries the commands.
 
+> [!NOTE]
+> From Music Assistant 2.11, this plugin comes from the [community catalog](/settings/marketplace/#the-community-catalog) and is maintained there by <a href="https://github.com/trudenboy" target="_blank" rel="noopener noreferrer">trudenboy</a>. A server that already has it set up [installs it from the community catalog by itself](/settings/marketplace/#something-moved-to-the-community-catalog), with its settings; to add it, [enable the community catalog](/settings/marketplace/#enabling-it) first. The full documentation, and the place to report a problem, is <a href="https://github.com/trudenboy/ma-provider-yandex-smarthome" target="_blank" rel="noopener noreferrer">github.com/trudenboy/ma-provider-yandex-smarthome</a>.
+
 > [!CAUTION]
 > This is an unofficial implementation and is not affiliated with or endorsed by Yandex.
 
@@ -86,7 +89,7 @@ Use this if Yaha Cloud is already linked to something else on your Yandex accoun
 
 Yandex talks to your Music Assistant server itself, so your server has to be reachable from the internet over HTTPS. The plugin still creates the skill for you:
 
-1. Add the **Yandex Smart Home** plugin and set the connection type to `direct`. Your **Base URL** ([**Settings → System → Webserver**](/settings/core/#webserver) → Base URL) needs to be an address reachable from the internet over HTTPS. If you would rather keep that pointing at your local address, put the public one in the plugin's own **External Base URL** setting instead — only Yandex will use it.
+1. Add the **Yandex Smart Home** plugin and set the connection type to `direct`. Your **Internal URL** ([**Settings → System → Network**](/settings/core/#music-assistant-url) → **Music Assistant URL** → Internal URL) needs to be an address reachable from the internet over HTTPS. If you would rather keep that pointing at your local address, put the public one in the plugin's own **External Base URL** setting instead — only Yandex will use it.
 2. Click **Auto-create Smart Home skill**. When it finishes, the form shows a Yandex link — open it, approve access, copy the long value that comes back into **Skill OAuth Token** and save.
 3. In the Yandex app go to **Devices → Add device → Smart Home** and pick your skill.
 

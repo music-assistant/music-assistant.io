@@ -6,7 +6,7 @@ pluginGroup: scrobbling
 
 # Listenbrainz Scrobbler <img src="/assets/icons/listenbrainz-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has the ability to <a href="https://www.collinsdictionary.com/dictionary/english/scrobble" target="_blank" rel="noopener noreferrer">scrobble</a> to <a href="https://listenbrainz.org" target="_blank" rel="noopener noreferrer">Listenbrainz</a>. Contributed and maintained by <a href="https://github.com/ijc" target="_blank" rel="noopener noreferrer">Ian Campbell</a>
+Music Assistant has the ability to <a href="https://www.collinsdictionary.com/dictionary/english/scrobble" target="_blank" rel="noopener noreferrer">scrobble</a> to <a href="https://listenbrainz.org" target="_blank" rel="noopener noreferrer">Listenbrainz</a>. Contributed by <a href="https://github.com/ijc" target="_blank" rel="noopener noreferrer">Ian Campbell</a>
 
 ## Features
 
