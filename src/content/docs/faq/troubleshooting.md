@@ -16,14 +16,15 @@ Open it with **Troubleshoot** in any of these places:
 - The top of a player's settings, or the ⋮ menu of a player
 - The ⋮ menu of a music source or plugin, or the message it shows when it has a problem
 
-It first asks what the problem is about: **A player**, **A music source or plugin** or **Something else**. Opened from a player, a music source or a plugin, it starts there. Players are offered when your role may change player settings, and music sources and plugins when you may manage them, such as the ones you added yourself.
+The troubleshooter is a series of dialog boxes and it first asks what the problem is about, which is either **A player**, **A music source or plugin** or **Something else**. If the troubleshooter is opened directly from a player, a music source or a plugin, then this first question is skipped. Players are only offered when your role allows you to change player settings, and music sources and plugins only when you may manage them, such as the ones you added yourself.
 
-A setting it suggests is filled in for you to check, and only changes when you save it.
+A suggested setting is filled in for you to check, and changes are applied when you save it.
 
 ### A player
 
-Pick the player, then what you notice. **Via** at the top names the [protocol](/settings/individual-player/#output-protocols) the suggestions are for, such as **Via AirPlay**: the one the player plays through now, or played through last.
+Choose the player, then the problem you're seeing. The suggestions apply to one [protocol](/settings/individual-player/#output-protocols), named at the top, such as **Via AirPlay**. This is the protocol the player is using now or, if it isn't playing, the one it used last.
 
+- <b>Nothing plays, or only noise.</b> Not every player can play every format, so this suggests the next lower **Playback quality**: from **Lossless, uncompressed** to **Lossless, compressed**, then to **High quality, compressed**. Radio and live sources which are set to the level the player can't play, or a higher one, are moved down to the new level too. If, after trying one level down, the player is still silent, then open the troubleshooter again to try a further level down. This option only appears while there's a lower level left to try, so it isn't offered for AirPlay
 - <b>Playback stutters, drops out or stops after a few seconds.</b> Suggests **Playback quality** on **High quality, compressed**, and the same for radio and live sources where they would otherwise stay lossless. A player in a group plays the audio its group leader fetches, so the leader gets the same change
 - <b>A pause or stop between tracks.</b> Suggests **Playback method** on **Continuous stream**. Not offered for players that always play one long stream, such as AirPlay and Snapcast
 - <b>Out of sync with other players or the TV.</b> Shows the delay setting of the protocol for you to set, such as **Audio synchronization delay correction** for AirPlay and Squeezelite or **Static playback delay (ms)** for Sendspin. A speaker connected to a TV, AV receiver or amplifier usually plays behind the rest: start from the delay of that device, such as 100 milliseconds, and adjust it until the speaker plays in sync. For a Sendspin player with at least one more Sendspin speaker to measure against, it first asks how you want to fix it: **Measure it with Speaker sync**, which opens that page, or **Set the delay by hand**. That question is left out where your browser cannot use the microphone, such as on a connection without HTTPS. Only offered for players that have such a setting
@@ -146,6 +147,8 @@ Matching items between streaming sources is challenging as they do not all provi
 If the player is found and starts playing but then crackles, skips or stops after a while, that is a different problem and is covered by the [dropout checklist](/faq/networking/#checklist-my-players-drop-out-or-stop-after-a-while). Start with the ping test there, which tells you within a few minutes whether your network is at fault. Note that a player can work perfectly in its manufacturer's own app and still drop out here, because those apps send audio a long way ahead and can hide network faults that Music Assistant cannot.
 
 If the player appears to start normally, with the progress bar advancing and the track details and artwork shown, but no sound comes out of it, check the <b>Published IP address</b> in the [Audio streaming](/settings/core/#audio-streaming) settings under **Settings → System → Network**. This is the address Music Assistant hands to players as the place to fetch audio from, so if it is set to something the player cannot reach on your network the player will sit there looking like it is playing while receiving nothing. The same symptom can come from anything else that blocks the audio connection back to the server, such as a firewall, separate VLANs, a guest network or "client isolation" on your Wi-Fi, or a VPN on the machine running Music Assistant. Even if discovery worked and the player appears normally in the list, that does not mean the audio can get through, so work through [Networking Basics](/faq/networking/) if any of those apply to you.
+
+If one player stays silent or plays only noise while your other players play fine, it may not take the format Music Assistant sends it. Pick **Nothing plays, or only noise** in the [troubleshooter](#a-player), which tries the next **Playback quality**.
 
 For a player that is missing or will not start at all, read on.
 
