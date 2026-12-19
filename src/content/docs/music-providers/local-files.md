@@ -399,7 +399,7 @@ A music file without an `album` tag joins the album of the other files in its fo
 
 </details>
 
-A folder in which no file has an `album` tag can still become an album. MA looks up the name of the folder on MusicBrainz and only takes a release when its track list is exactly the files in the folder. An album on several discs, with its files in disc folders such as `CD1` and `CD2`, is looked up as one album. The files then get the album with its year and album artist, and the titles, artists and track numbers they are missing. A folder with one track too many or too few stays a folder of loose tracks.
+A folder in which no file has an `album` tag can still become an album. MA looks up the name of the folder on MusicBrainz and only takes a release when its track list is exactly the files in the folder. An album on several discs, with its files in disc folders such as `CD1` and `CD2`, will also be looked up as one album. The files then get the album with its year and album artist, and the titles, artists and track numbers they are missing. A folder with one track too many or too few stays a folder of loose tracks.
 
 <details>
 <summary>How MA recognises an album when no file has an album tag</summary>
