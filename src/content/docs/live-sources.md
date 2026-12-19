@@ -78,3 +78,34 @@ data:
 ```
 
 Renaming an input, a source or a player changes these names, so update the automations that use them.
+
+### Starting a Live Source with Play Media
+
+You can also start a live source with `media_player.play_media` or the [Music Assistant play_media action](/faq/massplaymedia/), using its URI instead of its name. A URI doesn't change when you rename the source or the player, so automations that use one keep working.
+
+The URI of a live source looks like this:
+
+```
+<provider>://audio_source/<source id>
+```
+
+The easiest way to get the exact URI is to let Music Assistant show it to you:
+
+1. Start the live source on a player from Music Assistant, as described in [Finding and Starting a Live Source](#finding-and-starting-a-live-source)
+2. In Home Assistant, go to **Developer tools → States** and open the `media_player` entity of that player
+3. Copy the value of `media_content_id`. That is the URI of the live source
+
+For a VBAN Receiver the URI looks like `vban_receiver--zTriVEBK://audio_source/main`. The part before `://` is the ID of that VBAN Receiver, and is different on every system. Here's an example:
+
+```yaml
+action: media_player.play_media
+target:
+  entity_id: media_player.living_room
+data:
+  media_content_id: vban_receiver--zTriVEBK://audio_source/main
+  media_content_type: music
+```
+
+A live source plays on its own: it can't be enqueued with other media or combined with them in one action. To start a live source by its name, use `media_player.select_source` as shown above.
+
+If you added the VBAN Receiver more than once, each one has its own ID, so make sure you copy the URI of the one you want.
