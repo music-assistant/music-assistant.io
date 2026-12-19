@@ -18,7 +18,7 @@ Open it with **Troubleshoot** in any of these places:
 
 The troubleshooter is a series of dialog boxes and it first asks what the problem is about, which is either **A player**, **A music source or plugin** or **Something else**. If the troubleshooter is opened directly from a player, a music source or a plugin, then this first question is skipped. Players are only offered when your role allows you to change player settings, and music sources and plugins only when you may manage them, such as the ones you added yourself.
 
-A setting it suggests is filled in for you to check, and only changes when you save it.
+A suggested setting is filled in for you to check, and changes are applied when you save it.
 
 ### A player
 
