@@ -31,7 +31,7 @@ Music Assistant talks to the lights directly over your local network, so no LIFX
 - Music Assistant searches the network for LIFX lights. If some are not found, enter your network's broadcast address (for example `192.168.1.255`) or the lights' IP addresses and search again
 - Pick the lights that should react to music, and how to turn them into light players: one per LIFX room (default), one with all the lights, or one per light
 - Click SAVE to complete configuration. Each player appears as a Light player
-- Join a LIFX light player to any active Sendspin player or group and the lights will start reacting to the music
+- Join a LIFX light player to any active Sendspin player or group, with the group button in the player bar, and the lights will start reacting to the music. A light player is not in the [player list](/ui/#player-list), as nothing can be played on it
 
 ### Settings
 

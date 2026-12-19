@@ -58,7 +58,7 @@ Music Assistant is open source, and code is welcome: a fix, a new music source, 
 
 If you'd like to support the project financially, the best way is to subscribe to [Home Assistant Link](https://www.nabucasa.com/link/). It's an optional service from Nabu Casa, the commercial partner of the [Open Home Foundation (OHF)](https://www.openhomefoundation.org/), and the subscription funds the OHF and all its projects, including Music Assistant.
 
-You can also support the project by buying <a href="https://store.openhomefoundation.org/" target="_blank" rel="noopener noreferrer">merchandise from the official Open Home Foundation store</a> and officially branded <a href="https://www.home-assistant.io/" target="_blank" rel="noopener noreferrer">Home Assistant hardware</a>.
+You can also support the project by buying <a href="https://store.openhomefoundation.org/" target="_blank" rel="noopener noreferrer">merchandise from the official Open Home Foundation store</a> and officially licensed <a href="https://www.home-assistant.io/products/" target="_blank" rel="noopener noreferrer">Home Assistant hardware</a>.
 
 Appreciate a particular source, player or plugin? Its page in these docs names the developer who contributed it, and many have a sponsor or donation link on their GitHub profile. The core team is listed on the [Home Page](/#community).
 

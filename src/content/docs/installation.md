@@ -149,6 +149,8 @@ To put the frontend behind a [reverse proxy](/faq/networking/#the-jargon-transla
 
 **Streaming to players.** MA streams audio over a separate port, TCP **8097** by default, and players must be able to reach the server on it. If 8097 is occupied the next port is tried, and so on. The server also needs players to reach its web interface by IP address over HTTP — check the server log at startup to confirm it detected the right local IP.
 
+**AirPlay remote service.** AirPlay players connect back to the server on TCP **39831** to report volume changes and remote commands. If 39831 is occupied the next free port up to 49830 is used. Players find it through the mDNS service type `_dacp._tcp`. A Sonos playing over AirPlay waits for this service to confirm a volume change, so when it cannot reach it the volume reverts after a few seconds.
+
 **Adding your music.** No music sources are installed initially. Add [each one you want](/faq/listen-to/) from the MA settings.
 
 **Your players.** The AirPlay, Chromecast, DLNA, Sendspin and Sonos player providers are added automatically on first install, and all except Sendspin can be deleted if you have no players using those protocols. If the players you own are not covered by those, see [what you can stream to](/faq/stream-to/).

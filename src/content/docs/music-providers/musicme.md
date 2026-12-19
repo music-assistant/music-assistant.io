@@ -35,7 +35,7 @@ This source signs Music Assistant in to your MusicMe account and makes the catal
 
 ### Other
 
-- Searching the MusicMe catalogue is possible, with a fallback to the MusicMe web search for niche queries
+- Searching the MusicMe catalogue is possible
 - Browse is available to explore new releases (by genre), top artists, and thematic radios
 - Personalized recommendations (featured content, new releases, top artists, radios) appear in the Recommendations section on the Home screen
 - Top tracks per artist are derived from their most recent albums

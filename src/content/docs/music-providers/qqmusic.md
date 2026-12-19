@@ -6,8 +6,7 @@ title: "QQ Music"
 
 **Language:** **English** | [中文](/music-providers/qqmusic-zh/)
 
-Music Assistant has support for <a href="https://y.qq.com/" target="_blank" rel="noopener noreferrer">QQ Music</a>.  
-Contributed and maintained by <a href="https://github.com/duanyudan86" target="_blank" rel="noopener noreferrer">duanyudan86</a>.
+Music Assistant has support for <a href="https://y.qq.com/" target="_blank" rel="noopener noreferrer">QQ Music</a>.
 
 QQ Music is one of the most widely used streaming music platforms in Mainland China, offering a large Chinese-language and international catalog, playlists, and personalized recommendations.
 
