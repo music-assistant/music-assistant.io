@@ -113,4 +113,4 @@ A live source plays on its own, so it can't be enqueued with other media or comb
 The inputs of a speaker, such as the line-in or TV input of a Sonos speaker, don't have a URI like this, because Music Assistant doesn't play them itself. Use `media_player.select_source` for those.
 
 > [!NOTE]
-> **The VBAN Receiver** works the same way. Its source ID is always `main`, and the part before `://` is the ID of that VBAN Receiver, which is different on every system, for example `vban_receiver--zTriVEBK://audio_source/main`. If you added the VBAN Receiver more than once, each one has its own ID, so make sure you copy the URI of the one you want.
+> **Providers you can add more than once**, such as the VBAN Receiver, have a different provider part in their URIs. Instead of just the provider's name, the part before `://` is the ID of that copy of the provider, which is different on every system. For example, the URI of a VBAN Receiver looks like `vban_receiver--zTriVEBK://audio_source/main`. Each copy has its own ID, so make sure you copy the URI of the one you want.
