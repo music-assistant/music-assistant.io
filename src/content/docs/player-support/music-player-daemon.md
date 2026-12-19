@@ -6,6 +6,8 @@ description: A Description of the MPD Player Provider
 
 Music Assistant has support for devices running <a href="https://www.musicpd.org/" target="_blank" rel="noopener noreferrer">Music Player Daemon (MPD)</a>.
 
+This provider plays Music Assistant's music on MPD. To play the music library and stored playlists of an MPD server in Music Assistant instead, add the [MPD Library](/music-providers/mpd-library/) music source.
+
 ## Features
 
 - Stream music from Music Assistant to any device running MPD

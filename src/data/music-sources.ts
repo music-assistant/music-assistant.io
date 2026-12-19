@@ -399,6 +399,12 @@ export const MUSIC_SOURCES: MusicSource[] = [
     categories: ["radio"],
   },
   {
+    name: "MPD Library",
+    slug: "music-providers/mpd-library",
+    icon: "/assets/icons/mpd-icon.svg",
+    categories: ["own-files"],
+  },
+  {
     name: "MusicMe",
     slug: "music-providers/musicme",
     icon: "/assets/icons/musicme-icon.svg",
