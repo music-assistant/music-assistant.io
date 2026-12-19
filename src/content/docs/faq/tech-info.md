@@ -40,10 +40,10 @@ Album gain keeps the relative loudness between the tracks of an album intact, so
 
 - The track is playing as part of an album that was queued as an album. A single track added to the queue, or a playlist that happens to contain the track, uses track gain
 - Repeat mode is not set to repeat a single track
-- An album loudness value is available for the track
+- The album has a loudness value
 - The method is one that uses measurements, so not **Fixed gain**
 
-Album loudness only ever comes from file tags or a music provider. MA's own measurement covers the individual track, so a library with no album gain tags normalizes per track. Which of the two was used is shown for the current track in the [Audio Pipeline](/audiopipeline/) view.
+The album's loudness comes from its album gain tags or from the music provider. Without those, MA works it out from the loudness of the album's tracks in the queue, once tracks covering nearly all of their playing time have a value from their tags, the music provider or MA's own measurement. Until then the method decides what happens. **Automatic** plays each track at its own level, **Measured loudness** plays the album's tracks unadjusted, and **Fallback fixed gain** plays them all at the fixed gain, so they keep their balance. An album that started playing without its loudness plays to its end that way, and gets one level for all of its tracks the next time you play it. The [Audio Pipeline](/audiopipeline/) view shows whether the current track is playing at its own level or the album's.
 
 ### More technical details
 
