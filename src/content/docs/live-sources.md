@@ -108,7 +108,7 @@ data:
   media_content_type: music
 ```
 
-A live source plays on its own: it can't be enqueued with other media or combined with them in one action. To start a live source by its name, use `media_player.select_source` as shown above.
+A live source plays on its own, so it can't be enqueued with other media or combined with them in one action. To start a live source by its name, use `media_player.select_source` as shown above.
 
 The inputs of a speaker, such as the line-in or TV input of a Sonos speaker, don't have a URI like this, because Music Assistant doesn't play them itself. Use `media_player.select_source` for those.
 
