@@ -18,7 +18,7 @@ Connecting your account puts your KION library and the wider catalogue inside Mu
 > Without a subscription, the source's full-fledged operation is not guaranteed.
 
 > [!NOTE]
-> Full source documentation (RU/EN): **[trudenboy.github.io/ma-provider-kion-music](https://trudenboy.github.io/ma-provider-kion-music/)**
+> From Music Assistant 2.11, this source comes from the [community catalog](/settings/marketplace/#the-community-catalog) and is maintained there by <a href="https://github.com/trudenboy" target="_blank" rel="noopener noreferrer">trudenboy</a>. A server that already has it set up [installs it from the community catalog by itself](/settings/marketplace/#something-moved-to-the-community-catalog), with its settings; to add it, [enable the community catalog](/settings/marketplace/#enabling-it) first. The full documentation (RU/EN) is <a href="https://trudenboy.github.io/ma-provider-kion-music/" target="_blank" rel="noopener noreferrer">trudenboy.github.io/ma-provider-kion-music</a>, and the place to report a problem is <a href="https://github.com/trudenboy/ma-provider-kion-music" target="_blank" rel="noopener noreferrer">github.com/trudenboy/ma-provider-kion-music</a>.
 
 ## Features
 
