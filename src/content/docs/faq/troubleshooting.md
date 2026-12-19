@@ -22,7 +22,7 @@ A suggested setting is filled in for you to check, and changes are applied when 
 
 ### A player
 
-Pick the player, then what you notice. **Via** at the top names the [protocol](/settings/individual-player/#output-protocols) the suggestions are for, such as **Via AirPlay**: the one the player plays through now, or played through last.
+Choose the player, then the problem you're seeing. The suggestions apply to one [protocol](/settings/individual-player/#output-protocols), named at the top, such as **Via AirPlay**. This is the protocol the player is using now or, if it isn't playing, the one it used last.
 
 - <b>Nothing plays, or only noise.</b> Not every player can play every format, so this suggests the next lower **Playback quality**: from **Lossless, uncompressed** to **Lossless, compressed**, then to **High quality, compressed**. Radio and live sources which are set to the level the player can't play, or a higher one, are moved down to the new level too. If, after trying one level down, the player is still silent, then open the troubleshooter again to try a further level down. This option only appears while there's a lower level left to try, so it isn't offered for AirPlay
 - <b>Playback stutters, drops out or stops after a few seconds.</b> Suggests **Playback quality** on **High quality, compressed**, and the same for radio and live sources where they would otherwise stay lossless. A player in a group plays the audio its group leader fetches, so the leader gets the same change
