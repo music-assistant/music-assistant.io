@@ -422,7 +422,7 @@ An album whose files do have an `album` tag is looked up on MusicBrainz as well 
 <details>
 <summary>How MA completes an album with missing tags</summary>
 
-- MA treats the files in one folder and its disc folders that share the same `album` tag as one album. Files there without an `album` tag are added to it. When a folder holds two albums, each one is looked up separately, and files without an `album` tag are added to neither
+- MA treats the files in one folder and its disc folders that share the same `album` tag as one album. Files in that same folder but without an `album` tag are added to it. When a folder holds two albums, each one is looked up separately, and files without an `album` tag are added to neither
 - MA searches for the album tag and the artist that all files share, or for the album name alone when the files are by different artists
 - The same rules apply as for a folder without album tags: every file must be one track of the release, the album must be complete with nothing extra, and your tags always win
 - The `album` tag and an `album artist` tag stay as you wrote them, and so does the album artist in an `album.nfo` file in the album folder
