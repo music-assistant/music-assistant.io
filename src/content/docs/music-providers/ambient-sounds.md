@@ -36,7 +36,7 @@ This source gives Music Assistant users a small catalog of ambient sound loops, 
 
 ### Other
 
-- Every sound is a 30 second loop that is built to repeat seamlessly, so it can play indefinitely without audible seams
+- Every sound plays endlessly until it is stopped, without audible seams and without the need to turn on repeat
 - All sounds are calibrated to the same loudness (-14 LUFS), so switching between them does not change the perceived volume
 - Can be used as the audio overlay source for a queue, mixing ambient sound underneath the music
 
