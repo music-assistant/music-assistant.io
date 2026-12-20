@@ -8,6 +8,7 @@ description: Find and start audio that comes in live, such as the line-in of a s
 A live source is audio that comes into Music Assistant in real time from a device or app in your home, rather than from your library. For example:
 
 - The line-in of a [Sendspin device](/player-support/sendspin/#audio-inputs), with a record player or a microphone connected to it
+- The line-in, microphone or USB audio input of the machine running the [Local Audio app](/player-support/local-audio/#audio-input)
 - [Spotify Connect](/plugins/spotify-connect/) and the [AirPlay Receiver](/plugins/airplay-receiver/), which let the Spotify app or an Apple device play on your players
 - A stream from a PC, through the [VBAN Receiver](/plugins/vban-receiver/)
 
