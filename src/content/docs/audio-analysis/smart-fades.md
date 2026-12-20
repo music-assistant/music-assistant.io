@@ -31,6 +31,7 @@ Crossfade is a queue setting. Set it for all players in the [Playback settings](
 | Mode | Behaviour |
 | --- | --- |
 | **Standard Crossfade** | A simple time-based crossfade of a configurable duration. Used as a fallback when Smart Fades cannot run. |
+| **Level-triggered Crossfade** | Watches each outgoing track's volume drop to cue the next track, trims dead silence while keeping quiet intros intact, and supports asymmetric radio-style blends without needing the Smart Fades analysis provider. |
 | **Smart Crossfade** | Uses the Smart Fades analysis to choose a transition that suits each pair of tracks, as described above. |
 
 The duration used for Standard Crossfade (and as a fallback for Smart Crossfade) is set with "Standard crossfade duration (seconds)" in the Playback settings, which shows while Standard Crossfade is selected there.
@@ -59,4 +60,4 @@ If a server feels sluggish with Smart Fades, remove it under **Settings → Musi
 
 ## Same-album transitions
 
-Tracks from the same album are usually made to flow together, so by default Music Assistant skips crossfading between tracks of the same album. This applies to both Standard and Smart Crossfade. The behaviour can be overridden with the "[Allow crossfade between tracks from the same album"](/settings/playback/#crossfade) setting if cross-fading album-internal tracks is preferred.
+Tracks from the same album are usually made to flow together, so by default Music Assistant skips crossfading between tracks of the same album. This applies to all crossfade modes. The behaviour can be overridden with the "[Allow crossfade between tracks from the same album"](/settings/playback/#crossfade) setting if cross-fading album-internal tracks is preferred.
