@@ -35,8 +35,9 @@ The audio is not held in the figurine. It sits on a server, and TeddyCloud is th
 
 The following is needed to setup this provider:
 
-- <b>Server.</b> A server URL (e.g. `http://teddycloud.local` or `http://192.168.1.50:8080` for a local server) of a TeddyCloud instance. Include the port if it is not on 80
+- <b>Server.</b> A server URL (e.g. `http://teddycloud.local` or `http://192.168.1.50:8080` for a local server, or `https://teddycloud.example.com`) of a TeddyCloud instance. Include the port if it is not the default one (80 for http, 443 for https)
 - <b>Username and Password.</b> Only needed when the login for the TeddyCloud web interface is turned on. That login is off by default; it is turned on in the TeddyCloud web interface under Settings → General → Web login, by creating a user and then turning on "Require login for the web interface". Enter the username and password of that user here. Leave both empty otherwise
+- <b>Advanced - Verify SSL.</b> Enable to verify the certificate of SSL/TLS connections. This is on by default. Turn it off for a TeddyCloud served over https with a self-signed certificate
 
 ## Known Issues / Notes
 
