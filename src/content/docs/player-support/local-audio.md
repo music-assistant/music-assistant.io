@@ -21,7 +21,7 @@ The app appears in Music Assistant as a [Sendspin](/player-support/sendspin/) pl
 
 The app can also send audio from the machine it runs on to Music Assistant, such as a record player on a line-in, a microphone or a USB audio interface. The input then appears under **Live sources** in Music Assistant, like the input of any other [Sendspin device](/player-support/sendspin/#audio-inputs), and can play on any player, stereo pair or group. Nothing is captured until you play it.
 
-Input is off by default. On Home Assistant, set **Audio input** in the app's configuration:
+Input is off by default. On Home Assistant, set **Audio input** in the app's configuration to one of these options.
 
 - **audio_panel** uses the input chosen in the app's own **Audio** panel. Restart the app after changing it
 - **named_source** captures the PulseAudio source or sink named in **Input source name**, for an input the Audio panel does not offer. If the name is not found, the app's log lists the names it can use
