@@ -114,6 +114,12 @@ If you use a USB transmitter, change two settings on the `Squeezelite Settings` 
 
 Bluetooth adds a delay of its own, so a Bluetooth speaker can be heard a little behind your other speakers. If the player offers a **Static playback delay (ms)** setting, you can use it to bring the audio back into line. It corrects a steady delay rather than one that drifts, so it may not cure the problem entirely.
 
+## My Dante or AES67 Equipment
+
+<a href="https://github.com/salanki/spin2dante" target="_blank" rel="noopener noreferrer">spin2dante</a> plays Music Assistant on Dante and AES67 receivers, such as the amplifiers and processors of a whole-house or professional audio system. Each zone shows up in Music Assistant as a [Sendspin](/player-support/sendspin/) player and on the audio network as a Dante transmitter, and can also send AES67. Run one bridge for each zone, and group the zones in Music Assistant like any other players.
+
+It installs as a Home Assistant App or with Docker Compose on Linux. The bridge and the receivers need a shared PTP clock, which the Statime app from the same repository follows or provides. Both apps are marked experimental. It is a community project rather than part of Music Assistant, so raise anything you need help with on its own repository.
+
 ## My Browser
 
 <img src="/assets/label-easiest-noshadow.png" alt="easiest label" style="width: 64px;"  loading="lazy" />
