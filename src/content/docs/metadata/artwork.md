@@ -19,7 +19,7 @@ For tracks, embedded artwork will be attached to the track but it is only seen i
 
 Artwork from the music source always wins over artwork from online metadata providers. To change the artwork shown in the UI, a higher-quality image can be placed into the album or artist folder; the new image is picked up on the next library scan. Also the Images section of the Artist and Album view can be used to select the desired image. 
 
-> ![NOTE]
+> [!NOTE]
 > The fanart.tv provider can accept a Personal API Key. Refer to the [fanart.tv documentation](https://wiki.fanart.tv/General/personal%20api/) for the advantages of doing so
 
 ## Image variants
