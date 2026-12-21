@@ -83,7 +83,7 @@ A temporary group joins other speakers to the speaker that is playing. Use the g
 
 ### Known Issues / Notes
 
-- Only the speaker the others were joined to holds the queue. For example, player A has a queue and players B and C are joined to player A. If player A is switched off, players B and C stop too. Use a [group player](#group-players) if the group should keep its own queue
+- Only the speaker the others were joined to holds the queue. For example, player A has a queue and players B and C are joined to player A. When you take player A out of the group with the group button, players B and C keep the music: one of them takes over the queue and plays on if the music was playing, otherwise it is ready to resume where the music was. The music may stop for a moment while it takes over. The same happens when player A is switched off while its music plays or is paused. If its music is stopped, switching player A off leaves the music with player A, and players B and C stand alone. Use a [group player](#group-players) if the group should keep its own queue
 - Some player types may pause momentarily as a new speaker is joined
 - HA automations could be used to quickly create an often used group of players
 
