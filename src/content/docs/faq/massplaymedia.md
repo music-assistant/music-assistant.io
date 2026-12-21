@@ -34,6 +34,8 @@ Or a list of uris which can even be from different music sources
 
 ![image](/assets/screenshots/service-call/play6.png)
 
+You can also start a live source, such as the line-in of a Sendspin device, with its URI. A live source plays on its own, so it can't be in a list with other items. See [Starting a Live Source with Play Media](/live-sources/#starting-a-live-source-with-play-media) for how to find its URI.
+
 > [!NOTE]
 > The regular `media_player.play_media` service call also accepts all of the above but it cannot take multiple items
 

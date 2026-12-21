@@ -8,6 +8,7 @@ description: Find and start audio that comes in live, such as the line-in of a s
 A live source is audio that comes into Music Assistant in real time from a device or app in your home, rather than from your library. For example:
 
 - The line-in of a [Sendspin device](/player-support/sendspin/#audio-inputs), with a record player or a microphone connected to it
+- The line-in, microphone or USB audio input of the machine running the [Local Audio app](/player-support/local-audio/#audio-input)
 - [Spotify Connect](/plugins/spotify-connect/) and the [AirPlay Receiver](/plugins/airplay-receiver/), which let the Spotify app or an Apple device play on your players
 - A stream from a PC, through the [VBAN Receiver](/plugins/vban-receiver/)
 
@@ -78,3 +79,39 @@ data:
 ```
 
 Renaming an input, a source or a player changes these names, so update the automations that use them.
+
+### Starting a Live Source with Play Media
+
+You can also start a live source with `media_player.play_media` or the [Music Assistant play_media action](/faq/massplaymedia/), using its URI instead of its name. A URI doesn't change when you rename the source or the player, so automations that use one keep working.
+
+The URI of a live source looks like this:
+
+```
+<provider>://audio_source/<source id>
+```
+
+For the line-in of a [Sendspin device](/player-support/sendspin/#audio-inputs), the provider is always `sendspin` and the source ID is the ID of that device, for example `sendspin://audio_source/kitchen-sendspin`.
+
+The easiest way to get the exact URI is to let Music Assistant show it to you:
+
+1. Start the live source on a player from Music Assistant, as described in [Finding and Starting a Live Source](#finding-and-starting-a-live-source)
+2. In Home Assistant, go to **Developer tools → States** and open the `media_player` entity of that player
+3. Copy the value of `media_content_id`. That is the URI of the live source
+
+Here's an example that plays the record player connected to the line-in of a Sendspin device in the kitchen on the living room speaker:
+
+```yaml
+action: media_player.play_media
+target:
+  entity_id: media_player.living_room
+data:
+  media_content_id: sendspin://audio_source/kitchen-sendspin
+  media_content_type: music
+```
+
+A live source plays on its own, so it can't be enqueued with other media or combined with them in one action. To start a live source by its name, use `media_player.select_source` as shown above.
+
+The inputs of a speaker, such as the line-in or TV input of a Sonos speaker, don't have a URI like this, because Music Assistant doesn't play them itself. Use `media_player.select_source` for those.
+
+> [!NOTE]
+> **Providers you can add more than once**, such as the VBAN Receiver, have a different provider part in their URIs. Instead of just the provider's name, the part before `://` is the ID of that copy of the provider, which is different on every system. For example, the URI of a VBAN Receiver looks like `vban_receiver--zTriVEBK://audio_source/main`. Each copy has its own ID, so make sure you copy the URI of the one you want.

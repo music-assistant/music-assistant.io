@@ -66,6 +66,20 @@ Turn any Bluetooth speaker into a Music Assistant player using the Sendspin prot
 <img src="https://raw.githubusercontent.com/trudenboy/sendspin-bt-bridge/main/docs-site/public/screenshots/screenshot-dashboard-full.png" alt="Sendspin BT Bridge dashboard" style="width: 600px;"  loading="lazy" />
 
 *********************************
+## <a href="https://github.com/eknoes/toothspin" target="_blank" rel="noopener noreferrer">ToothSpin</a>
+
+Turns a USB Bluetooth dongle into a Bluetooth speaker for Music Assistant. Pair your phone with it like any other speaker, and whatever it plays shows up in Music Assistant as a live input that you can send to one speaker, a group or the whole house. Several phones can share one dongle, and the phone's volume buttons control the speakers. Runs as a Home Assistant App or in Docker/Podman. ToothSpin Standalone plays straight to Sendspin speakers without Music Assistant.
+
+<img src="https://raw.githubusercontent.com/eknoes/toothspin/main/docs/assets/screenshots/web-ui-light.png" alt="ToothSpin web UI" style="width: 300px;"  loading="lazy" />
+
+*********************************
+## <a href="https://github.com/salanki/spin2dante" target="_blank" rel="noopener noreferrer">spin2dante</a>
+
+Plays Music Assistant on Dante and AES67 receivers, such as the amplifiers and processors of a whole-house or professional audio system. Each zone shows up in Music Assistant as a Sendspin player and on the audio network as a Dante transmitter, and can also send AES67. Runs as a Home Assistant App or with Docker Compose on Linux, together with Statime for the shared PTP clock.
+
+<img src="https://raw.githubusercontent.com/salanki/spin2dante/master/docs/assets/spin2dante-logo-light.png" alt="spin2dante logo" style="width: 300px;"  loading="lazy" />
+
+*********************************
 ## <a href="https://github.com/eliseo-juan/mass-coverwall-card" target="_blank" rel="noopener noreferrer">Music Assistant Cover Wall Card</a>
 
 A responsive cover wall for the Home Assistant Sections view that displays your Music Assistant playlists, albums, or artists as a tap-to-play grid. Supports multiroom playback, 16 sort options, and a manual pinning mode to always keep your go-to covers front and center.
