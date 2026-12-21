@@ -1,0 +1,23 @@
+name: Rebuild on release
+
+on:
+  repository_dispatch:
+    types: [server-release]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  rebuild:
+    # The header badge shows the latest stable release, read when the site is built.
+    if: github.event_name == 'workflow_dispatch' || github.event.client_payload.channel == 'stable'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Rebuild main
+        env:
+          BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK_MAIN }}
+        run: curl --fail-with-body --silent --show-error -X POST -d '{}' "$BUILD_HOOK"
+      - name: Rebuild beta
+        env:
+          BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK_BETA }}
+        run: curl --fail-with-body --silent --show-error -X POST -d '{}' "$BUILD_HOOK"
