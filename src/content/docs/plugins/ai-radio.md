@@ -28,6 +28,7 @@ AI Radio is in alpha. The show and host editors, the bundled hosts and the gener
 - Let a segment keep talking over the start of the next song, with the music turned down under the voice
 - Turn on an AI DJ for any queue straight from the queue menu
 - Duplicate a show to make a variation without starting again
+- Give a show its own picture, shown on its card and while the host talks
 
 ## Before you start
 
@@ -104,6 +105,7 @@ Select **Customize** on a show card.
 | Field | Description |
 |---|---|
 | **Show name** | The name on the card |
+| **Picture** | An image for the show, shown on its card and while the host talks. It is saved as soon as you choose it. Without one, the card shows the playlist cover |
 | **Source playlist** | The playlist the music comes from |
 | **Host** | The host that fronts this show |
 
