@@ -186,7 +186,7 @@ This is [volume normalization](/faq/tech-info/#volume-normalization) correcting 
 
 When Music Assistant hasn't measured something yet, it guesses the volume from similar things it has measured, such as the same album, artist, podcast or music service. If it has nothing to go on, it uses the **Fixed gain** level. While it plays, the [Loudness Analysis](/audio-analysis/loudness-analysis/) provider measures it. If the guess was clearly wrong, the volume slowly moves to the right level, once, and then stays there:
 
-- Music can only be turned down, after about a minute. This usually happens to a track that's louder than the rest of its album or artist.
+- Music can only be turned down, after about a minute. This usually happens to a track that's louder than the rest of its artist's music. It doesn't happen when you play an album, as all of its tracks then get the same adjustment.
 - Radio, podcasts and audiobooks can be turned up or down, after about 45 seconds.
 
 Once something has been measured, it plays at the right volume from the start. Local files are also measured overnight, so you'll mostly notice this with streaming music, radio and podcasts you haven't played before.
