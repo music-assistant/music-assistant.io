@@ -84,7 +84,7 @@ A temporary group joins other speakers to the speaker that is playing. Use the g
 ### Known Issues / Notes
 
 - Only the speaker the others were joined to holds the queue. For example, player A has a queue and players B and C are joined to it.
-    - If you take player A out of the group with the group button, players B and C keep the music. One of them takes over the queue and carries on playing, or, if the music was paused or stopped, is ready to resume from the same spot. There may be a short gap while it takes over.
+    - If you take player A out of the group with the group button, players B and C keep the music. One of them takes over the queue and carries on playing, or, if the music was paused or stopped, is ready to resume from the same spot. AirPlay, Snapcast and Sendspin speakers normally play on without a gap. With other player types there may be a short gap while one takes over.
     - The same happens if player A is switched off while its music is playing or paused.
     - If player A is switched off while its music is stopped, the queue stays with player A, and players B and C are no longer grouped.
 
