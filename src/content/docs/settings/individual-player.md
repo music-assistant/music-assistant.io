@@ -139,7 +139,7 @@ On a DLNA player, **Lossless, compressed** is always sent as a stream, because i
 
 A few things to know:
 
-- A pause made on the player counts as a pause in Music Assistant. Once it lasts longer than **Stop a paused player after (seconds)** in the [playback settings](/settings/playback/), 30 seconds by default, the queue is stopped. Press play in Music Assistant to carry on
+- A pause made on the player counts as a pause in Music Assistant. Once it lasts longer than **Stop a paused player after (seconds)** in the [playback settings](/settings/playback/), 30 seconds by default, the queue is stopped. Press play in Music Assistant to carry on, or on a Sonos speaker, press play on the speaker or in the Sonos app
 - A player that fails on a stream without a length may play fine this way. If a DLNA player stops, restarts or loops part way through a track, try it
 
 #### Playback method
