@@ -183,20 +183,26 @@ Radio stations and other live streams ignore this setting and always play as the
 
 A [group player](/faq/groups/#group-players) doesn't have its own **Playback method**. It uses the setting of the speaker that leads the group. A [Universal Group](/faq/groups/#universal-groups) always plays a continuous stream.
 
-#### Try to inject metadata into stream (ICY)
+#### Send track info in the stream (ICY)
 
-Only applies to a continuous stream, so it is greyed out unless **Playback method** is **Continuous stream**. Puts the track title and artist into the audio stream itself so the player can display them, in the same way internet radio stations do. Disabled by default.
+Puts the title and artist into the audio itself, so the player can show what is playing on its own display or in its own app. It applies to everything the player gets as one long stream:
 
-Turn it on if your player shows nothing useful while it plays a continuous stream. Start with Profile 1, and move to Profile 2 if you want album art as well. Not every player handles it correctly, so if playback becomes unreliable, step back down or turn it off again.
+- Your queue, when **Playback method** is **Continuous stream**
+- Radio stations
+- Live sources, such as Spotify Connect and the AirPlay Receiver
+
+Sonos and Raumfeld players start on **Basic**, other players on **Off**. Turn it on if your player shows nothing useful while one of these plays. Start with **Basic**, and move to **Full** if you want cover art as well. Not every player shows the track info, and some handle it badly, so if playback becomes unreliable, step back down or turn it off again.
+
+Players that have no use for it, such as Google Cast and Squeezelite, do not have this setting.
 
 <details>
 <summary>What each option does</summary>
 
 | Option | Behaviour |
 | --- | --- |
-| **Disabled - do not send ICY metadata** *(default)* | No metadata is injected; the player will not show track info during a continuous stream |
-| **Profile 1 - basic info** | Title and artist only. Lightweight and widely compatible |
-| **Profile 2 - full info (including image)** | Also sends the album name and cover art. Richer, but some players mishandle it, so use Profile 1 if you see playback issues |
+| **Off** | No track info is sent. The player may then not show which track is playing |
+| **Basic: title and artist** | Title and artist only. Works with most players |
+| **Full: title, artist and cover art** | Also sends the cover art. Some players handle this badly, so use **Basic** if you see playback issues |
 
 </details>
 

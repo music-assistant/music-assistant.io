@@ -174,7 +174,7 @@ Change one thing at a time, and give it a track or two before deciding it did no
 
 **A gap between tracks, or playback stopping on the track transition.** Set **Playback method** to **Continuous stream**, which sends the whole queue as one stream instead of one track at a time. The trade-off is that most players then stop showing track information. [Track Queueing](/faq/tech-info/#track-queueing) explains the difference.
 
-**The player shows no track name or artist.** This happens with a continuous stream, because the player receives one long stream rather than separate tracks. Set **Try to inject metadata into stream (ICY)** to Profile 1, or to Profile 2 if you want album art as well. Some players mishandle Profile 2, so step back down if playback becomes unreliable.
+**The player shows no track name or artist.** This happens with a continuous stream, a radio station or a live source, because the player receives one long stream rather than separate tracks. Set [Send track info in the stream (ICY)](/settings/individual-player/#send-track-info-in-the-stream-icy) to **Basic**, or to **Full** if you want cover art as well. Some players handle **Full** badly, so step back down if playback becomes unreliable.
 
 **Silence, or a refusal to play higher quality files.** Remove the higher rates from **Sample rates supported by this player**. The rates selected by default are deliberately safe on most players, and anything above them is there for you to try rather than promised to work.
 
