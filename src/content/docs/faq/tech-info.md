@@ -7,6 +7,8 @@ description: Indepth Information Regarding Certain MA Functions
 
 This section contains more indepth technical information regarding Music Assistant's workings for those interested.
 
+How Music Assistant looks up public music information through a shared cache is explained on [Music Assistant Proxy](/music-assistant-proxy/).
+
 ## Volume Normalization
 
 The normalization value to totally avoid clipping should be -23 LUFS based on this official documentation https://tech.ebu.ch/docs/r/r128.pdf but values differ per plattform so it is complicated to get the right value.

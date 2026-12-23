@@ -352,6 +352,7 @@ export default defineConfig({
             { label: "Troubleshooting", slug: "faq/troubleshooting" },
             { label: "Support", slug: "support" },
             { label: "Technical Info", slug: "faq/tech-info" },
+            { label: "Music Assistant Proxy", slug: "music-assistant-proxy" },
             { label: "Networking Basics", slug: "faq/networking" },
             { label: "API", slug: "api" },
             { label: "Release Cycle", slug: "release" },
