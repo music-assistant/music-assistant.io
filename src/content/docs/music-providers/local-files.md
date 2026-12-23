@@ -323,7 +323,8 @@ Whether or not MBIDs are present, the artist names themselves need to be encoded
 | Album Artist Sort Order<br />Artist Sort Order | Strongly recommended | Required for some sorting options in the UI |
 | ISRC | Strongly recommended | Required for linking identical streaming provider items to streaming and local items |
 | Barcode<br />Catalogue Number | Recommended | Can be used for linking identical streaming provider items to streaming and local items |
-| Genre | Strongly recommended | Required for the Genre view in the UI |
+| Genre | Strongly recommended | Required for the Genre view in the UI, and the main way Music Assistant recognises a file as [classical music](/classical/) |
+| Composer<br />Conductor<br />Performer<br />Work<br />MusicBrainz Work ID<br />Movement Name<br />Movement Number<br />Movement Count | Strongly recommended for classical music | Used by the Classical view. See [Recommended tags](/classical/#recommended-tags) |
 | MusicBrainz Artist ID<br />MusicBrainz Recording ID<br />MusicBrainz Release Artist ID<br />MusicBrainz Release Group ID<br />MusicBrainz Release ID<br />MusicBrainz Track ID | Strongly recommended | Required to link identical tracks across local providers. Eliminates same named tracks, artists or albums from being incorrectly linked together |
 | Release Type | Strongly recommended | Used as a filter and displayed in the UI |
 | Disc Number<br />Total Discs | Strongly recommended | Used in the UI |

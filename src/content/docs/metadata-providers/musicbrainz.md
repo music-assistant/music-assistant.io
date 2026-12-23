@@ -20,6 +20,8 @@ Events are grouped by type:
 - **Founded** — Bands/groups that were founded on dates within the window
 - **Disbanded** — Bands/groups that disbanded on dates within the window
 
+MusicBrainz also fills in the details of classical music in your library, such as the type, year and movements of a work, and the full names, life dates and periods of composers. See [Classical Music](/classical/#musicbrainz).
+
 ## Configuration
 
 The provider has one configurable setting:
