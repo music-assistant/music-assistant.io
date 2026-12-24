@@ -53,6 +53,7 @@ These settings decide which copy of a track plays when it is available from more
 These settings are only visible when the advanced toggle is on.
 
 - <b>Keep remastered versions apart.</b> Off by default. Keeps a track or album that is named as a remaster, such as `Remastered 2009`, apart from the original in the library instead of merging the two. Tracks and albums that were already merged stay merged. Read [Keep remastered versions apart](/source-selection/#keep-remastered-versions-apart) before turning it on
+- <b>Keep genres exactly as tagged.</b> Off by default. Every genre tag becomes its own genre instead of being folded into the built-in genres. Changing it in either direction deletes all genres, including your own genres, aliases and genre customizations, and rebuilds them from your tags. Read [Keeping genres exactly as tagged](/genres/#keeping-genres-exactly-as-tagged) before changing it
 - <b>Reset library database.</b> Selecting this button will erase the [MA library](/usage/#the-library) database. This is a destructive irreversible action! This should only be used if database corruption is confirmed. All library items including playlists stored in the database will be lost and will need to be recreated. A rescan of the music sources will rebuild the database with the information contained on those providers. Do not use this routinely. For problems with individual items use the REMOVE FROM LIBRARY menu option
 
 ## Genre management
