@@ -211,9 +211,11 @@ A Sendspin speaker can be the subwoofer of a stereo pair, or of a single speaker
 When you make the player, pick one of these under **Layout**:
 
 - **Stereo pair with subwoofer**: a left and a right speaker and a subwoofer
-- **Speaker with subwoofer**: one speaker that plays both channels, shown as **Center**, and a subwoofer
+- **Speaker with subwoofer**: one speaker and a subwoofer. The speaker plays the left and the right channel in stereo when it can, and otherwise both channels mixed into one
 
 To add a subwoofer to a stereo pair you already have, select **Add subwoofer…** in the ⋮ menu at the top right of its settings and pick the speaker. The stereo pair keeps its settings. **Remove subwoofer** in the same menu makes the subwoofer a player of its own again, with default settings. A speaker with a subwoofer has no **Remove subwoofer**: take it apart instead.
+
+On the **Output protocols** page, the row of a single speaker with a subwoofer shows **Left + right** when it plays in stereo and **Center** when it plays both channels mixed into one. A speaker that can play stereo has both as a choice under **Channel**.
 
 A player with a subwoofer has these settings above its speakers:
 
