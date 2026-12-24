@@ -54,9 +54,9 @@ Each live source has a name that says what it is, such as Record player or Spoti
 
 
 - **On its own player** it shows just its name. On the Living Room player, you see Record player and Spotify Connect.
-- **Elsewhere**, the player's name is added in brackets, for example Record player (Living Room). You see this in another player's source list, in now playing on another player or a group, and in Browse.
-- **On the Live sources page and in search**, the name of the player is on the second line instead
-- **A live source that doesn’t belong to a player**, such as the VBAN Receiver, always shows just it’s name. So does a Sendspin device that only has an input and no speaker.
+- **Elsewhere**, the player's name is added in brackets, for example Record player (Living Room). You see this in another player's source list and in now playing on another player or a group.
+- **On the Live sources page, in search and in Browse**, the name of the player is on the second line instead.
+- **A live source that doesn’t belong to a player**, such as the VBAN Receiver, always shows just its name. So does a Sendspin device that only has an input and no speaker. On the Live sources page, in search and in Browse, the name of its provider is on the second line.
 
 The same goes for inputs one speaker offers from another. It shows as Line-in on its own speaker and, for example, Line-in (Den) everywhere else.
 

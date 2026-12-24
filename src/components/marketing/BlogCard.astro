@@ -217,12 +217,13 @@ const latestUpdate = getLiveUpdates(post)[0];
 
   .featured {
     display: grid;
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    /* Shows beside the cover if the text is ever taller than it. */
+    background: linear-gradient(to right, var(--page-alt) 60%, var(--card) 60%);
   }
+  /* Keeps the 1200 x 630 ratio of the social images, so they are not cropped. */
   .featured .cover {
-    aspect-ratio: auto;
-    min-height: 100%;
-    border-right: 1px solid var(--line);
+    align-self: center;
     border-bottom: 0;
   }
   .featured .body {
@@ -230,23 +231,28 @@ const latestUpdate = getLiveUpdates(post)[0];
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: clamp(1.5rem, 4vw, 3rem);
+    padding: 1rem 2rem;
+    border-left: 1px solid var(--line);
   }
   .featured h2 {
     font-size: clamp(1.625rem, 3vw, 2.25rem);
   }
   .featured .excerpt {
     font-size: 1.0625rem;
-    -webkit-line-clamp: 5;
+    -webkit-line-clamp: 4;
   }
-  @media (max-width: 800px) {
+  @media (max-width: 1150px) {
     .featured {
       display: flex;
+      background: var(--card);
     }
     .featured .cover {
-      aspect-ratio: 1200 / 630;
-      border-right: 0;
+      align-self: stretch;
       border-bottom: 1px solid var(--line);
+    }
+    .featured .body {
+      padding: 1.5rem;
+      border-left: 0;
     }
   }
 </style>
