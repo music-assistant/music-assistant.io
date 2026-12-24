@@ -40,6 +40,7 @@ You will need to provide the following to Music Assistant:
 - <b>Base URL.</b> The server URL starting with http:// or https:// (e.g. https://music.domain.tld)
 - <b>Port.</b> Typically, 80 for plain http, or 443 for https, but can be any port where your server can be reached
 - <b>Server Path.</b> Anything that comes after the address, if your server sits at something like `music.domain.tld/mypathroute/` rather than at the top level. Leave this blank unless you know you need it
+- <b> Music Folder ID.</b>  Limit Library sync, search, and the starred, newest, and most-played rows to this folder on supported servers. Playlists, artist albums, top tracks, and similar tracks are not filtered. Leave blank to sync all folders. In Navidrome, the ID can be found in the URL of the library details page in the web UI. 
 
 ### Settings
 
