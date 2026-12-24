@@ -23,5 +23,5 @@ ListenBrainz only answers with a personal token, so you need a free ListenBrainz
 ## Known Issues / Notes
 
 - An artist needs a MusicBrainz ID, which Music Assistant normally finds by itself. ListenBrainz has no ranking for artists that few people listen to
-- If [LastFM Recommendations](/metadata-providers/lastfm-recommendations/) is added as well, the top tracks of both are combined
+- If [LastFM Recommendations](/metadata-providers/lastfm-recommendations/) is added as well, the longer of the two rankings is shown
 - To send what you play to your ListenBrainz account, add the [Listenbrainz Scrobbler](/plugins/listenbrainz_scrobble/). It needs the same token
