@@ -54,7 +54,7 @@ With that playback method, a [group player](/faq/groups/#group-players) also pla
 
 If you use **Continuous stream**, pausing and resuming from the Sonos app still works at the lossless levels, but you can only skip around in a song from Music Assistant.
 
-When Music Assistant has stopped the queue, for example after a long pause, press play on the speaker or in the Sonos app and the queue carries on where it stopped.
+When Music Assistant has stopped the queue, for example after a long pause, press play on the speaker or in the Sonos app and the queue carries on from where it stopped.
 
 This applies to the Sonos (S2) provider. See [Pausing and seeking on the player itself](/settings/individual-player/#pausing-and-seeking-on-the-player-itself) for more.
 
