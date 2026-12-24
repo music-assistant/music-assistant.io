@@ -194,6 +194,21 @@ CAUTION: Full Restore is permanent and cannot be undone. You'll be asked to conf
 
 ![image](/assets/screenshots/genres/full-restore-sure.png)
 
+## Keeping Genres Exactly as Tagged
+
+By default, Music Assistant folds the genres of your media into its built-in genres. Tags such as `Alternative Rock`, `Acid Rock` or `rock` become aliases of **Rock**, so genres that differ in spelling or detail end up as one genre.
+
+To keep every genre as it is tagged instead, turn on **Keep genres exactly as tagged** under [**Settings → Music → Library settings**](/settings/music-provider-settings/#library-maintenance). It is off by default and only visible when the advanced toggle is on. With it on:
+
+- Each genre tag becomes its own genre, so `Alternative Rock` and `Rock` are two genres. Tags that differ only in case, spacing, punctuation or accents still end up as one genre: `Hip-Hop`, `Hip Hop` and `hip hop` are one genre. Words are not swapped for symbols, so `R&B` and `R and B` stay two genres
+- The built-in genres are not added. A genre only exists when one of your tags uses it
+- Aliases are not used, so adding, linking and promoting aliases, merging genres and **Restore Missing Defaults** are not available. Genre management shows a notice while the setting is on
+- **Full Restore (Reset All)** rebuilds the genres from your tags without adding the default genres
+
+This applies to genres from music services and online metadata as well as to the tags of your files. To keep online genres off items that already have a genre from a file tag, also switch on **Use local genre metadata only when available** in the [metadata settings](/settings/metadata-provider-settings/#metadata-settings).
+
+CAUTION: Changing this setting, in either direction, deletes every genre and rebuilds them from your tags in the background. Your own genres, aliases, genres linked to media items by hand, excluded genres, genre favorites and dislikes, and custom genre images and descriptions are lost. On a large library the rebuild takes a while.
+
 ## Genres on Media Items
 
 When viewing an artist, album, or track detail page, the genres associated with that item are shown as small text in the header image area, near the top of the page.
