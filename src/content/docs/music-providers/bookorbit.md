@@ -24,7 +24,7 @@ This source points Music Assistant at that server so the same audiobooks are ava
 | Similar Artists Support                         |            No                      |
 | Similar Tracks Support                          |            No                      |
 | Maximum Stream Quality | 192kHz 24 bit |
-| Login Method | Password |
+| Login Method | Token or Password |
 
 ### Other
 
@@ -55,11 +55,15 @@ This source points Music Assistant at that server so the same audiobooks are ava
 
 ## Configuration
 
-The following is needed to set up this provider:
+During setup, choose a sign-in method and then enter your server details:
 
 - <b>Server.</b> A server URL (e.g. `https://bookorbit.domain.tld/` or `http://192.168.1.4:3000/` for a local server) of a BookOrbit instance
-- <b>Username.</b> The username of a BookOrbit user
-- <b>Password.</b> The password of this user
+- <b>API key (BookOrbit 3.8+).</b> Works with OIDC/SSO accounts and avoids storing your account password:
+    - Create a key in BookOrbit under <b>Settings &gt; You &gt; API keys</b> and paste it into the <b>API Key</b> field
+    - Grant <b>Read and write</b> access so listening progress stays in sync with BookOrbit. A <b>Read</b>-only key still allows browsing and playback, but listening progress will not be written back to BookOrbit
+- <b>Username and password.</b> Sign in with a local BookOrbit account:
+    - <b>Username.</b> The username of a BookOrbit user
+    - <b>Password.</b> The password of this user
 
 ### Multi-user environment
 
