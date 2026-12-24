@@ -83,7 +83,12 @@ A temporary group joins other speakers to the speaker that is playing. Use the g
 
 ### Known Issues / Notes
 
-- Only the speaker the others were joined to holds the queue. For example, player A has a queue and players B and C are joined to player A. If player A is switched off, players B and C stop too. Use a [group player](#group-players) if the group should keep its own queue
+- Only the speaker the others were joined to holds the queue. For example, player A has a queue and players B and C are joined to it.
+    - If you take player A out of the group with the group button, players B and C keep the music. One of them takes over the queue and carries on playing, or, if the music was paused or stopped, is ready to resume from the same spot. AirPlay, Snapcast and Sendspin speakers normally play on without a gap. With other player types there may be a short gap while one takes over.
+    - The same happens if player A is switched off while its music is playing or paused.
+    - If player A is switched off while its music is stopped, the queue stays with player A, and players B and C are no longer grouped.
+
+  A [group player](#group-players) doesn't have this problem, because the queue belongs to the group rather than to one of its speakers.
 - Some player types may pause momentarily as a new speaker is joined
 - HA automations could be used to quickly create an often used group of players
 
