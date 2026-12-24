@@ -304,6 +304,7 @@ export default defineConfig({
                   label: "LastFM Recommendations",
                   slug: "metadata-providers/lastfm-recommendations",
                 },
+                { label: "ListenBrainz", slug: "metadata-providers/listenbrainz" },
                 {
                   label: "Local Metadata",
                   slug: "metadata-providers/local-metadata",
