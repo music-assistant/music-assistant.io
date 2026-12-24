@@ -29,6 +29,8 @@ Library items are enriched on a **90-day refresh cycle**. Refreshes are triggere
 
 For each item, source metadata is collected first (sorted so local providers such as the file system, Plex, Jellyfin and Subsonic outrank streaming providers), then the online metadata providers are queried when "Enable metadata retrieval from online metadata providers" is on (default).
 
+Several of these online lookups, such as fanart.tv artwork and LRCLIB lyrics, go through the [Music Assistant proxy](/music-assistant-proxy/), a shared cache that asks the service once for a question many servers ask.
+
 ### Filling gaps and replacing outdated information
 
 The daily background scan and the on-demand lookup only fill in information that is missing. The one exception is the [Local Metadata](/metadata-providers/local-metadata/) folder, whose artist information always replaces what is stored.
