@@ -21,6 +21,7 @@ Music Assistant has the ability to add <a href="https://www.apple.com/au/airplay
 1. Add the plugin via **Settings → Music → Add a music source**. The plugin only needs to be added once.
 2. The setup asks which players should appear as an AirPlay device (**Connected players**). Each selected player is advertised as its own AirPlay receiver, and the audio always plays on the player whose receiver you picked in the sending app. The selection can be changed later in the plugin settings. A player can also be added or removed with **Enable AirPlay Receiver on this player** under [Audio Sources](/settings/individual-player/#audio-sources) in its own settings.
 3. Optionally change **Advertised device name**, which controls how the receivers are named after their player: `Player name | Music Assistant` (the default), `Player name only`, or `Music Assistant | Player name`. Renaming a player renames its receiver.
+4. If the sound comes after the picture when you AirPlay a video, raise **Lip sync correction** (advanced) for that player. The sound then plays that many milliseconds earlier. Start at 300, and go up or down until sound and picture match. The maximum is 700, so a player that lags further behind stays a little late. Saving a new value disconnects the device that is playing to that player, so start the video again.
 
 ## Known Issues / Notes
 
