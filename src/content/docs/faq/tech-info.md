@@ -78,7 +78,7 @@ Music Assistant starts each song when the last one ends. There's a pause between
 **Continuous stream**
 Also known as flow mode. Instead of sending songs one at a time, Music Assistant joins the whole queue into one long stream, with no gaps or with crossfades. AirPlay and Snapcast players always play this way. Most players that can't queue up the next song themselves, such as Home Assistant media players, use it by default. It's also the only way to crossfade on players that can't play songs back to back with no gap, such as Google Cast.
 
-The downside is that most players can't show what's playing on their own display, because to them it's all one long song. Some DLNA players can show it anyway, using "ICY metadata" that Music Assistant adds to the stream.
+The downside is that most players can't show what's playing on their own display, because to them it's all one long song. Some players can show it anyway, using the [track info](/settings/individual-player/#send-track-info-in-the-stream-icy) that Music Assistant can add to the stream (ICY).
 
 NOTE on player support: Always prefer a native Player provider within Music Assistant over a generic imported player from Home Assistant!
 The media players within Home Assistant are designed with automation of the player/music in mind, not to provide an optimal streaming experience itself.
