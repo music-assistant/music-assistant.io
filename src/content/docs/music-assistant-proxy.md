@@ -34,7 +34,7 @@ Music Assistant's log calls it the provider proxy.
 
 ## What the proxy knows about your server
 
-Your server signs in to the proxy with a key it makes itself. There is no account. When the server signs up, the proxy keeps:
+Your server signs in to the proxy with a key it makes itself. There is no account: the proxy never gets a name, an email address or a login. The key is random, so it tells the proxy which server asks, not who you are. When the server signs up, the proxy keeps:
 
 - the public half of that key, which tells the proxy which server it is talking to
 - when the server signed up, and which version of Music Assistant it runs
@@ -43,5 +43,24 @@ Your server signs in to the proxy with a key it makes itself. There is no accoun
 It also notes when the server last signed in.
 
 With each lookup, the proxy sees what any server on the internet sees: the address the request comes from, and which public item is looked up, for example the lyrics of a song you are about to play. It does not receive your login, your library or the audio.
+
+For music files of your own, Music Assistant looks up the same public information, by the name or the public ID of the artist, album or track as Music Assistant shows it. The proxy never receives the files or where they are stored.
+
+## What the proxy keeps of your lookups
+
+The proxy answers a lookup and does not write down who asked for it.
+
+- **No list of lookups.** The proxy keeps no record of which server looked up which item. An answer in the cache is stored without the server that asked for it.
+- **A counter per server.** To hold a server to its limit, the proxy counts how much that server asked of the services in the last ten minutes. That is a number, not a list of what was asked.
+- **Statistics per service.** The proxy counts lookups per service, for example how many it answered from the cache. These numbers do not name a server.
+- **The access log.** The web server in front of the proxy logs each request with the address it came from, the time and the kind of request, such as an album lookup at Spotify. Which album it was is not logged: IDs, names and search words are left out.
+- **Errors.** A request that fails can be written to an error log in full, with the address it came from, so the fault can be found. Only the people who run the proxy can read that log.
+
+The address a server signed up from is kept as a keyed hash, not as the address itself. It is used to limit how many keys one address can make, and to block the keys of an address that misuses the proxy.
+
+## Who else sees a lookup
+
+- **Cloudflare.** Requests reach the proxy through Cloudflare, a network that protects websites against attacks. It handles the address and the request on their way to the proxy.
+- **The music services** see the proxy, not your server. Without the proxy, each lookup goes from your own address straight to the service.
 
 The proxy's code is open source: <a href="https://github.com/music-assistant/proxy" target="_blank" rel="noopener noreferrer">music-assistant/proxy</a> on GitHub.
