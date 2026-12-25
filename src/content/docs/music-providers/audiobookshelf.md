@@ -86,19 +86,14 @@ This source points Music Assistant at that server so the same collection is avai
 
 ## Configuration
 
-The following is needed to setup this provider:
+The setup first asks how you want to sign in: with a <b>username and password</b>, or with an <b>API key</b>. Choose the API key when <a href="https://www.audiobookshelf.org/guides/oidc_authentication/" target="_blank" rel="noopener noreferrer">OIDC</a> is configured. After that it asks for:
 
-- <b>Server.</b> A server URL (e.g. `https://abs.domain.tld/` or `http://192.168.1.4:13378/` for a local server) of an Audiobookshelf instance.
-- Authentication without <a href="https://www.audiobookshelf.org/guides/oidc_authentication/" target="_blank" rel="noopener noreferrer">OIDC</a>:
-    - <b>Username.</b> The username of an Audiobookshelf user
-    - <b>Password.</b> The password of this user
+- <b>Server.</b> The address of your Audiobookshelf server, for example `https://abs.domain.tld/`, or `http://192.168.1.4:13378/` for a local server
+- <b>Username</b> and <b>Password.</b> The account of an Audiobookshelf user, or
+- <b>API key.</b> On Audiobookshelf 2.26 or newer, create one by following the <a href="https://www.audiobookshelf.org/guides/api-keys/" target="_blank" rel="noopener noreferrer">Audiobookshelf guide</a>. On older versions, an admin can get a token for any user from the Audiobookshelf settings under Users, which goes in the same field
 
 > [!NOTE]
 > The user must be of type user, admin or root. Guest users are neither tested nor supported
-
-- If <a href="https://www.audiobookshelf.org/guides/oidc_authentication/" target="_blank" rel="noopener noreferrer">OIDC</a> is configured, use a token instead of a username and password:
-    - On Audiobookshelf 2.26 or newer, create an API key by following the <a href="https://www.audiobookshelf.org/guides/api-keys/" target="_blank" rel="noopener noreferrer">Audiobookshelf guide</a>, and put that in the token field
-    - On older versions, an admin can get a token for any user from the Audiobookshelf settings under Users
 
 > [!NOTE]
 > Do not use one of the older tokens if you are on 2.26 or newer. They still work for now, but Audiobookshelf will drop them eventually and this source will stop working when it does.

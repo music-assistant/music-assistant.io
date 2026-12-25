@@ -32,19 +32,19 @@ This source connects to any server that supports the Open Subsonic specification
 - All music tracks will be imported into MA
 
 ## Configuration:
-You will need to provide the following to Music Assistant:
+The setup first asks how you want to sign in: with a <b>username and password</b>, or with an <b>API key</b>. Not every server has API keys. After that it asks for:
 
-- <b>Username.</b> The account you want Music Assistant to use to access your server
-- <b>Password.</b> For the account specified
-- <b>API Token.</b> The API token to use instead of username and password
-- <b>Base URL.</b> The server URL starting with http:// or https:// (e.g. https://music.domain.tld)
-- <b>Port.</b> Typically, 80 for plain http, or 443 for https, but can be any port where your server can be reached
-- <b>Server Path.</b> Anything that comes after the address, if your server sits at something like `music.domain.tld/mypathroute/` rather than at the top level. Leave this blank unless you know you need it
-- <b> Music Folder ID.</b>  Limit Library sync, search, and the starred, newest, and most-played rows to this folder on supported servers. Playlists, artist albums, top tracks, and similar tracks are not filtered. Leave blank to sync all folders. In Navidrome, the ID can be found in the URL of the library details page in the web UI. 
+- <b>Server.</b> The full address of your server, starting with http:// or https://. Include the port when your server uses one, and the path when it sits at something like `music.domain.tld/mypathroute/`. For example `http://192.168.1.4:4533` or `https://music.domain.tld`
+- <b>Username</b> and <b>Password.</b> The account you want Music Assistant to use, or
+- <b>API key.</b> The key you got from your server
+
+These two options are behind **Show advanced settings**:
+
+- <b>Send Password Instead of Token.</b> Some Subsonic implementations need this to sign in. Not available with an API key
+- <b>Music folder ID.</b> Limit Library sync, search, and the starred, newest, and most-played rows to this folder on supported servers. Playlists, artist albums, top tracks, and similar tracks are not filtered. Leave blank to sync all folders. In Navidrome, the ID can be found in the URL of the library details page in the web UI
 
 ### Settings
 
-- <b>Enable Legacy Auth.</b> Some Subsonic implementations require this to be enabled to authenticate
 - <b>Enable Radio Stations.</b> This toggle controls radio stations availability in Music Assistant
 - <b>Recommend Favorites.</b> Should favorited (starred) items be included as recommendations?
 - <b>Recommend New Albums.</b> Should new albums be included as recommendations?
