@@ -30,6 +30,8 @@ There is a limit on how many requests the proxy will send to the services for ea
 - **Services that use Music Assistant's shared access,** such as fanart.tv or Spotify: new lookups have to wait until the limit resets.
 - **Services that need no key,** such as LRCLIB or RadioBrowser: Music Assistant asks the service directly. Background lookups wait.
 
+Lookups that Music Assistant does in the background, such as the artwork and details for a library you just added, can use only part of this limit. They slow down and wait their turn, so a large library takes longer to complete while searching and browsing keep working.
+
 Music Assistant's log calls it the provider proxy.
 
 ## What the proxy knows about your server
