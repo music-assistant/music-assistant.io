@@ -4,13 +4,13 @@ title: "AirPlay"
 
 # AirPlay <img src="/assets/icons/airplay-logo.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-Music Assistant has support for AirPlay devices. This includes Apple devices such as the HomePod and Apple TV, but also a very wide range of 3rd party devices such as receivers and smart speakers. AirPlay streams losslessly and keeps players in time with each other, which makes it particularly well suited to playing music in multiple rooms in perfect sync. (Technically, MA supports both versions of the protocol: <a href="https://en.wikipedia.org/wiki/Remote_Audio_Output_Protocol" target="_blank" rel="noopener noreferrer">AirPlay 1, also known as RAOP</a>, and <a href="https://en.wikipedia.org/wiki/AirPlay" target="_blank" rel="noopener noreferrer">AirPlay 2</a>. See [Protocol Settings](#protocol-settings) below.)
+Music Assistant has support for AirPlay devices. This includes Apple devices such as the HomePod and Apple TV, but also a very wide range of 3rd party devices such as receivers and smart speakers. AirPlay streams losslessly by default and keeps players in time with each other, which makes it particularly well suited to playing music in multiple rooms in perfect sync. (Technically, MA supports both versions of the protocol: <a href="https://en.wikipedia.org/wiki/Remote_Audio_Output_Protocol" target="_blank" rel="noopener noreferrer">AirPlay 1, also known as RAOP</a>, and <a href="https://en.wikipedia.org/wiki/AirPlay" target="_blank" rel="noopener noreferrer">AirPlay 2</a>. See [Protocol Settings](#protocol-settings) below.)
 
 ## Features
 
 - AirPlay devices are auto detected in Music Assistant, plug and play
 - AirPlay devices will play in sync, even when there is a combination of AirPlay 1 (RAOP) and AirPlay 2 devices in the sync group
-- Audio is lossless: up to 48 kHz/24-bit on AirPlay 2 devices and 44.1 kHz/16-bit on AirPlay 1 (RAOP) devices. See <b>24-bit audio (hi-res)</b> under [Protocol Settings](#protocol-settings)
+- Audio is lossless by default: up to 48 kHz/24-bit on AirPlay 2 devices and 44.1 kHz/16-bit on AirPlay 1 (RAOP) devices. See <b>24-bit audio (hi-res)</b> under [Protocol Settings](#protocol-settings)
 - The player settings allow configuration of [stereo pairs](/faq/how-to/#create-a-stereo-pair) of speakers
 - A stereo pair of HomePods, and an Apple TV with HomePods as its speakers, play as one player; see [HomePods and Apple TVs](#homepods-and-apple-tvs)
 
@@ -46,6 +46,7 @@ Apple TVs offer two extra pairing steps after the main one. Both are optional an
 
 Music Assistant chooses how to stream to each device automatically, so under normal circumstances nothing here needs changing.
 
+- <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Starts on **Lossless, compressed**. Set it to **High quality, compressed** when a speaker on weak Wi-Fi drops out: the audio then goes out as AAC and takes about a quarter of the data. It is offered for AirPlay 2 speakers that can play AAC, such as HomePods and Sonos speakers, but not for an Apple TV, and not when **Streaming mode** is set to NTP timing, compatibility mode or AirPlay 1. The level applies to everything the speaker plays, always at 44.1 kHz/16-bit. Grouped speakers each follow their own setting, so only the speaker with weak Wi-Fi needs it.
 - <b>24-bit audio (hi-res).</b> Plays hi-res music at up to 48 kHz/24-bit. It starts out on for devices that report 24-bit support, except HomePods, where 24-bit can cause crackling over Wi-Fi. You can switch it on for other AirPlay 2 devices too, and off again if you hear crackling or static. Devices streaming with AirPlay 1 (RAOP) or AirPlay 2 - compatibility mode always play 44.1 kHz/16-bit and do not show this setting. A HomePod stereo pair and an Apple TV with HomePods as its speakers have the setting too, which is off by default. If switched on, all their HomePods play 24-bit. Grouped speakers each follow their own setting, and a group that includes a 16-bit speaker plays at 44.1 kHz.
 - <b>Audio synchronization delay correction.</b> Shifts when audio is heard on this device compared to the other players it is synced with, up to ±500 ms. Positive values make it play earlier, negative values later. Use a positive value for a device connected to a TV, AV receiver or amplifier that adds its own delay — if it lags the group by about 100 ms, set it to 100.
 
