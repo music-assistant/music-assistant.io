@@ -10,6 +10,7 @@
 /player-support/mpd              /player-support/music-player-daemon   301
 /plugins/sendspin-source         /player-support/sendspin/#audio-inputs   301
 /settings/user-interface         /settings/profile/#interface          301
+/audio-analysis/acoustid-lookup  /audio-analysis/acoustid              301
 
 # Pages that moved to the contributors site.
 /help/musicbrainz                https://contributors.music-assistant.io/without-code/improve-musicbrainz-data/   301
