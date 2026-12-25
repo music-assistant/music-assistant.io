@@ -71,7 +71,7 @@ The settings below appear under most protocols and mean the same thing wherever 
 
 Two things to know about them:
 
-- Apart from **Playback quality** and **Playback method**, they are only visible when the `Show advanced settings` toggle is on
+- Apart from **Playback quality** and **Playback method**, they are only visible when the `Show advanced settings` toggle is on. A player that can play 5.1 or 7.1 always shows **Output channel mode** and the settings for [surround sound](#surround-sound)
 - Changing one reloads the player, so anything currently playing stops briefly
 
 Not every player shows every setting, and that is normal. A provider can set its own default, or hide a setting where it does not apply. Some also depend on what the player can do, so a player that always streams the queue in one go offers only **Continuous stream** as its **Playback method**, and a player that reports its own capabilities has no **Sample rates supported by this player** setting. Where a player differs from the defaults below, its own page says so.
@@ -219,6 +219,43 @@ Rates go up to 384 kHz / 24 bit, though most providers narrow that list to what 
 Whether the player receives both channels, one channel, or a mono mix of the two. `Stereo` by default.
 
 The usual reason to change it is building a stereo pair from two players. Set one to `Left channel only` and the other to `Right channel only`, then group them.
+
+A player that can play surround sound also offers `5.1 surround` and `7.1 surround`, see below.
+
+#### Surround Sound
+
+Music in 5.1 or 7.1 plays on every player. What you hear depends on the player:
+
+| Player | Surround music | Stereo and mono music |
+| --- | --- | --- |
+| Set to stereo, which is the default | Mixed down to stereo. The subwoofer channel is left out | Plays as it is |
+| **Output channel mode** on `5.1 surround` or `7.1 surround` | Plays in surround | As set in **Stereo upmix** |
+| A [home theater set](/player-support/sendspin/#home-theater-sets) of Sendspin speakers, 3.0 to 7.1 | Plays on the speakers of the set | As set in **Stereo upmix** |
+| A stereo pair, or a player with only a subwoofer added | Mixed down to stereo, as on a stereo player | Plays as it is |
+
+`5.1 surround` and `7.1 surround` are only offered on [Sendspin](/player-support/sendspin/) players, and only when the device reports that it can play them. If such a player still plays in stereo, check its **Playback quality**: the device has to offer the layout at that quality too. A home theater set has no **Output channel mode**, as its layout decides what it plays.
+
+7.1 music on a 5.1 player plays the rear channels on the surround speakers. 5.1 music on a 7.1 player leaves the rear speakers silent.
+
+With one of the Track by track options as the [Playback method](#playback-method), there is no crossfade between a stereo track and a 5.1 or 7.1 track.
+
+In a group that plays with **Continuous stream** as its [Playback method](#playback-method), surround music only plays in surround when every player in the group has the same layout. Otherwise all of them get the stereo mix, which a player with more speakers plays as set in its **Stereo upmix**.
+
+**Stereo upmix** sets how stereo and mono music plays on a player with more than two speakers. It also applies to radio and live sources, and does not change music that is already in 5.1 or 7.1.
+
+| Option | Front speakers | Center | Surround and rear speakers |
+| --- | --- | --- | --- |
+| **Off (front speakers only)**, the default | Left and right | Silent | Silent |
+| **All channel stereo** | Left and right | Silent | The left channel on every left speaker, the right channel on every right speaker |
+| **Surround upmix** | Left and right, without what moves to the other speakers | What both channels share, such as most vocals | The rest of the sound, spread around you |
+
+On a set without surround speakers, **All channel stereo** is the same as **Off**.
+
+All three sound about as loud, with similar bass. The deep bass stays on the front speakers, unless a subwoofer takes it over. That is the case on a home theater set with a subwoofer, and on a 5.1 or 7.1 player with **Bass management** on. On a 5.1 or 7.1 player without it, the subwoofer channel stays silent with stereo music.
+
+**Bass management** plays the bass of all speakers on the subwoofer, for a 5.1 or 7.1 player with small speakers. It is off by default. Leave it off when your amplifier or receiver already does this. **Crossover frequency** sets below which frequency the subwoofer takes over, from 40 to 200 Hz, with 80 Hz as the default. Very loud bass is turned down a little to keep it from distorting. A home theater set has [crossover settings of its own](/player-support/sendspin/#with-a-subwoofer) instead.
+
+To adjust the sound of each speaker, or to set how far away it is, see [DSP on 5.1 and 7.1](/dsp/#surround-sound).
 
 ## Group Player Settings
 
