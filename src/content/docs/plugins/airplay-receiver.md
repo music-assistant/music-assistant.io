@@ -29,6 +29,7 @@ Music Assistant has the ability to add <a href="https://www.apple.com/au/airplay
 By default your players appear as AirPlay 1 speakers, and an Apple device can play to only one of those at a time. With **Receive AirPlay 2** switched on you can pick several players at once in the AirPlay menu of your Apple device, also together with other AirPlay 2 speakers such as a HomePod.
 
 - Players that use [Sendspin](/player-support/sendspin/) play in time with the other speakers you picked. Any other player starts a little later, so you can hear an echo when it stands within earshot of another speaker.
+- When you want to play to HomePods and your players together, start the music on the HomePods first and add your players after that. Starting them all at the same moment can leave the group silent or paused.
 - The Apple device chooses the audio quality, and it often sends compressed audio (AAC) over AirPlay 2. AirPlay 1 is always lossless. Leave the setting off when you play to one player at a time and want lossless audio.
 - When another AirPlay 2 receiver, such as Shairport Sync, runs on the same machine as Music Assistant, your players stay AirPlay 1 speakers.
 - Switching the setting on or off stops what is playing to your players over AirPlay.
