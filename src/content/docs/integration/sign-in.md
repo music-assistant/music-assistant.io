@@ -75,7 +75,7 @@ See the <a href="https://pocket-id.org/docs/introduction" target="_blank" rel="n
 
 The issuer URL is filled in for you.
 
-Google only sends people back to an address that starts with `https://` on a public domain. Set such an [External URL](/settings/core/#music-assistant-url) before you start, as the setup does not continue without it. Everyone who signs in with Google returns to the External URL, also at home, so it has to work from there too.
+Google only sends people back to an address that starts with `https://` on a public domain. Set such an [External URL](/settings/core/#music-assistant-url) before you start, as the setup does not continue without it. Everyone who signs in with Google returns to the External URL, also at home, so it has to work from there too. Only a sign-in over [Remote Access](/settings/remote-access/#signing-in) returns to the remote app.
 
 Leave **Create users** off, unless anyone with a Google account may have a user on your server.
 
@@ -112,6 +112,7 @@ Signing in takes the browser to the identity provider and back to Music Assistan
 
 - The **External URL**, when that is the address you started from
 - The **Internal URL**, from any other address
+- `https://app.music-assistant.io`, when you sign in over [Remote Access](/settings/remote-access/#signing-in)
 
 Both are set under [**Settings → System → Network**](/settings/core/#music-assistant-url). Set an **External URL** when people sign in through your own domain, for example behind a reverse proxy, or when you use Google. Without one, a sign-in always returns to the Internal URL, which usually only works at home.
 
