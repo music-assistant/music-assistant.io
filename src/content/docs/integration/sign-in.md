@@ -90,11 +90,14 @@ Use this for any other identity provider. It has to support the authorization co
 When someone signs in with an identity provider, Music Assistant looks for the user in this order:
 
 1. The user this account is linked to
-2. With **Create users** on, a new user, which the account is then linked to
+2. The user with the same email address, when an administrator entered that address in [user management](/settings/user-management/#email-address) and the identity provider says it is verified. The account is linked to that user from then on
+3. With **Create users** on, a new user, which the account is then linked to
 
 Anyone else is told that no Music Assistant account belongs to the sign-in. A username never counts as a match: someone with the same username at the identity provider does not get in as your user.
 
 Users with a password can link their account themselves, in their [profile](/settings/profile/#linked-sign-ins).
+
+Administrators are never found by their email address. An administrator links their account first, with the test in the setup or in their profile.
 
 **Create users** starts out off. With it on, everyone who can sign in at the identity provider gets a user on your server, so only use it with an identity provider where you decide who has an account.
 
@@ -134,7 +137,8 @@ The ⋮ menu has **Disable** and **Remove**. After either one nobody can sign in
 
 - <b>The button is missing from the login page.</b> Music Assistant cannot reach or use the identity provider at the moment. The button comes back once it can. The log has the reason
 - <b>The identity provider refuses the redirect URI.</b> Compare what is registered there with the list that **Reconfigure** shows
-- <b>"No Music Assistant account belongs to this sign-in."</b> The account is not linked to a user. See [Who can sign in](#who-can-sign-in)
+- <b>"No Music Assistant account belongs to this sign-in."</b> The account is not linked to a user, and no user has its email address. The test shows whether the identity provider sends `email_verified` as `true`. See [Who can sign in](#who-can-sign-in)
 - <b>"The identity provider did not accept the sign-in of Music Assistant."</b> Check the client ID and client secret with **Reconfigure**
 - <b>"The answer of the identity provider could not be verified."</b> Check that the clocks of the Music Assistant server and the identity provider are right. The log has the exact reason
+- <b>"The Music Assistant account with your email address already belongs to another account at this sign-in service."</b> The user is linked to a different account there. Sign in with that one, or let an administrator unlink it in [user management](/settings/user-management/#linked-sign-ins)
 - When Music Assistant is opened from the Home Assistant sidebar, Home Assistant signs you in and there is no login page
