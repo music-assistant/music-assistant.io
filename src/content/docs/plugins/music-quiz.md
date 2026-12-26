@@ -114,9 +114,9 @@ Music Trivia asks AI-worded questions grounded in the title, artist, album, or r
 | **Answer time** | 30 seconds | 1–300 seconds | Maximum time to answer. |
 | **Difficulty** | Normal | Easy / Normal / Hard | Instructs the AI to adjust the wording and plausibility of incorrect answers. |
 | **Question language** | Current UI language | Available UI languages | Language used for generated question text and incorrect answers. Proper names remain unchanged. |
-| **Play revealed songs** | On | On / Off | Plays the track behind the question after the correct answer is revealed. |
+| **Play music** | On | On / Off | Plays music during the whole game. The song of each answer starts when the answer is revealed and plays on under the next question. A random song plays under the first question. |
 
-When reveal audio is enabled, players can use **Listen in** and the selected venue speaker or remote devices play the grounded track during the reveal. Trivia advances automatically after 15 seconds unless everyone marks themselves ready sooner.
+When music is enabled, it plays on the selected venue speaker or remote devices, and players can use **Listen in**. Trivia advances automatically after 15 seconds unless everyone marks themselves ready sooner.
 
 ## Playback modes
 
