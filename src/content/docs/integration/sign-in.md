@@ -39,6 +39,8 @@ The login page now has a **Sign in with** button for the identity provider. To c
 
 <img src="/assets/screenshots/sign-in/login.png" alt="The login page with a button for an identity provider" style="width: 350px;" loading="lazy" />
 
+Once the button works for everyone, you can [turn off passwords](#turning-off-passwords) or let the login page [open the identity provider by itself](#opening-a-sign-in-method-automatically).
+
 ## Identity providers
 
 For every identity provider, the setup asks for the issuer URL, client ID and client secret, and shows the redirect URIs to register. Register the application with the help of the identity provider's own documentation.
@@ -121,6 +123,37 @@ Both are set under [**Settings → System → Network**](/settings/core/#music-a
 
 When you change one of these addresses, register the new redirect URI at the identity provider as well. **Reconfigure** on the sign-in method shows the current list.
 
+## How everyone signs in
+
+The **Signing in** card at the top of the page sets how the login page works for everyone on your server.
+
+![The Signing in card with passwords turned off and a sign-in method that opens automatically](/assets/screenshots/sign-in/policy.png)
+
+### Turning off passwords
+
+**Allow signing in with a username and password** starts out on. Turn it off to have people sign in with a sign-in method only. The login page then shows the buttons of the sign-in methods, without the fields for a username and password.
+
+- <b>An administrator links their account first.</b> The switch can be used once an administrator has linked a sign-in method to their account, with the test in the setup or in their [profile](/settings/profile/#linked-sign-ins)
+- <b>Users who only have a password can no longer sign in.</b> Enter their [email address](/settings/user-management/#email-address) before you turn passwords off, so that the account they sign in with is linked to their user, or let them link it in their profile
+- <b>Administrators can always use their password.</b> They do so on [the login page with a password](#the-login-page-with-a-password)
+- <b>Apps that only know a username and password only let administrators sign in.</b> The Apple TV app and older versions of the mobile app are among them
+
+When no administrator can sign in with a sign-in method anymore, for example because it was removed or the identity provider cannot be reached, everyone can use their password again until one can. The card tells you when this is the case.
+
+### Opening a sign-in method automatically
+
+Choose a sign-in method under **Open a sign-in method automatically** to have the login page go straight to it. People see **Taking you to** with its name for a moment, and then the page of the identity provider. **Use another way to sign in** stops this and shows the login page.
+
+The login page does this once in a browser tab. It stays where it is after you sign out and after a sign-in that did not work. It also stays for guests who join a party or quiz, and over Remote Access for a sign-in method that is [not offered there](/settings/remote-access/#signing-in).
+
+**None** turns it off. A chosen sign-in method that cannot be used at the moment shows as **Not available right now**, and the login page opens nothing until it can be used again.
+
+### The login page with a password
+
+Add `?local=1` to the address of Music Assistant, as in `http://192.168.1.1:8095/?local=1`, for a login page that always has the fields for a username and password and opens nothing automatically. The card shows this address under **Open a sign-in method automatically**, with a button to copy it.
+
+Keep this address at hand as an administrator. It is how you sign in with your password while passwords are turned off, or when the identity provider does not work.
+
 ## Managing a sign-in method
 
 Select a sign-in method to open it. **Reconfigure** goes through the issuer URL, the client and the test again. Leave **Client secret** empty to keep the one that is stored.
@@ -141,4 +174,6 @@ The ⋮ menu has **Disable** and **Remove**. After either one nobody can sign in
 - <b>"The identity provider did not accept the sign-in of Music Assistant."</b> Check the client ID and client secret with **Reconfigure**
 - <b>"The answer of the identity provider could not be verified."</b> Check that the clocks of the Music Assistant server and the identity provider are right. The log has the exact reason
 - <b>"The Music Assistant account with your email address already belongs to another account at this sign-in service."</b> The user is linked to a different account there. Sign in with that one, or let an administrator unlink it in [user management](/settings/user-management/#linked-sign-ins)
+- <b>"Signing in with a password is disabled. Use another way to sign in."</b> Passwords are [turned off](#turning-off-passwords) on this server. Use one of the buttons on the login page. When your account is not linked yet, an administrator can enter your [email address](/settings/user-management/#email-address)
+- <b>The login page has no fields for a username and password, or goes straight to the identity provider.</b> Open [the login page with a password](#the-login-page-with-a-password)
 - When Music Assistant is opened from the Home Assistant sidebar, Home Assistant signs you in and there is no login page

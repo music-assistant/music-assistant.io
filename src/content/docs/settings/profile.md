@@ -67,7 +67,7 @@ The accounts you can sign in with instead of your password, such as one at an [i
 ![A linked sign-in, with a button to link another one](/assets/screenshots/sign-in/linked-sign-ins.png)
 
 - <b>Link.</b> Every sign-in method has its own button, such as **Link Google**. It takes you to the identity provider to sign in, and back here. An account can only be linked to one user. The buttons are missing when Music Assistant is opened from the Home Assistant sidebar, and over [Remote Access](/settings/remote-access/#signing-in) for a sign-in method that is not offered there. Open Music Assistant at its own address to link such an account
-- <b>Unlink.</b> The button behind an account removes the link, after a confirmation. Devices that are signed in stay signed in. Your only way to sign in cannot be unlinked, so set a password first
+- <b>Unlink.</b> The button behind an account removes the link, after a confirmation. Devices that are signed in stay signed in. Your only way to sign in cannot be unlinked, so set a password first. While [passwords are turned off](/integration/sign-in/#turning-off-passwords) on the server, a password only counts for administrators
 
 ### Active Sessions
 
