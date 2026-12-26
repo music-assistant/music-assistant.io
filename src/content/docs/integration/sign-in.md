@@ -5,7 +5,7 @@ description: Sign in to Music Assistant with an account at an identity provider,
 
 # Sign-in Methods
 
-Everyone can sign in to Music Assistant with a username and password. A sign-in method adds another way: a button on the login page that signs you in with an account you already have at an identity provider, such as Authelia, Keycloak or Google. Any identity provider that supports OpenID Connect can be used.
+You sign in to Music Assistant with a username and password. A sign-in method adds another way: a button on the login page that signs you in with an account you already have at an identity provider, such as Authelia, Keycloak or Google. Any identity provider that supports OpenID Connect can be used.
 
 Administrators find the page under **Settings → System → Sign-in methods**.
 
