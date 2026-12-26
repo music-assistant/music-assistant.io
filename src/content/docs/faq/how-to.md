@@ -105,7 +105,7 @@ Make the pair in the app of your speakers. For brands such as Sonos, Google Cast
 
 The other speakers of a set are not players of their own. A speaker that was a player before it joined a set loses that player together with its settings, and shows up as a new player when you take the set apart again.
 
-Two Sendspin speakers are combined into a stereo pair in Music Assistant itself: in the settings of one of them, open the ⋮ menu of its Sendspin output, select `Make multi-channel player…` and pick the other speaker. A third Sendspin speaker can be their subwoofer. See [Stereo Pairs](/player-support/sendspin/#stereo-pairs) on the Sendspin page.
+Two Sendspin speakers are combined into a stereo pair in Music Assistant itself: in the settings of one of them, open the ⋮ menu of its Sendspin output, select `Make multi-channel player…` and pick the other speaker. A third Sendspin speaker can be their subwoofer, and with more speakers you can make a home theater set up to 7.1. See [Stereo Pairs](/player-support/sendspin/#stereo-pairs) and [Home Theater Sets](/player-support/sendspin/#home-theater-sets) on the Sendspin page.
 
 For other speakers that play in perfect sync and show the `Output channel mode` in the Protocol Settings of the individual player, give each of the two players its own channel and group them as a [group player](/faq/groups/#group-players).
 
