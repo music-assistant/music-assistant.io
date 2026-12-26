@@ -1,0 +1,140 @@
+---
+title: "Sign-in Methods"
+description: Sign in to Music Assistant with an account at an identity provider, such as Authelia, Keycloak or Google
+---
+
+# Sign-in Methods
+
+You sign in to Music Assistant with a username and password. A sign-in method adds another way: a button on the login page that signs you in with an account you already have at an identity provider, such as Authelia, Keycloak or Google. Any identity provider that supports OpenID Connect can be used.
+
+Administrators find the page under **Settings → System → Sign-in methods**.
+
+![The Sign-in methods page with one identity provider](/assets/screenshots/sign-in/page.png)
+
+Signing in with Home Assistant is not set up here. It comes with the connection to Home Assistant, on [**Settings → System → Home Assistant**](/settings/core/#home-assistant).
+
+## What you need
+
+- An account with the identity provider that lets you register an application there, often called a client
+- An issuer URL that starts with `https://`. This is the address the identity provider calls itself by
+- The addresses people use to open Music Assistant, set correctly in [Music Assistant URL](/settings/core/#music-assistant-url). The identity provider sends the browser back to one of them. See [Which address is used](#which-address-is-used)
+
+## Adding an identity provider
+
+Select **Add a sign-in method**, then **OpenID Connect**. The setup takes you through these steps:
+
+1. <b>Choose your identity provider.</b> Pick yours from the list, or **Other OpenID Connect provider** when it is not there. What each choice fills in is described [below](#identity-providers)
+2. <b>Find your identity provider.</b> Enter the **Issuer URL**. Music Assistant reads the rest of the settings from that address. **Verify SSL** is an advanced setting, on by default. Only turn it off when your identity provider uses a certificate that Music Assistant does not trust, as anyone who can intercept the connection can then sign in as somebody else
+3. <b>Connect Music Assistant.</b> This step lists one or more redirect URIs. Register Music Assistant as an application at your identity provider with all of them, exactly as shown. Then enter the **Client ID** and **Client secret** it gives you. Leave the secret empty when the application is registered as a public client, which has none
+4. <b>Who can sign in.</b> Choose whether people without a Music Assistant user get one. See [Who can sign in](#who-can-sign-in)
+5. <b>Test the sign-in.</b> Ticked by default. Select **Finish**, then **Open**, and sign in at your identity provider. Nothing is saved before that. Untick it to finish without a test
+
+<img src="/assets/screenshots/sign-in/redirect-uris.png" alt="The setup step with the redirect URIs to register" style="width: 450px;" loading="lazy" />
+
+After a test that worked, **The sign-in works** shows what Music Assistant received about you. Tick **Link this sign-in to my account** to sign in as your current user with this account from now on, and select **Finish**. As an administrator you need this link to use the new button yourself.
+
+<img src="/assets/screenshots/sign-in/test-result.png" alt="The result of a test, with the option to link the sign-in" style="width: 450px;" loading="lazy" />
+
+The login page now has a **Sign in with** button for the identity provider. To change the name on the button, open the sign-in method and select the pencil next to its name.
+
+<img src="/assets/screenshots/sign-in/login.png" alt="The login page with a button for an identity provider" style="width: 350px;" loading="lazy" />
+
+## Identity providers
+
+For every identity provider, the setup asks for the issuer URL, client ID and client secret, and shows the redirect URIs to register. Register the application with the help of the identity provider's own documentation.
+
+Music Assistant asks for the scopes `openid`, `profile` and `email`, unless noted otherwise. The scopes decide what the identity provider tells about a user, and can be changed under **Scopes** in the [options](#options).
+
+### authentik
+
+The setup shows the form of the issuer URL, `https://authentik.example.com/application/o/music-assistant/`. Use your own address and the name of your application.
+
+See the <a href="https://docs.goauthentik.io/add-secure-apps/providers/oauth2/" target="_blank" rel="noopener noreferrer">authentik documentation</a>.
+
+### Authelia
+
+The issuer URL looks like `https://auth.example.com`. Music Assistant also asks for the `groups` scope, so allow it for the client when you want to [give roles by group](#roles-by-group).
+
+See the <a href="https://www.authelia.com/configuration/identity-providers/openid-connect/clients/" target="_blank" rel="noopener noreferrer">Authelia documentation</a>.
+
+### Keycloak
+
+The issuer URL holds the name of your realm, as in `https://keycloak.example.com/realms/example`.
+
+Keycloak refuses a sign-in that asks for a scope it does not know. Only add one under **Scopes** after it exists in Keycloak.
+
+See the <a href="https://www.keycloak.org/docs/latest/server_admin/" target="_blank" rel="noopener noreferrer">Keycloak documentation</a>.
+
+### Pocket ID
+
+The issuer URL is the address of your Pocket ID, such as `https://id.example.com`. Music Assistant also asks for the `groups` scope.
+
+See the <a href="https://pocket-id.org/docs/introduction" target="_blank" rel="noopener noreferrer">Pocket ID documentation</a>.
+
+### Google
+
+The issuer URL is filled in for you.
+
+Google only sends people back to an address that starts with `https://` on a public domain. Set such an [External URL](/settings/core/#music-assistant-url) before you start, as the setup does not continue without it. Everyone who signs in with Google returns to the External URL, also at home, so it has to work from there too. Only a sign-in over [Remote Access](/settings/remote-access/#signing-in) returns to the remote app.
+
+Leave **Create users** off, unless anyone with a Google account may have a user on your server.
+
+See the <a href="https://developers.google.com/identity/openid-connect/openid-connect" target="_blank" rel="noopener noreferrer">Google documentation</a>.
+
+### Other OpenID Connect provider
+
+Use this for any other identity provider. It has to support the authorization code flow and PKCE with S256, and sign with an RSA or elliptic curve key, such as RS256 or ES256. The setup tells you when one of these is missing.
+
+## Who can sign in
+
+When someone signs in with an identity provider, Music Assistant looks for the user in this order:
+
+1. The user this account is linked to
+2. With **Create users** on, a new user, which the account is then linked to
+
+Anyone else is told that no Music Assistant account belongs to the sign-in. A username never counts as a match: someone with the same username at the identity provider does not get in as your user.
+
+Users with a password can link their account themselves, in their [profile](/settings/profile/#linked-sign-ins).
+
+**Create users** starts out off. With it on, everyone who can sign in at the identity provider gets a user on your server, so only use it with an identity provider where you decide who has an account.
+
+### Roles by group
+
+New users get the role chosen in **Role of new users**, which starts out as **User**. With **Roles by group** the role depends on the groups someone is in at the identity provider. Add an entry of the form `group=role` for each group, for example `admins=Administrator`. The first entry whose group the user is in counts. The Guest and Service roles cannot be given.
+
+The role is given when the user is created. When the groups change later, the role stays as it is, and you change it in [user management](/settings/user-management/#editing-users).
+
+If a role does not come through, check `groups` in the result of the test. When it is empty, the identity provider does not send the groups. It may need an extra scope, or use another name for them, which you enter under **Groups claim** in the options.
+
+## Which address is used
+
+Signing in takes the browser to the identity provider and back to Music Assistant. It comes back to one of these addresses, followed by `/auth/callback`:
+
+- The **External URL**, when that is the address you started from
+- The **Internal URL**, from any other address
+- `https://app.music-assistant.io`, when you sign in over [Remote Access](/settings/remote-access/#signing-in)
+
+Both are set under [**Settings → System → Network**](/settings/core/#music-assistant-url). Set an **External URL** when people sign in through your own domain, for example behind a reverse proxy, or when you use Google. Without one, a sign-in always returns to the Internal URL, which usually only works at home.
+
+When you change one of these addresses, register the new redirect URI at the identity provider as well. **Reconfigure** on the sign-in method shows the current list.
+
+## Managing a sign-in method
+
+Select a sign-in method to open it. **Reconfigure** goes through the issuer URL, the client and the test again. Leave **Client secret** empty to keep the one that is stored.
+
+The ⋮ menu has **Disable** and **Remove**. After either one nobody can sign in with it, so make sure everyone has a password or another way to sign in. Your users themselves stay.
+
+### Options
+
+- <b>Create users</b>, <b>Role of new users</b> and <b>Roles by group.</b> The same as in the setup, see [Who can sign in](#who-can-sign-in)
+- <b>Scopes.</b> What Music Assistant asks the identity provider for, separated by spaces
+- <b>Username claim</b>, <b>Display name claim</b> and <b>Groups claim.</b> The names under which the identity provider sends these. Advanced settings, starting out as `preferred_username`, `name` and `groups`
+
+## Known Issues / Notes
+
+- <b>The button is missing from the login page.</b> Music Assistant cannot reach or use the identity provider at the moment. The button comes back once it can. The log has the reason
+- <b>The identity provider refuses the redirect URI.</b> Compare what is registered there with the list that **Reconfigure** shows
+- <b>"No Music Assistant account belongs to this sign-in."</b> The account is not linked to a user. See [Who can sign in](#who-can-sign-in)
+- <b>"The identity provider did not accept the sign-in of Music Assistant."</b> Check the client ID and client secret with **Reconfigure**
+- <b>"The answer of the identity provider could not be verified."</b> Check that the clocks of the Music Assistant server and the identity provider are right. The log has the exact reason
+- When Music Assistant is opened from the Home Assistant sidebar, Home Assistant signs you in and there is no login page

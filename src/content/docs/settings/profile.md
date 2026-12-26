@@ -56,7 +56,18 @@ Settings that only apply on this device. They are kept in the browser, so anothe
 
 ### Change password
 
-**Update password** sets a new password for your user. When you use Music Assistant from the Home Assistant sidebar, you need this password to sign in anywhere else.
+**Update password** sets a new password for your user, and asks for your current one. When you use Music Assistant from the Home Assistant sidebar, you need this password to sign in anywhere else.
+
+If your user has no password, because you sign in another way, this card is called **Set a password**. Set one to sign in with your username and password as well.
+
+### Linked sign-ins
+
+The accounts you can sign in with instead of your password, such as one at an [identity provider](/integration/sign-in/) or your Home Assistant account.
+
+![A linked sign-in, with a button to link another one](/assets/screenshots/sign-in/linked-sign-ins.png)
+
+- <b>Link.</b> Every sign-in method has its own button, such as **Link Google**. It takes you to the identity provider to sign in, and back here. An account can only be linked to one user. The buttons are missing when Music Assistant is opened from the Home Assistant sidebar, and over [Remote Access](/settings/remote-access/#signing-in) for a sign-in method that is not offered there. Open Music Assistant at its own address to link such an account
+- <b>Unlink.</b> The button behind an account removes the link, after a confirmation. Devices that are signed in stay signed in. Your only way to sign in cannot be unlinked, so set a password first
 
 ### Active Sessions
 

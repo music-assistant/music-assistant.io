@@ -4,7 +4,7 @@ title: "System"
 
 # System <img src="/assets/icons/settings-core-icon.png" alt="Preview image" style="width: 70px; float: right;"  loading="lazy" />
 
-**Settings → System** holds the settings of the server itself, on the pages **Network**, **Storage**, **Home Assistant**, **Background tasks** and **Diagnostics**. Only administrators see it. The settings start out with values that work for most users.
+**Settings → System** holds the settings of the server itself, on the pages **Network**, **Storage**, **Home Assistant**, **Sign-in methods**, **Background tasks** and **Diagnostics**. Only administrators see it. The settings start out with values that work for most users.
 
 A page with settings shows them in an **Options** card. Some settings only show when the **Show advanced settings** toggle in the card's header is on, and the toggle is remembered for your user. There may be slight differences in the settings between the Home Assistant App and docker versions of the servers.
 
@@ -16,7 +16,7 @@ This page sets how Music Assistant is reached on your network. At the top, **Rem
 
 This card sets the addresses Music Assistant shares with devices and guests. It is always shown, whether or not advanced settings are on. Each switch can be changed back at any time, and what you typed is kept while the page is open.
 
-- <b>Internet.</b> The address used from outside your local network, for links shared with guests such as party and quiz QR codes and, when it uses HTTPS, for casting dashboards. With [remote access](/settings/remote-access/) on, administrators see a **Use remote access** switch. When it is on, guests' links open through remote access, and the card shows that link with a button to copy it. Switch it off to enter an **External URL**, for example the address of your reverse proxy. A set External URL always takes priority over remote access. When remote access is off, the card offers **Set up remote access**. Leave the External URL empty if your server isn't reachable from the internet
+- <b>Internet.</b> The address used from outside your local network, for links shared with guests such as party and quiz QR codes and, when it uses HTTPS, for casting dashboards. It is also where people return to after signing in with a [sign-in method](/integration/sign-in/#which-address-is-used) from that address. With [remote access](/settings/remote-access/) on, administrators see a **Use remote access** switch. When it is on, guests' links open through remote access, and the card shows that link with a button to copy it. Switch it off to enter an **External URL**, for example the address of your reverse proxy. A set External URL always takes priority over remote access. When remote access is off, the card offers **Set up remote access**. Leave the External URL empty if your server isn't reachable from the internet
 - <b>Local network.</b> The address shared with devices and apps on your local network. **Automatic** is on by default and shows the address Music Assistant detected, with a button to copy it. Leave it on unless you have a reason not to. Switch it off to enter an **Internal URL** when the detected address does not work for your devices, for example behind a reverse proxy, with a custom hostname or on a server connected to more than one network. Enter the full address including the port, such as `https://music.example.com:443`. The TCP port setting below is separate and still applies, as it's the port Music Assistant itself listens on, which behind a proxy is usually not the port in your Internal URL
 
 ### Options
@@ -62,6 +62,10 @@ This page connects Music Assistant to Home Assistant through the [Home Assistant
 Below the rows, **Player controls** holds the Home Assistant entities that can be linked to the power, volume and mute controls of a player. A change applies right away. See [Linking Home Assistant entities to player controls](/ha-plugin/#linking-home-assistant-entities-to-player-controls).
 
 The [Home Assistant integration](/integration/), which puts your Music Assistant players in Home Assistant, is installed in Home Assistant itself. See [how the pieces fit together](/integration/#how-the-pieces-fit-together).
+
+## Sign-in methods
+
+This opens the page with the ways to sign in besides a username and password. An identity provider, such as Authelia or Google, is added here. See [Sign-in Methods](/integration/sign-in/).
 
 ## Background tasks
 
