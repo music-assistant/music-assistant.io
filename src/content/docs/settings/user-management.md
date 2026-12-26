@@ -31,6 +31,37 @@ Each user can be restricted to a specific set of players. Restricted users autom
 
 What a user sees the first time they sign in is covered under [First Run](/first-run/#the-first-time-a-user-signs-in).
 
+## How users sign in
+
+Each user shows how they sign in: **Password**, the name of each linked [sign-in method](/integration/sign-in/), or both. **No active sign-in** means that the user has an email address, but nothing to sign in with at the moment, for example because they have not signed in for the first time.
+
+![The users with how each of them signs in](/assets/screenshots/sign-in/users.png)
+
+### Users without a password
+
+With an identity provider set up under [Sign-in methods](/integration/sign-in/), **Create user** asks **How will they sign in?**
+
+- <b>With a password.</b> You enter a password for them. They can link a sign-in later in their [profile](/settings/profile/#linked-sign-ins)
+- <b>Through a sign-in method.</b> You enter the email address they have at the identity provider instead. The first time they sign in there, their account is linked to this user. They can set a password in their profile afterwards
+
+Administrators and guests can only be created with a password.
+
+<img src="/assets/screenshots/sign-in/create-user.png" alt="Creating a user who signs in through a sign-in method" style="width: 400px;" loading="lazy" />
+
+### Email address
+
+The **Email** field of a user is there to recognize them when they sign in with an identity provider. It only counts when the identity provider says the address is verified, and it does not work for administrators and guests. Two users cannot have the same address. Only administrators can enter or change it.
+
+### Linked sign-ins
+
+At the bottom of **Edit user** are the accounts the user signs in with, each with a button to unlink it. The user stays signed in on their devices. Use **Manage access tokens** to end those sessions, or **Disable user** to block the user.
+
+When the email address of a user is still the one of the unlinked account, the next sign-in links that account again. Clear or change the **Email** field as well to prevent that.
+
+An administrator can unlink the last sign-in of a user who has no password. That user can then no longer sign in, until you enter a **New password** for them or they are recognized by their email address.
+
+<img src="/assets/screenshots/sign-in/edit-user.png" alt="Editing a user with an email address and a linked sign-in" style="width: 400px;" loading="lazy" />
+
 ## Roles
 
 Every user has a role, and the role controls what they can do. A new user gets the User role unless you pick another. The **Roles** tab lists the built-in roles and, under **Custom roles**, any role you make yourself. The built-in roles are:
