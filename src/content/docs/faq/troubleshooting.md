@@ -33,13 +33,35 @@ Choose the player, then the problem you're seeing. The suggestions apply to one 
 - <b>Plays badly here, but fine another way.</b> This suggestion is for a speaker that Music Assistant can play through more than one protocol, such as AirPlay and Chromecast. It suggests the next protocol for **Preferred output protocol**, which is used from the next time playback starts
 - <b>Volume, track info or controls do not follow the player.</b> This explains that the player must be able to reach Music Assistant. The supported setup is to have both on the same network. If you use separate networks (VLANs) or a firewall anyway, allow the player to connect to Music Assistant. It ends with **That helps** or **Report the problem**
 - <b>Troubleshoot with the help of AI.</b> Describe the problem in your own words and an AI engine looks into it, see [Troubleshoot with the help of AI](#troubleshoot-with-the-help-of-ai). Only offered when Music Assistant has an AI engine
-- <b>My problem is not listed, or nothing helped.</b> Goes on to [reporting the problem](#reporting-a-problem)
+- <b>My problem is not listed, or nothing helped.</b> Goes on to [reporting the problem](#reporting-a-problem). For many players it first asks whether you want to do that, or [try other delivery options](#try-other-delivery-options)
 
 Saving can reload the player, so playback stops for a moment. Play a track or two to check.
 
 When the player reaches Music Assistant on another address than the <b>Published IP address</b> under [Audio streaming](/settings/core/#audio-streaming), <b>Nothing plays, or only noise</b> and <b>Playback stutters, drops out or stops after a few seconds</b> suggest that address first, as no other setting helps while the player cannot reach the address it gets. Only an address on the player's own network is suggested, and not when other players rely on the current address. Saving restarts audio streaming, so playback stops for a moment on all your players.
 
 Missing from the list of players? Pick **My player is not listed**. When something under **Player support** failed to start, which can keep a player from being found, it offers to look into that. Otherwise it points to the [checklist for players that are not found](/faq/networking/#checklist-my-players-are-not-being-discovered), and then to reporting the problem.
+
+#### Try other delivery options
+
+Some players only play well when they get their music in a slightly different way. **Try other delivery options** lets you test that on your player. Only use it when a maintainer of Music Assistant asks you to, for example in answer to your problem report, and only change the options they name. It is a temporary test: nothing is saved.
+
+1. Open the troubleshooter of the player, pick **My problem is not listed, or nothing helped** and then **Try other delivery options**.
+2. The options the player uses now are already selected. Change the ones you were asked to change, and pick **Finish**. When the player is playing, the music stops for a moment and starts again.
+3. Play again what went wrong before.
+4. Open the troubleshooter again, pick **My problem is not listed, or nothing helped** and then **Report the problem**. Say whether it helped, also when it did. The report names the options you switched on or off, so do this while the test still runs.
+
+To go back to normal, pick **Stop trying** in the same place, or restart Music Assistant.
+
+These are the options, and when a maintainer can ask you to try them:
+
+- <b>Tracks as files.</b> For a player that needs to know how long a track is, for example to pause, resume or seek in it
+- <b>Files of the full length.</b> For a player that shows an error, beeps or plays the track again when it gets to the end of a track
+- <b>A length on every stream.</b> For a player that stops, or keeps repeating the same piece of audio, for example with radio
+- <b>WAV with size zero.</b> For a player that stops by itself after a long time of radio or a **Continuous stream** in **Lossless, uncompressed**
+
+The test only changes the player you opened the troubleshooter for. A player that is synced to another player gets its music through that player, so the troubleshooter tells you which one that is. Open the troubleshooter of that player instead, or take your player out of the group first.
+
+Players that get their music in a way of their own, such as AirPlay, Snapcast and Sendspin players, do not have these options, and neither does a group you made in Music Assistant. They go straight on to reporting the problem.
 
 ### A music source or plugin
 
