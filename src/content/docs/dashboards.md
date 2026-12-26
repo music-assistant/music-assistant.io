@@ -45,7 +45,13 @@ This works on your home network. Remote Access is not needed.
 
 ### Apple TV
 
-Apple TV is supported through a Music Assistant app for Apple TV, which is not out yet. We'll link to it here once it is.
+Apple TV is supported through the Music Assistant app for Apple TV, which is in beta. To get it:
+
+1. Install Apple's TestFlight app on your iPhone or iPad and on the Apple TV, signed in to the same Apple Account. On the Apple TV, TestFlight needs tvOS 18 or later.
+2. Open the <a href="https://testflight.apple.com/join/s9Mev2Vu" target="_blank" rel="noopener noreferrer">beta invitation</a> on the iPhone or iPad and tap **Accept**.
+3. Open TestFlight on the Apple TV and install the app.
+
+Read more about the app on its <a href="https://github.com/music-assistant/tvos" target="_blank" rel="noopener noreferrer">GitHub page</a>.
 
 Besides the app, the Apple TV needs to be enabled as an [AirPlay](/player-support/airplay/) player and paired, including the optional **Remote control** step. Like Fully Kiosk, it works on your home network.
 
