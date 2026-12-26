@@ -150,7 +150,7 @@ The login page does this once in a browser tab. It stays where it is after you s
 
 ### The login page with a password
 
-Add `?local=1` to the address of Music Assistant, as in `http://192.168.1.1:8095/?local=1`, for a login page that always has the fields for a username and password and opens nothing automatically. The card shows this address under **Open a sign-in method automatically**, with a button to copy it.
+Add `?local=1` to the address of Music Assistant, as in `http://192.168.1.1:8095/?local=1`, for a login page that always has the fields for a username and password and opens nothing automatically. The card shows this address under **Open a sign-in method automatically**, with a button to copy it. Opened from the Home Assistant sidebar, it shows the Internal URL of your server, as there is no login page inside Home Assistant. Over Remote Access it is the address of the remote app with your Remote ID in it.
 
 Keep this address at hand as an administrator. It is how you sign in with your password while passwords are turned off, or when the identity provider does not work.
 
