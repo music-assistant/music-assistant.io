@@ -50,24 +50,22 @@ At the bottom of the list, administrators find **Run the setup wizard again**, w
 
 Searches can be done via any combination of words or partial words and also via a URL to a source such as `https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu` 
 
-Search opens as a pop-up in the middle of the screen, from **Search** in the sidebar or with Ctrl+K. Below the search box is a row of chips to choose what is searched: **All**, **Tracks**, **Artists**, **Albums**, **Playlists**, **Podcasts**, **Audiobooks**, **Radio**, **Genres** and **Pages**. The **Sources** button limits which music sources are searched.
+Search opens as a pop-up in the middle of the screen, from **Search** in the sidebar or with Ctrl+K. Below the search box is a row of chips to choose what is searched: **Tracks**, **Artists**, **Albums**, **Playlists**, **Radio**, **Podcasts**, **Audiobooks** or **All**. It starts on **Tracks**. Choose **Audiobooks** to also get **Authors** and **Narrators**, and **All** to also find genres. The button at the end of the row limits which music sources are searched.
 
-Results are shown as list rows, with up to 5 for each type and a **Show more** for each type to see the rest. Context sensitive menus are available for each. If the item desired is not found then narrow the search term.
+Results are shown as list rows. **All** shows up to 5 for each type, with a **Show more** for each type to see the rest. Players, pages of the app and live sources with a matching name are listed below the results. Context sensitive menus are available for each. If the item desired is not found then narrow the search term.
 
 ### Search with AI
 
-When you know what a song is about but not what it is called, or only roughly how a name is spelled, type what you do know, such as `the theme song of titanic`, and select **Search with AI** next to the filters. On a phone the button shows only its icon.
-
-[![A line above the search results says what AI searched for, with the other suggestions as buttons](/assets/screenshots/UI-search-with-ai.png)](/assets/screenshots/UI-search-with-ai.png)
-
-The AI engine works out what you most likely mean, and Music Assistant searches your music sources for it. The line **AI searched for:** above the results says what that was. If it guessed wrong, select one of the other suggestions next to it, or **Search for "the theme song of titanic" instead** to go back to your own text. Nothing starts playing until you choose something from the results.
-
-When a normal search finds fewer than three results, a line below them offers the same: **Not what you were looking for? Search with AI**.
+When you know what a song is about but not what it is called, or only roughly how a name is spelled, search for what you do know, such as `the theme song of titanic`. Below the results is the line **Not what you were looking for? Search with AI**. Select its button.
 
 [![Below a single search result, the text Not what you were looking for? with the Search with AI button](/assets/screenshots/UI-search-with-ai-few-results.png)](/assets/screenshots/UI-search-with-ai-few-results.png)
 
+The AI engine works out what you most likely mean, and Music Assistant searches your music sources for it. The line **AI searched for:** above the results says what that was. If it guessed wrong, select one of the other suggestions next to it, or **Search for "the theme song of titanic" instead** to go back to your own text. Nothing starts playing until you choose something from the results.
+
+[![A line above the search results says what AI searched for, with the other suggestions as buttons](/assets/screenshots/UI-search-with-ai.png)](/assets/screenshots/UI-search-with-ai.png)
+
 - The button is there when Music Assistant has a [default AI engine](/settings/ai/#default-engines). Guests don't get it.
-- It finds tracks, albums, artists, radio stations, podcasts and audiobooks. The button is hidden while you search only **Playlists**, **Genres** or **Pages**.
+- It finds tracks, albums, artists, radio stations, podcasts and audiobooks. The button is hidden while you search only **Playlists**.
 - Describe something specific. It can't tell you what is new or popular right now, or find music for a mood, an activity or a genre.
 - You can use it a few times per minute. After that, the app tells you the AI engine is busy, and you can try again a minute later.
 
