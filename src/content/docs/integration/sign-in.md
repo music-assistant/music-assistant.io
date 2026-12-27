@@ -144,9 +144,9 @@ If no administrator can use a sign-in method anymore, for example because it was
 
 Choose a sign-in method under **Open a sign-in method automatically** to have the login page go straight to it. People see **Taking you to** with its name for a moment, and then the page of the identity provider. **Use another way to sign in** stops this and shows the login page.
 
-This happens only once in each browser tab. The login page does not open the sign-in method again after you sign out or after a sign-in that did not work. The same goes for guests who join a party or quiz, and over Remote Access for a sign-in method that is [not offered there](/settings/remote-access/#signing-in). Over Remote Access it also opens nothing on a device that has not signed in to your server before.
+This happens only once in each browser tab. The login page does not open the sign-in method again after you sign out or after a sign-in that did not work. It also does not open for guests who join a party or quiz. Over Remote Access, it does not open on a device that has not signed in to your server before, or when the sign-in method is [not offered there](/settings/remote-access/#signing-in).
 
-**None** turns it off. A chosen sign-in method that cannot be used at the moment shows as **Not available right now**, and the login page opens nothing until it can be used again.
+**None** turns it off. If the sign-in method you chose cannot be used at the moment, it shows as **Not available right now**, and the login page does not open it until it can be used again.
 
 ### The login page with a password
 
