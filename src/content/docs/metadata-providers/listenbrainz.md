@@ -10,7 +10,7 @@ description: Features and Notes for the ListenBrainz Metadata Provider
 ## Features
 
 - Fills the **Top Tracks** of an artist in your library when none of your music services has a ranking for that artist, for example when the artist is only in your local files
-- Tracks you have are shown as your own copy. Other tracks are listed too when you have a music service on which they can be looked up, and that happens when you play or open one
+- Tracks you already have are shown as your own copy. Other tracks are listed too if you have a music service that Music Assistant can look them up on. The lookup happens when you play or open the track
 
 ## Configuration
 
