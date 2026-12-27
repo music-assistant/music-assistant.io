@@ -48,7 +48,7 @@ Some players only play well when they get their music in a slightly different wa
 1. Open the troubleshooter of the player, pick **My problem is not listed, or nothing helped** and then **Try other delivery options**.
 2. The options the player uses now are already selected. Change the ones you were asked to change, and pick **Finish**. When the player is playing, the music stops for a moment and starts again.
 3. Play again what went wrong before.
-4. Open the troubleshooter again, pick **My problem is not listed, or nothing helped** and then **Report the problem**. Say whether it helped, also when it did. The report names the options you switched on or off, so do this while the test still runs.
+4. Open the troubleshooter again, pick **My problem is not listed, or nothing helped** and then **Report the problem**. Send the report even if the test fixed the problem, and include whether it helped. The report shows the options you switched on or off, so do this while the test still runs.
 
 To go back to normal, pick **Stop trying** in the same place, or restart Music Assistant.
 
