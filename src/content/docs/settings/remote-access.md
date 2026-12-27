@@ -22,6 +22,8 @@ Over Remote Access you sign in with your username and password. The login page a
 - <b>Home Assistant.</b> Your Home Assistant has to be reachable from the internet, through Home Assistant Link or an external URL of its own
 - <b>An identity provider.</b> A [sign-in method](/integration/sign-in/) whose issuer URL is an address on the internet, such as `https://auth.example.com`, and not one on your home network. Register the redirect URI `https://app.music-assistant.io/auth/callback/` at the identity provider. The setup lists it with the others, and so does **Reconfigure**
 
+The first time you sign in to your server on a device, the app shows **New server on this device** with the name and the Remote ID of the server. Check that the Remote ID is the one shown on this page, and choose **Continue to sign in**. Once you have signed in, the device remembers your server and does not ask again.
+
 In your [profile](/settings/profile/#linked-sign-ins) you link an account at such an identity provider over Remote Access as well.
 
 ## Links shared with guests
