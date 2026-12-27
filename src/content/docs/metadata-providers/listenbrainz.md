@@ -22,6 +22,7 @@ ListenBrainz requires a personal token, so you need a free ListenBrainz account.
 
 ## Known Issues / Notes
 
-- An artist needs a MusicBrainz ID, which Music Assistant normally finds by itself. ListenBrainz has no ranking for artists that few people listen to
+- Music Assistant can only get a ranking for an artist that has a MusicBrainz ID, which it normally finds by itself
+- ListenBrainz has no ranking for artists that few people listen to
 - If [LastFM Recommendations](/metadata-providers/lastfm-recommendations/) is added as well, the longer of the two rankings is shown
 - To send what you play to your ListenBrainz account, add the [Listenbrainz Scrobbler](/plugins/listenbrainz_scrobble/). It needs the same token
