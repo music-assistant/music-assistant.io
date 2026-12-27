@@ -43,7 +43,7 @@ Missing from the list of players? Pick **My player is not listed**. When somethi
 
 #### Try other delivery options
 
-Some players only play well when they get their music in a slightly different way. **Try other delivery options** lets you test that on your player. Only use it when a maintainer of Music Assistant asks you to, for example in answer to your problem report, and only change the options they name. It is a temporary test: nothing is saved.
+Some players only play well when they get their music in a slightly different way. **Try other delivery options** lets you test that on your player. Only use it when a maintainer of Music Assistant asks you to, for example in answer to your problem report, and only change the options they ask for. It is a temporary test so nothing is saved.
 
 1. Open the troubleshooter of the player, pick **My problem is not listed, or nothing helped** and then **Try other delivery options**.
 2. The options the player uses now are already selected. Change the ones you were asked to change, and pick **Finish**. When the player is playing, the music stops for a moment and starts again.
