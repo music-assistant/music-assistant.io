@@ -50,7 +50,7 @@ At the bottom of the list, administrators find **Run the setup wizard again**, w
 
 Searches can be done via any combination of words or partial words and also via a URL to a source such as `https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu` 
 
-If nothing in your [library](/usage/#the-library) matches what you typed, the names in it that come close are shown instead. A small typo is forgiven (`Hoodie Ellen` finds Hoodie Allen) and a number can be written in digits or in words (`twenty one pilots` finds 21 Pilots), also when you search for an album or a track as `artist - title`.
+If nothing is found in your [library](/usage/#the-library) for what you typed, the closest matches are shown instead. Small typos are forgiven (`Hoodie Ellen` finds Hoodie Allen), and numbers can be written as digits or as words (`twenty one pilots` finds 21 Pilots). This also works when you search for an album or a track as artist - title.
 
 Search opens as a pop-up in the middle of the screen, from **Search** in the sidebar or with Ctrl+K. Below the search box is a row of chips to choose what is searched: **All**, **Tracks**, **Artists**, **Albums**, **Playlists**, **Podcasts**, **Audiobooks**, **Radio**, **Genres** and **Pages**. The **Sources** button limits which music sources are searched.
 
