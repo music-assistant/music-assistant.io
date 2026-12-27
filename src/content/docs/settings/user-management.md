@@ -56,7 +56,7 @@ The **Email** field of a user is there to recognize them when they sign in with 
 
 At the bottom of **Edit user** are the accounts the user signs in with, each with a button to unlink it. The user stays signed in on their devices. Use **Manage access tokens** to end those sessions, or **Disable user** to block the user.
 
-When the email address of a user is still the one of the unlinked account, the next sign-in links that account again. Clear or change the **Email** field as well to prevent that.
+If the user still has the same email address as the unlinked account, that account is linked again the next time they sign in with it. To prevent that, clear or change the **Email** field as well.
 
 An administrator can unlink the last sign-in of a user who has no password. That user can then no longer sign in, until you enter a **New password** for them or they are recognized by their email address.
 
