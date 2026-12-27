@@ -156,7 +156,7 @@ If two between-song segments fall at the same point, AI Radio writes them separa
 | **allow (model may use web)** | The host may search if the AI engine supports it |
 | **force (web search required)** | The segment always searches. Use this for news |
 
-Music Assistant does not search the web itself. These settings add a line to the prompt asking the AI to use current information, and it is up to your AI engine whether it acts on it. Engines with their own built-in search will but local models and models without search will not, and may answer from what they were trained on instead, which can be out of date or wrong.
+Music Assistant does not search the web itself. These settings add a line to the prompt asking the AI to use current information. An [OpenAI Compatible](/plugins/openai_compatible/) service whose address ends in `/responses` also gets the request as a real instruction: with **allow** the model may use the web search of the service, with **force** it must, and a segment whose search did not happen is skipped instead of read from memory. For every other AI engine it is up to the engine whether it acts on the prompt. Engines with their own built-in search will but local models and models without search will not, and may answer from what they were trained on instead, which can be out of date or wrong.
 Use it sparingly. Searching makes a segment slower to prepare, and what it can do depends on your AI engine.
 
 ### Talking over the intro
