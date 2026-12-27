@@ -136,15 +136,15 @@ The **Signing in** card at the top of the page sets how the login page works for
 - <b>An administrator links their account first.</b> The switch can be used once an administrator has linked a sign-in method to their account, with the test in the setup or in their [profile](/settings/profile/#linked-sign-ins)
 - <b>Users who only have a password can no longer sign in.</b> Enter their [email address](/settings/user-management/#email-address) before you turn passwords off, so that the account they sign in with is linked to their user, or let them link it in their profile
 - <b>Administrators can always use their password.</b> They do so on [the login page with a password](#the-login-page-with-a-password)
-- <b>Apps that only know a username and password only let administrators sign in.</b> The Apple TV app and older versions of the mobile app are among them
+- <b>Some apps only support a username and password.</b> Only administrators can sign in to these, which include the Apple TV app and older versions of the mobile app
 
-When no administrator can sign in with a sign-in method anymore, for example because it was removed or the identity provider cannot be reached, everyone can use their password again until one can. The card tells you when this is the case.
+If no administrator can use a sign-in method anymore, for example because it was removed or the identity provider cannot be reached, passwords work for everyone again. They are turned off again once an administrator can use a sign-in method. The card tells you when this is the case.
 
 ### Opening a sign-in method automatically
 
 Choose a sign-in method under **Open a sign-in method automatically** to have the login page go straight to it. People see **Taking you to** with its name for a moment, and then the page of the identity provider. **Use another way to sign in** stops this and shows the login page.
 
-The login page does this once in a browser tab. It stays where it is after you sign out and after a sign-in that did not work. It also stays for guests who join a party or quiz, and over Remote Access for a sign-in method that is [not offered there](/settings/remote-access/#signing-in).
+This happens only once in each browser tab. The login page does not open the sign-in method again after you sign out or after a sign-in that did not work. The same goes for guests who join a party or quiz, and over Remote Access for a sign-in method that is [not offered there](/settings/remote-access/#signing-in).
 
 **None** turns it off. A chosen sign-in method that cannot be used at the moment shows as **Not available right now**, and the login page opens nothing until it can be used again.
 
