@@ -54,7 +54,7 @@ If nothing is found in your [library](/usage/#the-library) for what you typed, t
 
 Search opens as a pop-up in the middle of the screen, from **Search** in the sidebar or with Ctrl+K. Below the search box is a row of chips to choose what is searched: **All**, **Tracks**, **Artists**, **Albums**, **Playlists**, **Podcasts**, **Audiobooks**, **Radio**, **Genres** and **Pages**. The **Sources** button limits which music sources are searched.
 
-Results are shown as list rows, the closest names first, with up to 5 for each type and a **Show more** for each type to see the rest. Context sensitive menus are available for each. If the item desired is not found then narrow the search term.
+Results are shown as list rows, the closest matches first, with up to 5 for each type and a **Show more** for each type to see the rest. Context sensitive menus are available for each. If the item desired is not found then narrow the search term.
 
 ## Player Bar
 [![image](/assets/screenshots/UI-playercontrols-bar.png)](/assets/screenshots/UI-playercontrols-bar.png)
