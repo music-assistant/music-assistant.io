@@ -16,7 +16,7 @@ Signing in with Home Assistant is not set up here. It comes with the connection 
 ## What you need
 
 - An account with the identity provider that lets you register an application there, often called a client
-- An issuer URL that starts with `https://`. This is the address the identity provider calls itself by
+- An issuer URL that starts with `https://`. This is the address that identifies your identity provider, and you can find it in the provider's settings or documentation
 - The addresses people use to open Music Assistant, set correctly in [Music Assistant URL](/settings/core/#music-assistant-url). The identity provider sends the browser back to one of them. See [Which address is used](#which-address-is-used)
 
 ## Adding an identity provider
@@ -27,7 +27,7 @@ Select **Add a sign-in method**, then **OpenID Connect**. The setup takes you th
 2. <b>Find your identity provider.</b> Enter the **Issuer URL**. Music Assistant reads the rest of the settings from that address. **Verify SSL** is an advanced setting, on by default. Only turn it off when your identity provider uses a certificate that Music Assistant does not trust, as anyone who can intercept the connection can then sign in as somebody else
 3. <b>Connect Music Assistant.</b> This step lists one or more redirect URIs. Register Music Assistant as an application at your identity provider with all of them, exactly as shown. Then enter the **Client ID** and **Client secret** it gives you. Leave the secret empty when the application is registered as a public client, which has none
 4. <b>Who can sign in.</b> Choose whether people without a Music Assistant user get one. See [Who can sign in](#who-can-sign-in)
-5. <b>Test the sign-in.</b> Ticked by default. Select **Finish**, then **Open**, and sign in at your identity provider. Nothing is saved before that. Untick it to finish without a test
+5. <b>Test the sign-in.</b> Ticked by default. Select **Finish**, then **Open**, and sign in at your identity provider. Nothing is saved until you have done this. To finish without a test, untick it
 
 <img src="/assets/screenshots/sign-in/redirect-uris.png" alt="The setup step with the redirect URIs to register" style="width: 450px;" loading="lazy" />
 
@@ -100,7 +100,7 @@ Users with a password can link their account themselves, in their [profile](/set
 
 ### Roles by group
 
-New users get the role chosen in **Role of new users**, which starts out as **User**. With **Roles by group** the role depends on the groups someone is in at the identity provider. Add an entry of the form `group=role` for each group, for example `admins=Administrator`. The first entry whose group the user is in counts. The Guest and Service roles cannot be given.
+New users get the role chosen in **Role of new users**, which starts out as **User**. With **Roles by group** the role depends on the groups someone is in at the identity provider. Add an entry of the form `group=role` for each group, for example `admins=Administrator`. If someone is in more than one of the groups, the first matching entry is used. The Guest and Service roles cannot be given.
 
 The role is given when the user is created. When the groups change later, the role stays as it is, and you change it in [user management](/settings/user-management/#editing-users).
 
@@ -114,7 +114,7 @@ Signing in takes the browser to the identity provider and back to Music Assistan
 - The **Internal URL**, from any other address
 - `https://app.music-assistant.io`, when you sign in over [Remote Access](/settings/remote-access/#signing-in)
 
-Both are set under [**Settings → System → Network**](/settings/core/#music-assistant-url). Set an **External URL** when people sign in through your own domain, for example behind a reverse proxy, or when you use Google. Without one, a sign-in always returns to the Internal URL, which usually only works at home.
+The External URL and Internal URL are set under [**Settings → System → Network**](/settings/core/#music-assistant-url). Set an **External URL** when people sign in through your own domain, for example behind a reverse proxy, or when you use Google. Without one, a sign-in always returns to the Internal URL, which usually only works at home.
 
 When you change one of these addresses, register the new redirect URI at the identity provider as well. **Reconfigure** on the sign-in method shows the current list.
 
