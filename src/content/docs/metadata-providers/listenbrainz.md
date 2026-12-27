@@ -14,7 +14,7 @@ description: Features and Notes for the ListenBrainz Metadata Provider
 
 ## Configuration
 
-ListenBrainz only answers with a personal token, so you need a free ListenBrainz account.
+ListenBrainz requires a personal token, so you need a free ListenBrainz account.
 
 1. Sign in on <a href="https://listenbrainz.org" target="_blank" rel="noopener noreferrer">listenbrainz.org</a> and copy your user token from <a href="https://listenbrainz.org/settings/" target="_blank" rel="noopener noreferrer">your settings</a>
 2. In Music Assistant, add **ListenBrainz** from the [Marketplace](/settings/marketplace/)
