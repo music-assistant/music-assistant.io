@@ -89,6 +89,7 @@ An announcement then plays on the speakers that are in the group at that moment.
 
 - Only speakers that can play in sync with each other can be in the group together, see [Which speakers can be grouped together](/faq/groups/#which-speakers-can-be-grouped-together)
 - When Music Assistant restarts, it forgets which speakers joined. Let your automation join them again: an announcement to a group without speakers plays nowhere, and you get no error
+- Do not use a [Universal Group](/faq/groups/#universal-groups) for this. The speakers that joined it drop out when an announcement to the group starts
 
 ## What happens to the music
 
