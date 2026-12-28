@@ -18,7 +18,7 @@ Connecting your account brings your Zvuk library and playlists into Music Assist
 > Without a subscription, this source's full-fledged operation is not guaranteed.
 
 > [!NOTE]
-> Full source documentation (RU/EN): **[trudenboy.github.io/ma-provider-zvuk-music](https://trudenboy.github.io/ma-provider-zvuk-music/)**
+> From Music Assistant 2.12, this source comes from the [community catalog](/settings/marketplace/#the-community-catalog) and is maintained there by <a href="https://github.com/trudenboy" target="_blank" rel="noopener noreferrer">trudenboy</a>. A server that already has it set up [installs it from the community catalog by itself](/settings/marketplace/#something-moved-to-the-community-catalog), with its settings; to add it, [enable the community catalog](/settings/marketplace/#enabling-it) first. The full documentation (RU/EN) is <a href="https://trudenboy.github.io/ma-provider-zvuk-music/" target="_blank" rel="noopener noreferrer">trudenboy.github.io/ma-provider-zvuk-music</a>, and the place to report a problem is <a href="https://github.com/trudenboy/ma-provider-zvuk-music" target="_blank" rel="noopener noreferrer">github.com/trudenboy/ma-provider-zvuk-music</a>.
 
 ## Features
 
