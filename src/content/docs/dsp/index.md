@@ -13,7 +13,7 @@ When playing in a group, individual player DSP settings will only be used for Un
 
 ## The DSP Path
 
-The DSP path applies audio filters in order. Most of them can be added more than once, except Loudness and Speaker Distance. By default, the path has a Gain filter at the start and a [Safety Limiter](#safety-limiter) at the end, which catches clipping, for example after boosting with an equalizer or the Gain filter. DSP itself is off by default, and the filters only work once it is enabled.
+The DSP path applies audio filters in order. Most of them can be added more than once, except Loudness and, on 5.1 and 7.1 players, Speaker Distance. By default, the path has a Gain filter at the start and a [Safety Limiter](#safety-limiter) at the end, which catches clipping, for example after boosting with an equalizer or the Gain filter. DSP itself is off by default, and the filters only work once it is enabled.
 
 The DSP settings can be enabled and disabled via a toggle which allows easy <a href="https://www.youtube.com/watch?v=KefGjPYyIO4" target="_blank" rel="noopener noreferrer">A-B testing</a>
 
