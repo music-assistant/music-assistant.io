@@ -294,6 +294,8 @@ It is possible to map other HA entities to the MA player controls. in order for 
 
 **Minimum and Maximum Volume** Two sliders allow the application of limits to the maximum and minimum values that are sent to the player. The volume sliders in the UI are rescaled so the full 0-100 range will still be seen. (Only shown when the advanced toggle is on)
 
+**Smooth volume transitions** When you change the volume while music plays, it glides to the new level in about half a second instead of jumping to it. Off by default. Only shown for players that can do this: for now Sendspin players, when **Allow older Sendspin devices and apps** is off. Volume changes of Music Assistant itself, such as for an announcement, stay instant.
+
 **Automatically play/resume on power on** If the player supports power control then this option will cause the player to immediately start playing any items in the queue on power on.
 
 **Power off when idle (minutes)** Turns the player off once it has been stopped for this many minutes. The default, 0, never turns it off. Greyed out while Power is set to NONE. Playing, an announcement or turning the player on starts the count over. Pausing does not count as stopped, but Music Assistant stops a paused queue after 30 seconds, so a forgotten pause still ends with the player turned off. A player in a group counts down on its own and leaves the group when it is turned off. Music Assistant can only tell a player is in use when the player reports that it is playing, so a TV or receiver used on another input can be turned off while you are using it.
