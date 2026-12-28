@@ -103,7 +103,7 @@ Spotify will now work, but consider the optional step further below or click `Fi
 
 ### Using librespot instead
 
-`librespot (deprecated)` is only offered when you ask for it: turn on **Show advanced settings** in the step **How Spotify audio is played**. A setup that already plays through librespot shows the choice right away. Instead of the Soloist steps, the setup then asks for a one-time playback approval, through the Spotify app or a web browser.
+`librespot (deprecated)` is only offered when you ask for it: click **Advanced** at the bottom of the step **About Spotify Soloist**, the one that asks to allow the download. A setup that already plays through librespot shows the choice right away. Instead of the Soloist steps, the setup then asks for a one-time playback approval, through the Spotify app or a web browser.
 
 ### Optional: add a personal Client ID
 
