@@ -57,7 +57,9 @@ ESPHome can be unreliable with state updates so issues may occur with this playe
 
 ## Group Behaviour
 
-If an announcement is sent to a native Google Cast Group, Sync Group or a Universal Group, the announcement will always be played to ALL child players. The preference to (not) use a pre-announcement sound is defined on the group player in this case. The volume setting of the announcement is defined per player. If one of the child players was already playing, playback will be interrupted and NOT resumed. Bear that in mind with automations and target announcements to the individual players or just restart individual player playback if/when needed. Google Cast groups should play the announcement in sync.
+If an announcement is sent to a native Google Cast Group, Sync Group or a Universal Group, the announcement will always be played to ALL child players. The preference to (not) use a pre-announcement sound is defined on the group player in this case. The volume setting of the announcement is defined per player. Google Cast groups should play the announcement in sync.
+
+The group doesn't have to be playing. If a child player is playing its own music when you send an announcement to a group that isn't playing, that music stops for the announcement and then continues.
 
 If an announcement is sent to a single player, it plays on that player only, also when that player is grouped with others or leads a group. To play an announcement on all players of a group, send it to the group player (a Sync Group, Universal Group or Google Cast Group).
 
