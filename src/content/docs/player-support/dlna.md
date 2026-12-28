@@ -32,6 +32,7 @@ For information about the settings seen in the MA UI refer to the [Player Suppor
 - <b>[Playback method](/settings/individual-player/#playback-method).</b> By default, a player that can queue up the next song itself uses **Track by track, queued on the player**, and a player that can't uses **Continuous stream**. Some players say they can queue the next song but then refuse it or stop at the end of a song. Music Assistant then starts the next song itself a few seconds later. Set **Continuous stream** to avoid that pause
 - <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Starts on **Lossless, uncompressed** for DLNA
 - <b>Replace Pause with Stop.</b> Some older uPnP players are unable to pause streamed music and ignore the command. Enable this if that occurs and a stop command will be issued for both pause and stop
+- <b>Show title, artist and album on one line.</b> For a device that shows only the title of a track. With this advanced setting on, it shows `Title - Artist - Album`. It is greyed out when **Playback method** is **Continuous stream**
 - <b>[Sample rates supported by this player](/settings/individual-player/#sample-rates-supported-by-this-player).</b> Rates go up to 192 kHz / 24 bit
 - <b>Allow crossfades between tracks of different sample rates.</b> Should be disabled if audio glitches occur during track transitions. Only shown for players that support gapless playback. It applies while **Playback method** is **Track by track, queued on the player**, so it is greyed out on the other methods
 
