@@ -101,8 +101,10 @@ The Service role can do what the User role can, and it can also see the other us
 
 Every music source is either shared or personal.
 
-- <b>Shared (no owner).</b> Administrators manage the source.
-- <b>Personal.</b> The source belongs to one user. Playback from it and its listening history use that user's account.
+- <b>Shared (no owner).</b> Administrators manage the source. Every user who can use it can also change what is on it, as far as their role allows.
+- <b>Personal.</b> The source belongs to one user. Playback from it and its listening history use that user's account. Only the owner can change what is on it.
+
+Changing what is on a source means adding to its library or removing from it, editing its playlists, creating a playlist on it or copying one to it. On a personal source only its owner can do that, also when the source is shared with other users. Administrators are no exception. Users it is shared with can make playlists of their own on Music Assistant itself, see [Playlists](/usage/#playlists). For one streaming account that everyone in the home adds to and edits, leave the source shared, without an owner.
 
 Who else can use a source depends on its sharing:
 

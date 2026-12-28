@@ -150,7 +150,7 @@ There are also two pseudo-playlists, the Infinite Mixes (one based on the whole 
 
 A playlist you create on Music Assistant itself, rather than on a music source, belongs to you, and starts out shared with **All users except guests**, so the other users, Home Assistant automations and voice requests can play it. This includes a [smart playlist](/plugins/smart_playlist/#sharing). To change who can see it, open the playlist and select the share icon, or **Share playlist** in its ⋮ menu. You can keep it to yourself with **Only me**, or share it with **Selected users**, **All users except guests** or **Everyone, including guests**. Turn on **Collaborative** to let them add and remove tracks too, or change the rules of a smart playlist. Administrators can also change who owns a playlist.
 
-The page of a Music Assistant playlist shows who it belongs to and who it is shared with. A playlist that comes from a music source, such as one of your Spotify playlists, is visible to everyone who can use that source. **Add to Playlist** only offers the playlists you can edit.
+The page of a Music Assistant playlist shows who it belongs to and who it is shared with. A playlist that comes from a music source, such as one of your Spotify playlists, is visible to everyone who can use that source. Who can edit it follows the source as well: on a [personal source](/settings/user-management/#personal-and-shared-music-sources) only its owner, on a source without an owner every user who can use it. **Add to Playlist** only offers the playlists you can edit.
 
 ### Changing the order
 
