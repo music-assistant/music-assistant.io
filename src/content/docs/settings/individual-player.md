@@ -237,6 +237,8 @@ Music in 5.1 or 7.1 plays on every player. What you hear depends on the player:
 
 Some [Sonos soundbars](/player-support/sonos/#surround-sound) offer `5.1 surround` too. They get stereo music in stereo, so they have no **Stereo upmix**.
 
+A player that decodes Dolby Atmos itself also has **Audio passthrough** when it is set to `5.1 surround`. With `Dolby Atmos` picked there, an Atmos file from your own music files goes to the player exactly as it is, without DSP, volume normalization and crossfade. See [Dolby Atmos on Sonos soundbars](/player-support/sonos/#dolby-atmos).
+
 7.1 music on a 5.1 player plays the rear channels on the surround speakers. 5.1 music on a 7.1 player leaves the rear speakers silent.
 
 With one of the Track by track options as the [Playback method](#playback-method), there is no crossfade between a stereo track and a 5.1 or 7.1 track.
