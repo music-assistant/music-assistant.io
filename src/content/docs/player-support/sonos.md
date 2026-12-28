@@ -12,6 +12,7 @@ Music Assistant has support for Sonos devices. There are two providers available
 - Sonos devices from the same series (S1 or S2) will play in sync when grouped
 - Sonos devices can optionally be grouped with AirPlay devices
 - A stereo pair or a home theater set made in the Sonos app is one player. For S2 devices it is shown with the layout of its speakers. See [Create a Stereo Pair](/faq/how-to/#create-a-stereo-pair)
+- A Sonos Beam (Gen 2) plays 5.1 and 7.1 music in surround, see [Surround Sound](#surround-sound)
 
 ### AirPlay Functionality
 
@@ -21,6 +22,17 @@ If the Sonos device is grouped with an AirPlay device, or if the default [output
 
 > [!NOTE]
 > If, as a result of grouping, a switch is required to the AirPlay protocol then a small silence due to the stream restart is to be expected.
+
+### Surround Sound
+
+A Sonos Beam (Gen 2) can play music that is in 5.1 or 7.1 in surround. Open the Sonos section on the [Output protocols](/settings/individual-player/#output-protocols) page of the soundbar and set **Output channel mode** to `5.1 surround`. Each channel then plays on its own speaker of the home theater set you made in the Sonos app. A soundbar without surround speakers plays the surround channels itself.
+
+- The soundbar plays surround in one format only, Dolby Digital Plus. Music Assistant sends surround music in that format at 1024 kbit/s, so it is not lossless, whatever [Playback quality](/settings/individual-player/#playback-quality) is set to
+- Stereo music plays at the level of **Playback quality**, and the soundbar spreads it over its surround speakers itself
+- Leave **Playback method** on **Track by track, queued on the player** and **Playback quality** on **Lossless, compressed**. Both are the defaults. With **Continuous stream** everything plays in stereo, and at the other levels of **Playback quality** a surround track can still play in stereo
+- In a group the soundbar plays in stereo, like the other speakers. Radio stations and live sources are stereo too
+
+See [Surround Sound](/settings/individual-player/#surround-sound) for what else applies to surround music.
 
 ## Configuration
 

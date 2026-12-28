@@ -233,7 +233,9 @@ Music in 5.1 or 7.1 plays on every player. What you hear depends on the player:
 | A [home theater set](/player-support/sendspin/#home-theater-sets) of Sendspin speakers, 3.0 to 7.1 | Plays on the speakers of the set | As set in **Stereo upmix** |
 | A stereo pair, or a player with only a subwoofer added | Mixed down to stereo, as on a stereo player | Plays as it is |
 
-`5.1 surround` and `7.1 surround` are only offered on [Sendspin](/player-support/sendspin/) players, and only when the device reports that it can play them. If such a player still plays in stereo, check its **Playback quality**: the device has to offer the layout at that quality too. A home theater set has no **Output channel mode**, as its layout decides what it plays.
+`5.1 surround` and `7.1 surround` are offered on [Sendspin](/player-support/sendspin/) players, when the device reports that it can play them. If such a player still plays in stereo, check its **Playback quality**: the device has to offer the layout at that quality too. A home theater set has no **Output channel mode**, as its layout decides what it plays.
+
+A [Sonos Beam (Gen 2)](/player-support/sonos/#surround-sound) offers `5.1 surround` too. It gets stereo music in stereo, so it has no **Stereo upmix**.
 
 7.1 music on a 5.1 player plays the rear channels on the surround speakers. 5.1 music on a 7.1 player leaves the rear speakers silent.
 
