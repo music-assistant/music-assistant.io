@@ -253,7 +253,7 @@ On a set without surround speakers, **All channel stereo** is the same as **Off*
 
 All three sound about as loud, with similar bass. The deep bass stays on the front speakers, unless a subwoofer takes it over. That is the case on a home theater set with a subwoofer, and on a 5.1 or 7.1 player with **Bass management** on. On a 5.1 or 7.1 player without it, the subwoofer channel stays silent with stereo music.
 
-**Bass management** plays the bass of all speakers on the subwoofer, for a 5.1 or 7.1 player with small speakers. It is off by default. Leave it off when your amplifier or receiver already does this. **Crossover frequency** sets below which frequency the subwoofer takes over, from 40 to 200 Hz, with 80 Hz as the default. Very loud bass is turned down a little to keep it from distorting. A home theater set has [crossover settings of its own](/player-support/sendspin/#with-a-subwoofer) instead.
+**Bass management** plays the bass of all speakers on the subwoofer, for a 5.1 or 7.1 player with small speakers. It is off by default. Leave it off when your amplifier or receiver already does this. **Crossover frequency** sets the point below which the subwoofer takes over. It can be from 40 to 200 Hz, and the default is 80 Hz. Very loud bass is turned down a little to keep it from distorting. A home theater set has [crossover settings of its own](/player-support/sendspin/#with-a-subwoofer) instead.
 
 To adjust the sound of each speaker, or to set how far away it is, see [DSP on 5.1 and 7.1](/dsp/#surround-sound).
 
