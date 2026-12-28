@@ -16,7 +16,7 @@ This page sets how Music Assistant is reached on your network. At the top, **Rem
 
 This card sets the addresses Music Assistant shares with devices and guests. It is always shown, whether or not advanced settings are on. Each switch can be changed back at any time, and what you typed is kept while the page is open.
 
-- <b>Internet.</b> The address used from outside your local network, for links shared with guests such as party and quiz QR codes and, when it uses HTTPS, for casting dashboards. It is also where people return to after signing in with a [sign-in method](/integration/sign-in/#which-address-is-used) from that address. With [remote access](/settings/remote-access/) on, administrators see a **Use remote access** switch. When it is on, guests' links open through remote access, and the card shows that link with a button to copy it. Switch it off to enter an **External URL**, for example the address of your reverse proxy. A set External URL always takes priority over remote access. When remote access is off, the card offers **Set up remote access**. Leave the External URL empty if your server isn't reachable from the internet
+- <b>Internet.</b> The address used from outside your local network, for links shared with guests such as party and quiz QR codes and, when it uses HTTPS, for casting dashboards. It is also where people return to after signing in with a [sign-in method](/integration/sign-in/#which-address-is-used) from that address, and one of the addresses [passkeys](/integration/sign-in/#where-a-passkey-works) work on when it uses HTTPS and a domain name. With [remote access](/settings/remote-access/) on, administrators see a **Use remote access** switch. When it is on, guests' links open through remote access, and the card shows that link with a button to copy it. Switch it off to enter an **External URL**, for example the address of your reverse proxy. A set External URL always takes priority over remote access. When remote access is off, the card offers **Set up remote access**. Leave the External URL empty if your server isn't reachable from the internet
 - <b>Local network.</b> The address shared with devices and apps on your local network. **Automatic** is on by default and shows the address Music Assistant detected, with a button to copy it. Leave it on unless you have a reason not to. Switch it off to enter an **Internal URL** when the detected address does not work for your devices, for example behind a reverse proxy, with a custom hostname or on a server connected to more than one network. Enter the full address including the port, such as `https://music.example.com:443`. The TCP port setting below is separate and still applies, as it's the port Music Assistant itself listens on, which behind a proxy is usually not the port in your Internal URL
 
 ### Options
@@ -65,7 +65,7 @@ The [Home Assistant integration](/integration/), which puts your Music Assistant
 
 ## Sign-in methods
 
-This opens the page with the ways to sign in besides a username and password. An identity provider, such as Authelia or Google, is added here, and the page sets whether people can still sign in with a password. See [Sign-in Methods](/integration/sign-in/).
+This opens the page with the ways to sign in besides a username and password. An identity provider, such as Authelia or Google, is added here, and the page sets whether people can still sign in with a password and shows where passkeys work. See [Sign-in Methods](/integration/sign-in/).
 
 ## Background tasks
 
