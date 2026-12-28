@@ -129,7 +129,7 @@ Normally Music Assistant sends a track as a stream without a known length, which
 With both of the following set, each track is sent with a known length instead, and so is a podcast episode or an audiobook:
 
 - **Playback method** is anything except **Continuous stream**
-- **Playback quality** is **Lossless, uncompressed** or **High quality, compressed**. On Sonos (S2) players and on Cast devices from Google or Samsung, **Lossless, compressed** works as well
+- **Playback quality** is **Lossless, uncompressed** or **High quality, compressed**. On Sonos (S2) players and on Cast devices from Google or Samsung, **Lossless, compressed** works as well, except on a single Chromecast Audio or Google Nest Hub with a 24-bit rate or a rate above 48 kHz selected
 
 The player then shows the real length of the track, and you can pause, resume and seek on the player itself: in the Sonos app, on the progress bar of a Cast display, or with the app, remote or buttons of a DLNA player. Music Assistant follows what the player does.
 
