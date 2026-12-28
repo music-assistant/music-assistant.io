@@ -29,7 +29,7 @@ Sign in and your Qobuz favourites appear in Music Assistant, along with the whol
 ### Other
 
 - Searching the Qobuz catalogue
-- Items in your Qobuz Favourites will be marked as "in library" in Music Assistant, and the tracks in it show up as favorites
+- Items in your Qobuz Favourites will be marked as "in library" in Music Assistant, and the tracks in it show up as favorites when the account belongs to one user (it has an owner, or you are the only user)
 - Marking an item as "in library" or as a favorite from the Music Assistant interface will also mark it as a favorite in Qobuz. Removing a track from your favorites, or disliking it, removes it from your Qobuz Favourites (with **Sync back library additions/removals** on, the default)
 - On playback, the highest quality is preferered automatically
 - Qobuz's editorial album lists appear as rows on the [Discover](/ui/#view---discover) page. New Releases and Editor's Picks are shown by default. Best Sellers, Most Streamed, Press Awards, Qobuzissime and Ideal Discography are hidden until you turn them on in edit mode. These lists are picked by Qobuz and are the same for everyone, not based on your listening
