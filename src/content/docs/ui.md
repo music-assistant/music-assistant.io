@@ -70,7 +70,7 @@ The AI engine works out what you most likely mean, and Music Assistant searches 
 - You can use it a few times per minute. After that, the app tells you the AI engine is busy, and you can try again a minute later.
 
 > [!NOTE]
-> Nothing goes to the AI engine until you select the button. It then gets the text you typed and the filter you chose, and nothing about your library or what you have listened to. Hover over the button to see which AI engine that is.
+> Nothing is sent to the AI engine until you select the button. Only the text you typed and the filter you chose are sent, and nothing about your library or what you have listened to. To see which AI engine is used, hover over the button.
 
 ## Player Bar
 [![image](/assets/screenshots/UI-playercontrols-bar.png)](/assets/screenshots/UI-playercontrols-bar.png)
