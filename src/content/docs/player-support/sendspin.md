@@ -267,7 +267,7 @@ If the set has no speaker for a channel, the speakers nearest to it play that ch
 
 #### One Speaker on Several Channels
 
-A device can take as many channels as it plays together. Pick the same device for each of those channels. A device that plays stereo can take two, which is useful for an amplifier with two speakers connected to it. Common choices are:
+If a device can play several channels at once, you can use it for more than one channel. Pick the same device for each of them. A device that plays stereo can take two, which is useful for an amplifier with two speakers connected to it. Common choices are:
 
 - **Surround left + right** or **Rear left + right**: one amplifier for a pair of speakers
 - **Center + subwoofer**: one amplifier for the center speaker and the subwoofer
