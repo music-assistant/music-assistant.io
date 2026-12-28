@@ -51,5 +51,5 @@ Give either a message or a URL, not both.
 | Text-to-speech entity | `tts_entity_id` | The Home Assistant entity that speaks the message |
 | URL | `url` | The address of the sound to play |
 | Use pre-announce | `use_pre_announce` | Whether a chime plays first. If you leave it out, a message follows the setting of the player and a sound plays without a chime |
-| Pre-announce URL | `pre_announce_url` | The address of a sound to use as the chime |
+| Pre-announce URL | `pre_announce_url` | The address of a sound to use as the chime. It has to end in the name of an audio file, such as `chime.mp3` |
 | Announce volume | `announce_volume` | The volume to play at, from 1 to 100. If you leave it out, the [volume settings](/integration/announcements/#volume) of the player are used. The minimum and maximum in those settings always apply |

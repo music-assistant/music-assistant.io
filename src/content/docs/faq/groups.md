@@ -52,7 +52,7 @@ You do not have to work any of this out yourself: the speakers list in the Add g
 
 **Let speakers join and leave** is on by default.
 
-- **On**. Speakers can be added to and removed from the group at any time, also while it plays, just as with a [temporary group](#temporary-sync-group). The group still keeps its own queue. A group like this can be created without any speakers and have them join later. An announcement to the group plays on the speakers that are in it at that moment, see [Announcing on speakers that join and leave](/integration/announcements/#announcing-on-speakers-that-join-and-leave)
+- **On**. Speakers can be added to and removed from the group at any time, also while it plays, just as with a [temporary group](#temporary-sync-group). The group still keeps its own queue. A group like this can be created without any speakers and have them join later. After a restart of Music Assistant, only the speakers you picked in the group settings are in it. An announcement to the group plays on the speakers that are in it at that moment, see [Announcing on speakers that join and leave](/integration/announcements/#announcing-on-speakers-that-join-and-leave)
 - **Off**. The group always plays on the speakers it was created with. A speaker cannot be taken out while the group plays, although it can be muted (or its volume reduced to 0). Taking a speaker out anyway (playing something else on it, switching it off or ungrouping it) stops the whole group. Use this when the group should always play on all of its speakers
 
 Both the members and this option can be changed later in the group settings on the [player's own settings page](/settings/individual-player/#group-player-settings).

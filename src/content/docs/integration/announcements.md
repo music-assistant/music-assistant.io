@@ -64,6 +64,8 @@ data:
 
 Speakers that you joined to each other, as a [temporary group](/faq/groups/#temporary-sync-group), have no player for the group as a whole. An announcement to the speaker you joined them to is for that speaker alone. To announce on all of them, use a group player.
 
+Use a group player as well to announce on several speakers in sync. When you send an announcement to a few speakers at once, each of them plays it by itself, a little earlier or later than the others. Speakers of the same group can even play it one after the other.
+
 ### Announcing on speakers that join and leave
 
 A group player does not need a fixed set of speakers. When your automations decide which speakers play together, let the speakers join a group player instead of each other:
@@ -85,6 +87,9 @@ A group player does not need a fixed set of speakers. When your automations deci
 
 An announcement then plays on the speakers that are in the group at that moment. `media_player.unjoin` on a speaker takes it out again.
 
+- Only speakers that can play in sync with each other can be in the group together, see [Which speakers can be grouped together](/faq/groups/#which-speakers-can-be-grouped-together)
+- When Music Assistant restarts, it forgets which speakers joined. Let your automation join them again: an announcement to a group without speakers plays nowhere, and you get no error
+
 ## What happens to the music
 
 There are two ways an announcement can play. Music Assistant uses the first one where it can:
@@ -104,9 +109,9 @@ What counts is how the music gets to the speaker, not its brand. A speaker of an
 
 ### In a group
 
-**An announcement to one speaker of a group.** Sonos (S2) and AirPlay speakers play it over the music, and the group plays on. Any other speaker leaves the group for the announcement and joins it again afterwards. The others play on meanwhile, unless the group gets its music through that speaker. Then the music can stop on all of them until the announcement is done.
+**An announcement to one speaker of a group.** Sonos (S2) and AirPlay speakers play it over the music, and the group plays on. Any other speaker leaves the group for the announcement and joins it again afterwards. The others usually play on meanwhile. The music can stop on all of them when the group gets its music through that speaker, or when it is a Google Cast group that was made in the Google Home app.
 
-**An announcement to the whole group.** It plays over the music when the group has only Sonos (S2) speakers in it, or only AirPlay and Sendspin speakers. In any other group the music stops for the announcement and starts again afterwards. Speakers that play music in sync also play the announcement in sync.
+**An announcement to the whole group.** It plays over the music when all speakers in the group are Sonos (S2), or when all of them get the music over AirPlay or Sendspin. That can be a mix of brands: a Sonos speaker in a group with AirPlay speakers gets the music over AirPlay as well. In any other group, such as one with a Google Cast or Squeezelite speaker in it, the music stops for the announcement and starts again afterwards. Speakers that play music in sync also play the announcement in sync.
 
 If the group is not playing but one of its speakers plays something of its own, the announcement plays on that speaker as well. After that it carries on with its own music.
 
@@ -130,7 +135,7 @@ Music that another app plays on the speaker, outside of Music Assistant, may not
 
 ## Volume
 
-An announcement plays louder than the music, so you do not miss it. How much louder is up to the [settings of the player](/settings/individual-player/#announcements-configuration). Turn on **Show advanced settings** there to see them.
+An announcement normally plays louder than the music, so you do not miss it. How much louder is up to the [settings of the player](/settings/individual-player/#announcements-configuration). Turn on **Show advanced settings** there to see them.
 
 **Volume strategy for announcements** decides what the number in **Volume for announcements** means:
 
@@ -141,7 +146,9 @@ An announcement plays louder than the music, so you do not miss it. How much lou
 | Absolute volume | The volume to play at | 40 plays it at 40 |
 | Do not adjust volume | Not used | It plays at 20 |
 
-- An announcement stays between the **Minimum volume level for announcements** and the **Maximum volume level for announcements**, which start out at 15 and 75. This also goes for a volume you give with the announcement itself, but not for **Do not adjust volume**. Raise the maximum if you ask for 90 and get 75, or lower the minimum if announcements are too loud at night
+- An announcement stays between the **Minimum volume level for announcements** and the **Maximum volume level for announcements**, which start out at 15 and 75. This also goes for a volume you give with the announcement itself. Raise the maximum if you ask for 90 and get 75, or lower the minimum if announcements are too loud at night
+- With **Do not adjust volume** the minimum and maximum only count when you give a volume with the announcement
+- When the music plays louder than the maximum, the announcement is quieter than the music. Raise the maximum of a player whose volume is always at 100, such as one that plays through an amplifier
 - In a group, each speaker uses its own volume settings
 - Home Assistant players that support announcements start out with **Do not adjust volume**, because Home Assistant decides how loud they play. If you choose another strategy, or give a volume with the announcement, the music stops for it so that Music Assistant can set the volume
 
@@ -151,10 +158,12 @@ A spoken message starts with a short chime, so people know something is coming. 
 
 - To turn the chime off, or to use a sound of your own, change **Pre-announce TTS announcements** and **Custom (pre)announcement chime URL** in the [settings of the player](/settings/individual-player/#announcements-configuration). For an announcement to a group player, the settings of the group player count
 - To choose for one announcement, use **Play a chime first** in the app, or `use_pre_announce` and `pre_announce_url` in [`music_assistant.play_announcement`](/faq/massannounce/). A sound can have a chime this way as well
+- The address of your own chime has to end in the name of an audio file, such as `chime.mp3`
 
 ## Known Issues / Notes
 
 - The address of a sound starts with `http://` or `https://`, and the Music Assistant server must be able to open it. That it opens in your own browser is not enough, for example when it needs a login
+- Music Assistant also has to be able to open a message that Home Assistant speaks. If you do not hear it, check **Home Assistant URL** under [First things to try](/faq/troubleshooting/#first-things-to-try)
 - Announcements to the same speaker play one after the other
 - Play, pause, next and previous do nothing while an announcement plays. Volume and stop do work
 - A speaker that is off because its [Power control cuts its power](/ha-plugin/#switching-the-player-itself-on-and-off) is only turned on for an announcement to that speaker, not for one to a group it is in
