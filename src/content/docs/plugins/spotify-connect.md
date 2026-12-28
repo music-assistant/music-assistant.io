@@ -38,7 +38,7 @@ The plugin can run on two different playback engines. You choose one while addin
 ## Configuration
 
 1. In Music Assistant, go to **Settings → Music**, click **Add a music source** and select `Spotify Connect`. The plugin only needs to be added once.
-2. Choose the playback engine. For Soloist, the setup walks you through the download consent and creating the API key.
+2. The setup walks you through the download consent for Spotify Soloist and creating the API key. `go-librespot (deprecated)` is only offered when you turn on **Show advanced settings** in the first step; a setup that already runs on it shows the choice right away.
 3. The setup ends by asking which players should appear in the Spotify app (**Connected players**). Each selected player is advertised as its own Spotify Connect device, and the audio always plays on the player whose device you picked in the app. The selection can be changed later in the plugin settings. A player can also be added or removed with **Enable Spotify Connect on this player** under [Audio Sources](/settings/individual-player/#audio-sources) in its own settings.
 4. Optionally change **Advertised device name**, which controls how the devices are named after their player: `Player name | Music Assistant` (the default), `Player name only`, or `Music Assistant | Player name`. Renaming a player renames its device.
 

@@ -79,41 +79,11 @@ Spotify Soloist is preselected for a new setup; setups added before this choice 
 2. Follow the on screen instructions which should take you through the initial flow shown here
 <a href="/assets/screenshots/spotify-phase1.png"><img src="/assets/screenshots/spotify-phase1.png" alt="Preview image" style="width: 800px;"  loading="lazy" /></a>
 
-3. Choose how Spotify audio should be played. `librespot (deprecated)` continues with the one-time playback approval below; `Spotify Soloist (official)` continues with [its own steps](#setting-up-spotify-soloist) instead.
-
-### librespot: the one-time playback approval
-
-Playing audio needs a separate approval from Spotify, on top of the sign-in you just completed.
-
-**Use the Spotify app for this.** It is a couple of taps and it is the smoother of the two routes. The web browser alternative is there for networks where your phone cannot reach the Music Assistant server, and it is more fiddly.
-
-<details>
-<summary>I clicked - Use the Spotify App (recommended)</summary>
-<div>
-
-> [!NOTE]
-> Your mobile device must be on the same network as the MA server for this to work
-
-<a href="/assets/screenshots/spotify-phase2a.png"><img src="/assets/screenshots/spotify-phase2a.png" alt="Preview image" style="width: 800px;"  loading="lazy" /></a>
-</div>
-</details>
-
-<details>
-<summary>I clicked - Use a web browser instead (only if the app route will not work)</summary>
-<div>
-
-> [!NOTE]
-> The webpage error is shown in step 3 is normal. You then need to copy the entire URL from that browser tab and paste it into the dialog shown in the MA UI
-
-<a href="/assets/screenshots/spotify-phase2b.png"><img src="/assets/screenshots/spotify-phase2b.png" alt="Preview image" style="width: 800px;"  loading="lazy" /></a>
-</div>
-</details>
-
-Spotify will now work, but consider the optional step further below or click `Finish` and then `Done`.
+3. The setup continues with Spotify Soloist, which plays the audio. See [Setting up Spotify Soloist](#setting-up-spotify-soloist).
 
 ### Setting up Spotify Soloist
 
-Choosing Soloist replaces the playback approval above with three steps of its own:
+Soloist is set up in three steps:
 
 1. **Allow the download.** Soloist is downloaded from Spotify's servers and run on your behalf. You have to agree to this before the setup continues.
 2. **Create your API key.** Open the <a href="https://developer.spotify.com/dashboard/soloist" target="_blank" rel="noopener noreferrer">Soloist API key page</a>, sign in, accept Spotify's terms if asked, choose `Generate API Key` and paste the key into Music Assistant. Creating the key needs a Premium account. Music Assistant stores it encrypted and only shares it with the Soloist app — your Spotify password is never asked for.
@@ -128,6 +98,12 @@ Choosing Soloist replaces the playback approval above with three steps of its ow
 > If it is, the likely cause is Docker networking. Both the Home Assistant app and the Docker container share their host's networks, and these usually include internal Docker networks your phone or computer cannot reach. Soloist cannot be limited to one network, so it announces `Music Assistant Pairing` on all of them, and the Spotify app may try one of the unreachable addresses. The device then never appears, or it hangs on "Connecting" until the setup times out.
 >
 > Which address gets used varies, so it is worth another go. Run the setup again and pair from a different device: a phone instead of a computer, or the other way round. Keep trying until one connects. You only need to pair once.
+
+Spotify will now work, but consider the optional step further below or click `Finish` and then `Done`.
+
+### Using librespot instead
+
+`librespot (deprecated)` is only offered when you ask for it: turn on **Show advanced settings** in the step **How Spotify audio is played**. A setup that already plays through librespot shows the choice right away. Instead of the Soloist steps, the setup then asks for a one-time playback approval, through the Spotify app or a web browser.
 
 ### Optional: add a personal Client ID
 
