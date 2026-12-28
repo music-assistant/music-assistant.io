@@ -15,12 +15,6 @@ On the right side of each username is a ⋮ menu which has four menu items
 - <b>Disable User.</b> Prevents user access. Settings are preserved
 - <b>Delete User.</b> Completely removes a user and all of their settings. Music sources they owned lose their owner, and a source only they could use is then off limits to everyone until an administrator changes its access. Their Music Assistant playlists become visible to everyone
 
-## Account access
-
-Below the users, on the **Users** tab:
-
-- <b>Allow user self-registration.</b> Allows users to create accounts by logging in with Home Assistant. On by default. Only appears when Music Assistant is connected to Home Assistant under [**Settings → System → Home Assistant**](/settings/core/#home-assistant), since the login goes through your HA instance
-
 ## Editing Users
 
 ![Preview image](/assets/screenshots/edit-user.png)

@@ -11,7 +11,7 @@ Administrators find the page under **Settings → System → Sign-in methods**.
 
 ![The Sign-in methods page with one identity provider](/assets/screenshots/sign-in/page.png)
 
-Signing in with Home Assistant is not set up here. It comes with the connection to Home Assistant, on [**Settings → System → Home Assistant**](/settings/core/#home-assistant).
+Signing in with Home Assistant is not set up here. It comes with the connection to Home Assistant, see [Signing in with Home Assistant](#signing-in-with-home-assistant).
 
 ## What you need
 
@@ -122,6 +122,14 @@ Signing in takes the browser to the identity provider and back to Music Assistan
 The External URL and Internal URL are set under [**Settings → System → Network**](/settings/core/#music-assistant-url). Set an **External URL** when people sign in through your own domain, for example behind a reverse proxy, or when you use Google. Without one, a sign-in always returns to the Internal URL, which usually only works at home.
 
 When you change one of these addresses, register the new redirect URI at the identity provider as well. **Reconfigure** on the sign-in method shows the current list.
+
+## Signing in with Home Assistant
+
+The **Home Assistant** sign-in method appears on this page once Music Assistant is connected to Home Assistant, on [**Settings → System → Home Assistant**](/settings/core/#home-assistant). The login page then has a **Sign in with Home Assistant** button.
+
+Its **Create users** option starts out on: everyone who signs in with Home Assistant and has no Music Assistant user gets a new one. With it off, only someone whose Home Assistant account is linked to a user, or has the same username as a user, can sign in with Home Assistant. The **Sign in with Home Assistant** switch on the Home Assistant settings page changes the same option.
+
+Someone who opens Music Assistant from the Home Assistant sidebar gets a user either way.
 
 ## Passkeys
 
