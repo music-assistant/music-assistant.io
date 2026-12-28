@@ -292,7 +292,7 @@ The ⋮ menu at the top right of the player's settings shows what you can add to
 - The menu only offers what leaves one of the layouts above: rear speakers can only be added to a **5.1** player, and on a **7.1** player the rear speakers are removed first
 - A device you add plays one channel, or both channels of a pair. A device on more channels is chosen when you make the set: take the set apart and make it again
 - A device on several channels leaves with all of them, for example **Remove Center + subwoofer**
-- A device the set can't do without has no item to remove it, such as one on six channels of a **7.1** player
+- If the set can't work without a device, such as one that plays six channels of a **7.1** player, the menu has no option to remove it
 - A removed speaker becomes a player of its own again, with default settings
 - **Take apart** makes every speaker a player of its own again
 
