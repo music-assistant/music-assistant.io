@@ -46,7 +46,7 @@ Connecting your account puts your Deezer favourites and playlists alongside the 
 
 ## Configuration
 
-Deezer has no sign-in for outside apps, so Music Assistant needs a value from your account called an ARL token. You no longer need your browser's developer tools to get it:
+Deezer has no sign-in for outside apps, so Music Assistant needs a value from your account called an ARL token. To get it and connect your account:
 
 1. In Music Assistant, go to **Settings → Music → Add a music source** and select `Deezer`.
 2. In another browser tab, sign in at <a href="https://www.deezer.com/login" target="_blank" rel="noopener noreferrer">deezer.com</a>.
