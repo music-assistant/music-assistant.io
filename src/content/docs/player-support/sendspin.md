@@ -289,7 +289,7 @@ The row of the device on the **Output protocols** page shows the channels it pla
 The ⋮ menu at the top right of the player's settings shows what you can add to or remove from the layout it has now, such as **Add center speaker…**, **Add surround speakers…** or **Remove subwoofer**. This also turns a stereo pair into a home theater set.
 
 - Surround speakers and rear speakers are added and removed as a pair
-- The menu only offers what leaves one of the layouts above: rear speakers can only be added to a **5.1** player, and on a **7.1** player the rear speakers are removed first
+- The menu only offers changes that result in one of the layouts above. Rear speakers can only be added to a **5.1** player, and on a **7.1** player the rear speakers are removed first
 - A device you add plays one channel, or both channels of a pair. To use a device for more channels than that, take the set apart and make it again
 - A device on several channels leaves with all of them, for example **Remove Center + subwoofer**
 - If the set can't work without a device, such as one that plays six channels of a **7.1** player, the menu has no option to remove it
