@@ -153,6 +153,7 @@ When you turn off Remote Access or change the domain name of the External URL, t
 The login page has the button **Sign in with a passkey** once someone on your server has a passkey that can be used from there.
 
 - <b>On the address of the passkey.</b> Your browser asks for the passkey right away. You do not enter a username
+- <b>At the username field.</b> On the address of the passkey, your browser or password manager also lists your passkey when you select the **Username** field. Choose it there to sign in without the button
 - <b>On another address or in the desktop app.</b> The button opens a page of your server on the External URL, for example when you are at a local address. Select **Use a passkey** there, and you return to where you started, signed in. The desktop app opens this page in your browser. The External URL has to work on the device you use, even when you are at home
 
 Over Remote Access, see [Signing in](/settings/remote-access/#signing-in).
