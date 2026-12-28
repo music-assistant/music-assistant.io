@@ -32,10 +32,27 @@ Crossfade is a queue setting. Set it for all players in the [Playback settings](
 | --- | --- |
 | **Standard Crossfade** | A simple time-based crossfade of a configurable duration. Used as a fallback when Smart Fades cannot run. |
 | **Smart Crossfade** | Uses the Smart Fades analysis to choose a transition that suits each pair of tracks, as described above. |
+| **Radio DJ Mix** | Plays each track to its real ending, then starts the next one at full volume. See [Radio DJ Mix](#radio-dj-mix). |
 
 The duration used for Standard Crossfade (and as a fallback for Smart Crossfade) is set with "Standard crossfade duration (seconds)" in the Playback settings, which shows while Standard Crossfade is selected there.
 
 Some players don't natively support gapless playback, such as Google Cast speakers. On those, crossfade needs **Continuous stream** as the [Playback method](/settings/individual-player/#playback-method) of the player.
+
+## Radio DJ Mix
+
+Radio DJ Mix does what a radio DJ would do: the current track plays to its real ending, then the next one starts at full volume. There is no beatmatching. When the next track starts depends on how the current one ends:
+
+| Ending | What you hear |
+| --- | --- |
+| Stops cold | The next track starts right after the last note, or after its echo when that is short. |
+| Recorded fade-out | The next track starts about 2 seconds after the music has clearly dropped. |
+| Last chord that rings out | The next track can start up to a second sooner, while the chord still rings. |
+| Long quiet ending | It plays on. At most the last 8 seconds are cut, or more when they are barely audible. |
+| One last hit in a quiet ending | The ending is slowly turned up so you hear the hit, and the hit rings out before the next track starts. |
+
+Radio DJ Mix also works without Smart Fades analysis. It then measures how loud a track usually is while it plays. With the analysis it also skips silence at the start of the next track, and lets a singer finish the last word. When it can't tell how a track ends, it uses the standard crossfade.
+
+Radio DJ Mix needs an **Audio buffer size** of `Balanced` or larger; with a smaller one the option is greyed out.
 
 ## How analysis runs
 
@@ -59,4 +76,4 @@ If a server feels sluggish with Smart Fades, remove it under **Settings → Musi
 
 ## Same-album transitions
 
-Tracks from the same album are usually made to flow together, so by default Music Assistant skips crossfading between tracks of the same album. This applies to both Standard and Smart Crossfade. The behaviour can be overridden with the "[Allow crossfade between tracks from the same album"](/settings/playback/#crossfade) setting if cross-fading album-internal tracks is preferred.
+Tracks from the same album are usually made to flow together, so by default Music Assistant skips crossfading between tracks of the same album. This applies to every crossfade mode. The behaviour can be overridden with the "[Allow crossfade between tracks from the same album"](/settings/playback/#crossfade) setting if cross-fading album-internal tracks is preferred.
