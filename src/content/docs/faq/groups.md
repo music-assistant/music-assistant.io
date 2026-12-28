@@ -109,7 +109,7 @@ Earlier versions had an **Output format for Universal Group playback** setting. 
 
 - This kind of group should be avoided if the speakers can be put in a [group player](#group-players) that plays in sync, or a native group
 - Universal Groups cannot contain other groups
-- With [Let speakers join and leave](#dynamic-members) on, a speaker that joins or leaves a Universal Group only does so until you skip a track, play something else on the group or send it an announcement. Then the group plays on the speakers in its settings again, so pick at least one there
+- With [Let speakers join and leave](#dynamic-members) on, other speakers can join a Universal Group, but they drop out when you skip a track, play something else on the group or send it an announcement. The speakers in its settings always stay in it, so pick at least one there
 - When adding a player to an already playing group, MA will try and join seamlessly but there may be a slight pause with some player types
 - The group will not start if one of its speakers is in another group that is playing
 - The group will start even if one or more of its speakers is unavailable
