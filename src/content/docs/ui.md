@@ -58,7 +58,7 @@ Results are shown as list rows, the closest matches first. **All** shows up to 5
 
 ### Search with AI
 
-When you know what a song is about but not what it is called, or only roughly how a name is spelled, search for what you do know, such as `the theme song of titanic`. Below the results is the line **Not what you were looking for? Search with AI**. Select its button.
+Use **Search with AI** when you can describe a song but don't know its title, or aren't sure how a name is spelled. Search for what you do know, such as `the theme song of titanic`, and select **Search with AI** below the results.
 
 [![Below a single search result, the text Not what you were looking for? with the Search with AI button](/assets/screenshots/UI-search-with-ai-few-results.png)](/assets/screenshots/UI-search-with-ai-few-results.png)
 
