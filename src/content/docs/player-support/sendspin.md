@@ -302,7 +302,7 @@ The ⋮ menu at the top right of the player's settings shows what you can add to
 
 The row of each speaker on the **Output protocols** page shows its state:
 
-- **Offline**: the other speakers keep playing their own channels. What the missing speaker plays is not heard until it is back. If it plays the subwoofer channel, the other speakers play the full range in the meantime
+- **Offline**: the other speakers keep playing their own channels. You won't hear the missing speaker's channels until it is back. If it plays the subwoofer channel, the other speakers play the full range in the meantime
 - **Can't play**: the device can no longer play the number of channels it is sent, for example two channels on a device that now only accepts one. It stays silent until it can. If that does not change, swap its **Channel** with a speaker that can, or remove it from the set. Where neither is offered, take the set apart
 
 ## Older Devices
