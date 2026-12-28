@@ -33,6 +33,10 @@ All [Music Sources](/music-providers/) have settings which can be configured. Se
 
 In the **Music sources** list, an administrator sees who owns each source and who can use it, such as `Shared (no owner) · Everyone, including guests`, or the owner's name followed by who it is shared with. They can change both with **Access** in the source's ⋮ menu. Users see the sources they own under **Your sources**, who they are sharing them with, and can change that with **Sharing** in the same menu. Every other source they can use, shared by someone else or without an owner, is listed under **Shared with you** and cannot be changed there. [Personal and shared music sources](/settings/user-management/#personal-and-shared-music-sources) explains each option. For an account of a streaming service that is shared with someone, the same dialog also sets when it plays for others, see [Which account plays](/settings/user-management/#which-account-plays).
 
+## One stream at a time
+
+Some accounts play in only one place at a time. When such an account already plays on a player and you start it on another, the Music Assistant apps ask whether to stop the first player, and other ways to start playback, such as Home Assistant, a voice assistant or the buttons of a player, are refused. **Take over from another player** in the source's options, off by default, stops the first player instead. It is only shown for such an account, and a player you may not control is never stopped.
+
 ## Using another account
 
 A source stays on the account it was set up with. **Reconfigure** is for signing in to that same account again, for example when the login has expired. To use a different account, remove the source and add it again. Most services can be added more than once, so a second account gets a source of its own.
