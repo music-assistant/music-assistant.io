@@ -10,17 +10,14 @@ pluginGroup: incoming
 
 ## Playback engines
 
-The plugin can run on two different playback engines. You choose one while adding the plugin and can switch later by re-running the setup.
-
-**Spotify Soloist (official, recommended)** — Spotify's own playback engine for devices without a screen. Setting it up requires a Spotify **Premium** account initially in order to create a personal API key on the Spotify developer website (the setup guides you through this). Anyone connecting afterwards can use a **Free** (with Spotify ads) or Premium account. If you already use Soloist for Spotify, the plugin reuses that API key and does not ask for it again. Supported Premium accounts may receive lossless audio up to 24-bit/44.1 kHz.
+The plugin runs on **Spotify Soloist**, Spotify's own playback engine for devices without a screen. Setting it up requires a Spotify **Premium** account initially in order to create a personal API key on the Spotify developer website (the setup guides you through this). Anyone connecting afterwards can use a **Free** (with Spotify ads) or Premium account. If you already use Soloist for Spotify, the plugin reuses that API key and does not ask for it again. Supported Premium accounts may receive lossless audio up to 24-bit/44.1 kHz.
 
 > [!NOTE]
 > Music Assistant may not distribute Soloist as part of its own installation, so it is downloaded from Spotify's servers on your behalf (after your consent in the setup) and updated automatically.
 
-**go-librespot (deprecated)** — a community-built, reverse-engineered engine that Spotify is phasing out. No API key or download is needed, but it only works for Premium accounts that already used it in the past year, and Spotify can refuse it at any time.
+### go-librespot (deprecated)
 
-> [!WARNING]
-> go-librespot will be removed in Music Assistant 2.12. If your Spotify Connect plugin still uses it, re-run the setup and choose Spotify Soloist.
+go-librespot is a community-built, reverse-engineered playback engine that Spotify is phasing out. It can stop working at any moment, and it only still works for some older Premium accounts that already played through librespot or an older Spotify Connect device before. It stays available for the setups that still play through it. When it stops working for your account, re-run the setup and choose Spotify Soloist.
 
 ## Features
 
