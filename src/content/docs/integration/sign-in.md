@@ -156,7 +156,7 @@ Two parts of the page set how signing in works for everyone on your server:
 - <b>Music Assistant account.</b> The first row in the list of sign-in methods. It has the switch to [turn off passwords](#turning-off-passwords), and shows [where passkeys work](#where-a-passkey-works)
 - <b>Login page.</b> The card above the list, with the sign-in method that [opens automatically](#opening-a-sign-in-method-automatically). It only shows when there is a sign-in method that can open by itself, which a passkey cannot
 
-![The Signing in card with passwords turned off and a sign-in method that opens automatically](/assets/screenshots/sign-in/policy.png)
+![The Login page card with a sign-in method that opens automatically, and the Music Assistant account row with passwords turned off](/assets/screenshots/sign-in/policy.png)
 
 ### Turning off passwords
 
