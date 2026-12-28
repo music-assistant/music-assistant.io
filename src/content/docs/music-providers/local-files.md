@@ -29,7 +29,7 @@ When streaming sources are also available in MA linking will only occur when the
 
 - Searching for tracks is possible
 - Local music is automatically included in the MA Library
-- Files are not favourited by default. All items can be seen if the "favourite" filter (the heart) is deselected. Items can then be favourited as desired
+- Files are not favourited by default. All items can be seen if the "favourite" filter (the heart) is deselected. Items can then be favourited as desired, or by the [star ratings](#star-ratings) in the files
 - If streaming sources are also connected, then the media will be automatically linked and completed with info from those streaming source(s)
 - On playback, when tracks are linked across sources (or within the same source) Music Assistant picks which copy plays. See [Which Source Plays](/source-selection/)
 - It is possible to add multiple filesystem sources
@@ -155,6 +155,8 @@ In addition to the settings outlined above to configure this source, there are a
 - <b>Import playlists (m3u files) into the Music Assistant library.</b> Define if the import of playlists (m3u files) is desired. When not importing into the library, they can still be manually browsed using the Browse feature.
 - <b>Import podcast/audiobook files into the Music Assistant library.</b> Define if the import of Podcasts/Audiobooks is desired. When not importing into the library, items can still be manually browsed using the Browse feature.
 - <b>Propagate track genres to albums and artists.</b> Derive albums and artist genres from their tracks when album/artist have no genre metadata of their own
+- <b>Like and dislike tracks by their star rating.</b> Uses the [star ratings](#star-ratings) stored in your music files: a track with a high rating is liked and one with a low rating is disliked. It starts out disabled. A new music source also offers it while you add it
+- <b>Like tracks rated / Dislike tracks rated.</b> Which ratings count as a like and which as a dislike. They start out at 4 stars or more for a like and 1 star or less for a dislike. A rating in between does neither
 - <b>Read all files again.</b> A button that reads every file of the source again, instead of only the new and changed ones. Use it when your library does not match your files, for example after an update that reads tags better. On a large library this takes about as long as the first import
 
 ## Known Issues / Notes
@@ -330,6 +332,7 @@ Whether or not MBIDs are present, the artist names themselves need to be encoded
 | Disc Subtitle | Optional | Shown next to the disc number in the album's track list |
 | Date | Recommended | Used as the album date and fallback for track date and used in the UI |
 | Original Release Date<br />Original Release Year | Recommended | Used as the track date and fallback for album date and used in the UI |
+| Rating | Optional | Can like or dislike the track, see [Star Ratings](#star-ratings) |
 | Record label<br />Release country<br />Release status | Optional | Can be used in future UI updates as sorting or search options |
 
 </div>
@@ -347,6 +350,20 @@ Whether or not MBIDs are present, the artist names themselves need to be encoded
 The left column corresponds to the TAG NAME shown in the <a href="https://picard-docs.musicbrainz.org/en/latest/_static/MusicBrainz_Picard_Tag_Map.html" target="_blank" rel="noopener noreferrer">MusicBrainz Picard Tag Mapping</a> table. Refer then to the appropriate tag name for the format of the file being tagged
 
 Loudness tags are read as well. If a file is tagged with ReplayGain or R128 loudness values, Music Assistant uses them for [volume normalization](/faq/tech-info/#volume-normalization) instead of measuring the track itself. Both track and album values are read, and album values are the only way to normalize an album as a whole. Tags added or changed after a track was scanned are picked up with **Refresh item** on the track.
+
+### Star Ratings
+
+Music Assistant reads the star rating that programs such as MusicBee, MediaMonkey, Windows Media Player and MusicBrainz Picard store in a music file. Every way of writing a rating is read as the same half a star to 5 stars, so there is nothing to set up for the program you use. A file without a rating counts as not rated.
+
+With the setting **Like and dislike tracks by their star rating** enabled, the ratings become likes and dislikes:
+
+- A rating gives a track a like or a dislike only when you have not chosen for that track yourself. It does not change a track you liked, disliked or cleared in Music Assistant
+- When you change the rating in a file, the like or dislike follows the new rating, also one you set in Music Assistant. A new rating that is neither high nor low clears it
+- Removing the rating from a file changes nothing
+- Ratings come in when the source is synced, for every file that is new or has changed. Use **Read all files again** to bring in the ratings of the files that are already in your library
+- The likes and dislikes go to the owner of the source, or to every user it is shared with when it has no owner
+
+Ratings are read from the files of a **Local files** source. Tracks from a [CUE sheet](#cue-sheet-support) have none, and neither have the files of a WebDAV or cloud storage source. Ratings given in Apple Music (iTunes) stay in its own library and are not written to the files.
 
 ### Two Releases of the Same Album
 

@@ -38,7 +38,7 @@ The settings open on a list of sections, shown as cards or as a list (switch wit
 - **[AI](/settings/ai/)**. The default AI engines, what uses AI, the AI services and access for AI assistants. For administrators
 - **[Profile](/settings/profile/)**. Your own account, and how the app looks for you. Every user has it
 - **[User management](/settings/user-management/)**. For administrators
-- **[System](/settings/core/)**. The network, [Remote Access](/settings/remote-access/), [Storage](/settings/storage/), Home Assistant, background tasks and diagnostics. For administrators
+- **[System](/settings/core/)**. The network, [Remote Access](/settings/remote-access/), [Storage](/settings/storage/), Home Assistant, [Sign-in methods](/integration/sign-in/), background tasks and diagnostics. For administrators
 - **[About](/settings/about/)**. Version information, credits and more
 
 The settings pages all look alike. A header names the page, with its buttons on the right and, on some pages, a ⋮ menu with options such as **Reset to defaults**. A page that leads to other pages shows them as tiles at the top. A page with settings has one **Options** card with all of the settings, grouped under headings. As soon as there is something to save, a bar with **Save** appears at the bottom of the page; settings in a dialog or in a row that opens in place have their **Save** below them. The **Show advanced settings** toggle in the header of the Options card reveals the settings most people never need, and the choice is remembered for your user. Until you choose, it follows [Expert mode](/settings/profile/#preferences). Pages that also hold a list, such as Metadata, Audio analysis and Background tasks, put their settings and status in rows at the top that open in place, with the list below. The page of a music source, player support, plugin or player also has a **Documentation** button that opens the matching page here.
@@ -50,9 +50,11 @@ At the bottom of the list, administrators find **Run the setup wizard again**, w
 
 Searches can be done via any combination of words or partial words and also via a URL to a source such as `https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu` 
 
+If nothing is found in your [library](/usage/#the-library) for what you typed, the closest matches are shown instead. Small typos are forgiven (`Hoodie Ellen` finds Hoodie Allen), and numbers can be written as digits or as words (`twenty one pilots` finds 21 Pilots). This also works when you search for an album or a track as artist - title.
+
 Search opens as a pop-up in the middle of the screen, from **Search** in the sidebar or with Ctrl+K. Below the search box is a row of chips to choose what is searched: **Tracks**, **Artists**, **Albums**, **Playlists**, **Radio**, **Podcasts**, **Audiobooks** or **All**. It starts on **Tracks**. Choose **Audiobooks** to also get **Authors** and **Narrators**, and **All** to also find genres. The button at the end of the row limits which music sources are searched.
 
-Results are shown as list rows. **All** shows up to 5 for each type, with a **Show more** for each type to see the rest. Players, pages of the app and live sources with a matching name are listed below the results. Context sensitive menus are available for each. If the item desired is not found then narrow the search term.
+Results are shown as list rows, the closest matches first. **All** shows up to 5 for each type, with a **Show more** for each type to see the rest. Players, pages of the app and live sources with a matching name are listed below the results. Context sensitive menus are available for each. If the item desired is not found then narrow the search term.
 
 ### Search with AI
 

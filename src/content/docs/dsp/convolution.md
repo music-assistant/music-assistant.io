@@ -27,6 +27,12 @@ An impulse response almost always changes the overall loudness of the audio, and
 
 ![Convolution](/assets/screenshots/dsp-convolution.png)
 
+### Surround Sound
+
+A player that plays in [5.1 or 7.1](/dsp/#surround-sound) has an **Impulse response per speaker**. Speakers without one play unchanged. When you pick a stereo file, a left speaker uses its left channel and a right speaker its right channel, while the center and the subwoofer use a mix of both.
+
+**Impulse response for stereo streams** is a separate choice. It is used while the player plays in stereo, for example after you set its **Output channel mode** back to stereo. A home theater set never uses it.
+
 ## Managing Impulse Response Files
 
 Impulse responses are stored on the server rather than within an individual player's settings, so a file only needs to be uploaded once and is then available to every player and every DSP preset. The library is opened with the `MANAGE IR FILES` button next to the dropdown.
@@ -43,7 +49,7 @@ Only mono and stereo files are accepted. So-called **true stereo** impulse respo
 
 ### Deleting
 
-The delete icon beside an entry removes it from the library. Because the library is shared, a file may be in use by more than one player, so deleting it also resets any convolution filter that referred to it, on every player and in every preset, back to no impulse response selected. The filters themselves are not removed, and will pass audio through unchanged until another response is chosen.
+The delete icon beside an entry removes it from the library. Because the library is shared, a file may be in use by more than one player, so deleting it also resets any convolution filter that referred to it, on every player and in every preset, back to no impulse response selected. The filters themselves are not removed, and will pass audio through unchanged until another response is chosen. A filter with an impulse response per speaker keeps those of its other speakers.
 
 ![Impulse Response Library](/assets/screenshots/dsp-convolution-irmanager.png)
 

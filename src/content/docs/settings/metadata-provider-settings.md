@@ -25,7 +25,8 @@ MusicBrainz and Playlist Metadata are built in and cannot be turned off. The res
 individually here, or all at once with **Enable metadata retrieval from online metadata sources**
 in the [Metadata settings](#metadata-settings).
 
-Others, such as [LastFM Recommendations](/metadata-providers/lastfm-recommendations/) and
+Others, such as [LastFM Recommendations](/metadata-providers/lastfm-recommendations/),
+[ListenBrainz](/metadata-providers/listenbrainz/), which ranks the top tracks of an artist, and
 [Genius Lyrics](/metadata/lyrics/#genius-lyrics), which adds unsynchronized lyrics as a fallback, are added
 from the [Marketplace](/settings/marketplace/), in the same way as a music source.
 

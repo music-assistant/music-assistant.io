@@ -21,7 +21,7 @@ The line on the left of the DSP settings represents the audio path, in sequentia
 
 Using the icons at the top of the view, the filters can be reordered, disabled/enabled or deleted.
 
-Some filters work on the relationship between the left and right channels and therefore only apply to stereo audio. Balance, Stereo Width and Crossfeed are all passed through unchanged when the source is mono, so they can be left in the path without affecting mono material.
+Some filters work on the relationship between the left and right channels and therefore only apply to stereo audio. Stereo Width and Crossfeed are passed through unchanged when the source is mono, so they can be left in the path without affecting mono material. Together with Balance they are skipped on a player that plays in 5.1 or 7.1, see [Surround Sound](#surround-sound).
 
 ![DSP image](/assets/screenshots/dsp.jpg)
 
@@ -44,6 +44,25 @@ It is also worth remembering that DSP is configured per player, so corrections m
 - **Small speakers distorting or straining on bass**: Add a High Pass filter at around 80 Hz to remove the deep bass they cannot reproduce anyway.
 - **Quiet passages disappear in a noisy room, or for background listening**: The Compressor will even out the difference between loud and quiet.
 - **A boost has introduced clipping or harshness on peaks**: Add a Safety Limiter after the filter responsible.
+
+## Surround Sound
+
+A player set to [5.1 or 7.1](/settings/individual-player/#surround-sound) and a [home theater set](/player-support/sendspin/#home-theater-sets) have the same DSP settings as any other player, with these differences:
+
+| Filter | On 5.1 and 7.1 |
+| --- | --- |
+| [Parametric EQ](/dsp/parametriceq/) | For all speakers, or per speaker |
+| [High/Low-pass](#high-and-low-pass) | For all speakers except the subwoofer, or for one speaker |
+| [Convolution](/dsp/convolution/#surround-sound) | An impulse response per speaker |
+| [Speaker distance](#speaker-distance) | Only available here |
+| Balance, Stereo Width and Crossfeed | Skipped. The app shows a note at the filter |
+| All other filters | For all speakers |
+
+A filter for a speaker the player does not have is skipped too.
+
+**Room correction** does not play on 5.1 or 7.1. A correction you saved is kept, and plays again once the player's **Output channel mode** is back on stereo. A home theater set always plays without it.
+
+To let the subwoofer take over the bass of the other speakers, you don't need a filter. Use **Bass management** in the [settings of a 5.1 or 7.1 player](/settings/individual-player/#surround-sound), or the [crossover settings of a set](/player-support/sendspin/#with-a-subwoofer), which also have a level for the subwoofer.
 
 ## Available Filters
 
@@ -83,6 +102,8 @@ The Slope sets how sharply the audio is removed beyond the cutoff, in decibels p
 
 The most common use is a high-pass to relieve small speakers of deep bass they cannot reproduce anyway, which removes rumble and cone movement that only adds distortion, typically somewhere between 60 Hz and 100 Hz. A low-pass is useful for taming harshness or hiss at the top end, or for feeding a speaker that is only meant to handle the lower part of the range. For gentler shaping of a frequency region rather than removing it outright, the Parametric Equalizer is the better tool.
 
+On a player that plays in 5.1 or 7.1, **This filter will be applied to** sets which speaker is filtered. **All** leaves the subwoofer channel alone, so a high-pass for small speakers does not remove the bass from the subwoofer. To filter that channel, pick **Subwoofer**.
+
 ### Parametric Equalizer
 
 Allows precise adjustment of specific frequency ranges and is the most powerful of the available filters. It is described in detail on the [Parametric Equalizer](/dsp/parametriceq/) page.
@@ -92,6 +113,14 @@ Allows precise adjustment of specific frequency ranges and is the most powerful 
 Sets a hard ceiling that the audio is not allowed to exceed, from −24 dB up to 0 dB, with a default of −2 dB. Anything that would peak above the ceiling is turned down just enough to stay beneath it, leaving everything below the ceiling untouched. Its purpose is to catch clipping rather than to shape the sound, so no make-up gain is applied and the overall level is not raised to compensate.
 
 It is most useful placed after a filter that can add level, such as a Parametric Equalizer with boosted bands, the Gain filter, or Stereo Width set above 1.0. Because filters are applied in order, the limiter must sit after the filter it is protecting against in order to have any effect. A ceiling a little below 0 dB, such as the −2 dB default, is generally a safer choice than 0 dB itself, as it leaves a small amount of headroom for the player's own processing. Unlike Gain or Balance, the filter has no neutral setting, so it is switched off by disabling it rather than by returning the ceiling to a particular value. 
+
+### Speaker Distance
+
+Makes the sound of every speaker reach you at the same moment when the speakers are not all equally far away. It is only offered on a player that plays in 5.1 or 7.1 and on a home theater set, and can be added once per player.
+
+Enter the distance from each speaker to where you listen, in metres. The nearer speakers are then delayed to match the farthest one. A speaker left at 0 is not delayed, so fill in all of them.
+
+<img src="/assets/screenshots/multi-channel/speaker-distance.png" alt="The Speaker distance filter of a 5.1 player" style="width: 700px;" loading="lazy" />
 
 ### Stereo Width
 

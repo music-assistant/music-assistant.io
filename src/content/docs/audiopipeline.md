@@ -28,6 +28,8 @@ The Output section is then shown which, in this example, is simple and just show
 
 MA, by default, sends lossless audio to most players. The exact codec, sample rate or bit depth that are sent to the player depends on the player / output protocol and is found under the ⓘ of that step. Changes to the original audio quality may occur if the [Playback quality](/settings/individual-player/#playback-quality) of the player, or its setting for radio or live sources, is **High quality, compressed** (See the [Groups](#groups) example below) or if the audio is resampled to match the player's maximum or native sample rate or bit depth.
 
+Music in 5.1 or 7.1 is mixed down to stereo, unless the player plays surround itself. See [Surround Sound](/settings/individual-player/#surround-sound).
+
 The maximum sample rate that can be expected can be found in the [Player Providers summary table](/faq/stream-to/#comparing-players-side-by-side). This can be further limited if changes were made to the default options for the player's `Sample Rates Supported by this Player` advanced setting.
 
 > [!NOTE]
