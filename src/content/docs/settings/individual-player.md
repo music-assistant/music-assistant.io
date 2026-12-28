@@ -225,11 +225,15 @@ For group players the following settings will be seen. **Group members** and **A
 
 ## Announcements Configuration
 
-There are a number of configurable options for controlling the volume of [announcements](/integration/announcements/) sent to the MA players. These are well described by the help available by selecting this icon ![image](/assets/icons/question-mark.png) beside each field.
+These settings decide whether an [announcement](/integration/announcements/) to this player starts with a chime, and how loud it plays. All but the first are only shown when the advanced toggle is on.
 
-- <b>Volume strategy.</b> There are four options: `Absolute volume`, `Relative volume increase`, `Volume increase by fixed percentage [default]` and `Do not adjust volume`. The `Maximum` and `Minimum Volume` level boxes do not apply when the `Absolute volume` option is selected
-- <b>Pre-announcement chime.</b> A checkbox that plays a chime before the announcement
+- <b>Pre-announce TTS announcements.</b> Plays a chime before a spoken message. On by default
 - <b>Custom (pre)announcement chime URL.</b> The address of a sound to play as the chime instead of the built-in one
+- <b>Volume strategy for announcements.</b> What the volume of an announcement is based on. There are four options: `Absolute volume`, `Relative volume increase`, `Volume increase by fixed percentage [default]` and `Do not adjust volume`. See [Volume](/integration/announcements/#volume) for what each of them does, with examples
+- <b>Volume for announcements.</b> The number that goes with the strategy, such as the percentage to raise the volume by
+- <b>Minimum volume level for announcements</b> and <b>Maximum volume level for announcements.</b> An announcement never plays below or above these, unless the strategy is `Do not adjust volume`. They start out at 15 and 75
+
+A group player only has the two settings for the chime. Each speaker in the group uses its own volume settings.
 
 ![image](/assets/screenshots/announcements-settings.png)
 

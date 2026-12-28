@@ -32,7 +32,7 @@ Music Assistant players respond to Home Assistant's standard <a href="https://ww
 All of them are listed in the <a href="https://www.home-assistant.io/integrations/music_assistant/#additional-actions" target="_blank" rel="noopener noreferrer">Home Assistant documentation</a>, which is the reference for their parameters. The pages below go further, with worked examples and the details that the HA documentation does not cover.
 
 - [music_assistant.play_media](/faq/massplaymedia/) — play something specific, chosen in as much detail as you like
-- [music_assistant.play_announcement](/faq/massannounce/) — send an audio announcement to a player from a URL
+- [music_assistant.play_announcement](/faq/massannounce/) — speak a message or play a sound on a player, with the music carrying on afterwards
 - [music_assistant.transfer_queue](/faq/masstransfer/) — move a queue from one player to another
 - [music_assistant.search](/faq/masssearch/) — search across all your music sources at once
 - [music_assistant.get_library](/faq/get_library/) — retrieve the full details of items in your library

@@ -52,7 +52,7 @@ You do not have to work any of this out yourself: the speakers list in the Add g
 
 **Let speakers join and leave** is on by default.
 
-- **On**. Speakers can be added to and removed from the group at any time, also while it plays, just as with a [temporary group](#temporary-sync-group). The group still keeps its own queue. A group like this can be created without any speakers and have them join later
+- **On**. Speakers can be added to and removed from the group at any time, also while it plays, just as with a [temporary group](#temporary-sync-group). The group still keeps its own queue. A group like this can be created without any speakers and have them join later. An announcement to the group plays on the speakers that are in it at that moment, see [Announcing on speakers that join and leave](/integration/announcements/#announcing-on-speakers-that-join-and-leave)
 - **Off**. The group always plays on the speakers it was created with. A speaker cannot be taken out while the group plays, although it can be muted (or its volume reduced to 0). Taking a speaker out anyway (playing something else on it, switching it off or ungrouping it) stops the whole group. Use this when the group should always play on all of its speakers
 
 Both the members and this option can be changed later in the group settings on the [player's own settings page](/settings/individual-player/#group-player-settings).
@@ -86,6 +86,7 @@ A temporary group joins other speakers to the speaker that is playing. Use the g
 - Only the speaker the others were joined to holds the queue. For example, player A has a queue and players B and C are joined to player A. If player A is switched off, players B and C stop too. Use a [group player](#group-players) if the group should keep its own queue
 - Some player types may pause momentarily as a new speaker is joined
 - HA automations could be used to quickly create an often used group of players
+- An announcement plays only on the speaker you send it to, also when the others are joined to that speaker. Use a [group player](#group-players) to announce on all of them
 
 ## Universal Groups
 
