@@ -64,7 +64,7 @@ The AI engine works out what you most likely mean, and Music Assistant searches 
 
 [![A line above the search results says what AI searched for, with the other suggestions as buttons](/assets/screenshots/UI-search-with-ai.png)](/assets/screenshots/UI-search-with-ai.png)
 
-- The button is there when Music Assistant has a [default AI engine](/settings/ai/#default-engines). Guests don't get it.
+- The button only appears when Music Assistant has a [default AI engine](/settings/ai/#default-engines), and guests don't see it.
 - It finds tracks, albums, artists, radio stations, podcasts and audiobooks. The button is hidden while you search only **Playlists**.
 - Describe something specific. It can't tell you what is new or popular right now, or find music for a mood, an activity or a genre.
 - You can use it a few times per minute. After that, the app tells you the AI engine is busy, and you can try again a minute later.
