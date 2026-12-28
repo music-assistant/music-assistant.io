@@ -279,7 +279,7 @@ A device that plays more channels, such as an amplifier that takes a whole 5.1 s
 <img src="/assets/screenshots/multi-channel/create-7.1-one-speaker-on-six-channels.png" alt="Making a 7.1 player, with one speaker on six channels and two other speakers on the rear channels" style="width: 400px;" loading="lazy" />
 
 - A set has two speakers or more, so one device can't take every channel of the layout. To play 5.1 or 7.1 on a single device, set its [Output channel mode](/settings/individual-player/#surround-sound) instead
-- When a device is on a number of channels it can't play together, a message below the channels says which numbers it can play. **Create** stays off until the number fits
+- When a device is on a number of channels it can't play together, a message below the channels says which numbers it can play. You can't select **Create** until the number of channels is one the device can play
 - A device that plays one channel at a time moves to the channel you pick it for
 
 The row of the device on the **Output protocols** page shows the channels it plays, such as **Center + subwoofer**, or the name of the layout when it plays a whole one, such as **5.1**. **Channel** in that row swaps the device with another speaker of the set, when each of the two can play the channels of the other. To divide its channels over more devices, remove the device and add speakers in its place, see [Add or Remove Speakers](#add-or-remove-speakers). Where the menu does not offer that, take the set apart and make it again.
