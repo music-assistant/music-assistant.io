@@ -65,7 +65,7 @@ The [Home Assistant integration](/integration/), which puts your Music Assistant
 
 ## Sign-in methods
 
-This opens the page with the ways to sign in besides a username and password. An identity provider, such as Authelia or Google, is added here. See [Sign-in Methods](/integration/sign-in/).
+This opens the page with the ways to sign in besides a username and password. An identity provider, such as Authelia or Google, is added here, and the page sets whether people can still sign in with a password. See [Sign-in Methods](/integration/sign-in/).
 
 ## Background tasks
 
