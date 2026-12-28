@@ -66,7 +66,7 @@ Spotify Soloist is preselected for a new setup; setups added before this choice 
 - Items in your Spotify library (including the Liked Songs playlist) will be added to the Library in Music Assistant
 - Adding an item from Spotify to the Music Assistant Library will also add it to "Your Library" in Spotify
 - Marking an item as a favourite in Music Assistant will also add it to the MA Library and "Your Library" in Spotify
-- Multiple Spotify accounts can be added. All playlists from all accounts will be shown. If a playlist is selected for playback the source Spotify account will be used
+- Multiple Spotify accounts can be added, for example one for each user. Every user sees the playlists of the accounts they can use, and music plays from the account that is closest to them. See [Personal and shared music sources](/settings/user-management/#personal-and-shared-music-sources)
 
 ## Configuration
 

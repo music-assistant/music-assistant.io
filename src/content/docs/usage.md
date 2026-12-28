@@ -44,7 +44,7 @@ The artist page above shows how the library and your sources fit together:
 
 ### Favorites and dislikes
 
-Favorites are personal. Every user has their own favorites and dislikes and only ever sees their own. The library itself is shared by everyone.
+Favorites are personal. Every user has their own favorites and dislikes and only ever sees their own. The library itself is shared, and every user sees the part of it that comes from the [music sources they can use](/settings/user-management/#personal-and-shared-music-sources).
 
 The heart on an item, in a list, on its page or in the player bar, shows its state. Filled when the item is a favorite of yours, a thumbs-down when you dislike it, or an outline when you have indicated neither. Select the icon for a small menu with **Add to favorites** or **Remove from favorites**, **Dislike** or **Remove dislike**, and **Add to playlist**. The heart at the top of a library view narrows the view to your favorites. Deselect it to see everything.
 
