@@ -163,6 +163,7 @@ export default defineConfig({
             { label: "AI", slug: "settings/ai" },
             { label: "Profile", slug: "settings/profile" },
             { label: "User Management", slug: "settings/user-management" },
+            { label: "Sign-in Methods", slug: "integration/sign-in" },
             { label: "System", slug: "settings/core" },
             { label: "Remote Access", slug: "settings/remote-access" },
             { label: "Storage", slug: "settings/storage" },
