@@ -17,9 +17,9 @@ Music Assistant has the ability to <a href="https://www.collinsdictionary.com/di
 
 For LastFM, Music Assistant includes the required API credentials. You do not need to create a LastFM API application.
 
-- Leave the Provider set to `Last.FM`
-- Click `Authorize with lastfm`, this will open a new tab with LastFM where permission must be given by clicking "Yes, allow access"
-- The UI will indicate a successful login. Ensure to click SAVE to complete the configuration
+- Leave the Provider set to `Last.FM` and select <b>Next</b>
+- Select <b>Open</b>, this will open a new tab with LastFM where permission must be given by clicking "Yes, allow access"
+- The setup then finishes by itself
 
 > [!NOTE]
 > The LastFM authorization callback uses the Music Assistant **Internal URL** from the **Music Assistant URL** card in [**Settings → System → Network**](/settings/core/#music-assistant-url). If authorization does not return to Music Assistant, set the Internal URL to the same URL that you use to open Music Assistant in your browser.
