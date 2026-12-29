@@ -31,7 +31,7 @@ This source adds Global Player's live stations to Music Assistant as radio stati
 
 ## Configuration
 
-No account or credentials are required. To add the provider, go to **Settings → Music → Add a music source → Global Player** and click the save button.
+No account or credentials are required. Add it under **Settings → Music → Add a music source → Global Player** and it is ready straight away.
 
 ## Usage
 

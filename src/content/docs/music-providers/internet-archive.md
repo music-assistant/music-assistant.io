@@ -42,7 +42,7 @@ This source gives Music Assistant users free access to millions of audio recordi
 
 ## Configuration:
 
-In the configuration, you only need to click the save button.
+No account or setup is needed. The source is ready as soon as you add it.
 
 ## Known Issues / Notes
 
