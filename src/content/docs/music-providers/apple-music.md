@@ -54,7 +54,7 @@ Click the **Authenticate with Apple Music** button, then in the pop-up window si
     
 ### Settings
 
-- <b>Manual Music User Token.</b> If the normal authentication flow is unavailable then the token can be added manually here
+- <b>Manual Music User Token.</b> If the normal authentication flow is unavailable then the token can be added manually: select <b>Advanced</b> at the bottom of the setup step, enter the token and select <b>Next</b>
 
 <details>
 <summary>Instructions for Manual Token Retrieval</summary>
