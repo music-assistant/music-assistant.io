@@ -243,6 +243,8 @@ With one of the Track by track options as the [Playback method](#playback-method
 
 In a group that plays with **Continuous stream** as its [Playback method](#playback-method), surround music only plays in surround when every player in the group has the same layout. Otherwise all of them get the stereo mix, which a player with more speakers plays as set in its **Stereo upmix**.
 
+When a track has both a stereo and a surround copy, a player that plays surround gets the surround copy and every other player the stereo copy, see [Stereo and surround copies](/source-selection/#stereo-and-surround-copies).
+
 **Stereo upmix** sets how stereo and mono music plays on a player with more than two speakers. It also applies to radio and live sources, and does not change music that is already in 5.1 or 7.1.
 
 | Option | Front speakers | Center | Surround and rear speakers |

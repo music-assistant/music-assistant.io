@@ -20,6 +20,14 @@ With the default settings:
 
 When the chosen copy can't be played, for example because its source is offline, the next copy in line plays instead. With the same settings, Music Assistant makes the same choice every time.
 
+## Stereo and surround copies
+
+A track can have a stereo copy and a copy in 5.1 or 7.1, for example a stereo and a 5.1 file of the same album, or a 5.1 file next to the stereo version on a streaming service. A player that [plays surround](/settings/individual-player/#surround-sound) gets the surround copy, and every other player the stereo copy. A group that plays in stereo gets the stereo copy as well.
+
+This comes before quality. A 5.1 player plays a lossy 5.1 copy rather than a lossless stereo one, and a stereo player plays the stereo copy even when the 5.1 copy is of a better quality. Your personal sources and **Prefer local** still come first, and [**Upgrade copies below**](#upgrade-copies-below) does not replace a copy that fits the player with one that does not.
+
+An album still plays from one source. A source where more of its tracks fit the player is picked before one with a better quality, and when that source has a track in both stereo and surround, the copy that fits the player plays.
+
 ## Which source plays
 
 The **Which source plays** setting decides what wins when a track is available from more than one source. Music Assistant picks an album's source when you queue the album, so a change applies to albums you queue after it. Switching to **Best quality for every track** also affects albums already in the queue.
