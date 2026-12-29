@@ -34,7 +34,7 @@ This source brings live stations, podcasts and artist radio into Music Assistant
 ## Configuration:
 - Select the country whose stations and podcasts you want to listen to
 - Optionally enter the email address and password of your iHeartRadio account
-- Click the save button.
+- Select **Finish**.
 
 ## Settings
 - <b>Country.</b> The catalogue to use. Each country has its own stations and podcasts

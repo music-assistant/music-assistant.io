@@ -32,7 +32,7 @@ This source makes the directory searchable from Music Assistant, so any station 
 
 ## Configuration
 
-In the configuration, you only need to click the save button. 
+No account or setup is needed. The source is ready as soon as you add it.
 
 ## Usage
 

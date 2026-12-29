@@ -31,9 +31,8 @@ Pandora is officially available in the United States only. This source brings th
 | Login Method | Password |
 
 ## Configuration:
-- In the configuration, enter the user name and password
-- Optionally select your music quality preference if you have a paid account
-- Click the save button.
+- Enter the user name and password and select **Finish**
+- Optionally, if you have a paid account, select your music quality preference in the source's settings and select **Save**
 
 ## Settings
 - <b>Username and Password.</b> Account credentials for your Pandora account

@@ -28,7 +28,7 @@ This source adds all channels to Music Assistant as radio stations, in the best 
 
 ## Configuration
 
-In the configuration, you only need to click the save button.
+No account or setup is needed. The source is ready as soon as you add it.
 
 ## Usage
 
