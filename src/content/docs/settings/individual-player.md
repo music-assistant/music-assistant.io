@@ -294,7 +294,7 @@ It is possible to map other HA entities to the MA player controls. in order for 
 
 **Minimum and Maximum Volume** Two sliders allow the application of limits to the maximum and minimum values that are sent to the player. The volume sliders in the UI are rescaled so the full 0-100 range will still be seen. (Only shown when the advanced toggle is on)
 
-**Smooth volume transitions** When you change the volume while music plays, it glides to the new level in about half a second instead of jumping to it. Off by default. Only shown for players that can do this: for now Sendspin players, when **Allow older Sendspin devices and apps** is off. Volume changes of Music Assistant itself, such as for an announcement, stay instant.
+**Smooth volume transitions** When you change the volume while music plays, it glides to the new level in about half a second instead of jumping to it. Off by default. Only shown for players that can do this: AirPlay and Squeezelite players, and Sendspin players when **Allow older Sendspin devices and apps** is off. On a speaker with a volume control of its own that also supports AirPlay, such as a Sonos or WiiM, it is greyed out unless **Volume** is set to Follow protocol. The volume then glides while the speaker plays over AirPlay. Volume changes of Music Assistant itself, such as for an announcement, stay instant.
 
 **Automatically play/resume on power on** If the player supports power control then this option will cause the player to immediately start playing any items in the queue on power on.
 
