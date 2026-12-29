@@ -49,6 +49,8 @@ Apple TV is supported through a Music Assistant app for Apple TV, which is not o
 
 Besides the app, the Apple TV needs to be enabled as an [AirPlay](/player-support/airplay/) player and paired, including the optional **Remote control** step. Like Fully Kiosk, it works on your home network.
 
+To sign in, the app shows a QR code and a short code. Scan the QR code with your phone, or enter the code under [Sign in a device](/settings/profile/#sign-in-a-device) in your profile, and allow it. **Use Password** lets you type your username and password instead.
+
 ### Any other screen
 
 At the bottom of the list, **Get Dashboard URL** copies a link to the dashboard. Open that link in the browser of a smart TV, a tablet or a computer and the dashboard appears there. The link only works once, and only within an hour, so open it soon after copying. Like Google Cast, it needs Remote Access, or an Internal URL or External URL that starts with `https://`. When no display has been found, the list shows "No cast devices found" with **Get Dashboard URL** below it.

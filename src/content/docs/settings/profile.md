@@ -83,6 +83,21 @@ The accounts you can sign in with instead of your password, such as one at an [i
 - <b>Link.</b> Every sign-in method has its own button, such as **Link Google**. It takes you to the identity provider to sign in, and back here. An account can only be linked to one user. The buttons are missing when Music Assistant is opened from the Home Assistant sidebar, and over [Remote Access](/settings/remote-access/#signing-in) for a sign-in method that is not offered there. Open Music Assistant at its own address to link such an account
 - <b>Unlink.</b> The button behind an account removes the link, after a confirmation. Devices that are signed in stay signed in. You cannot unlink your [only way to sign in](#passkeys)
 
+### Sign in a device
+
+A TV or another device without a keyboard, such as the [Apple TV app](/dashboards/#apple-tv), can show a QR code and a short code to sign in with. You approve that here, and the device is signed in as you without typing your password on it. Guests do not have this card.
+
+- <b>With the QR code.</b> Scan it with your phone. Music Assistant opens and asks whether to sign in the device. When you are not signed in on your phone yet, you sign in first
+- <b>With the code.</b> **Enter a code** asks for the code that the device shows
+
+![The question whether to sign in a device, with its name and code](/assets/screenshots/sign-in/sign-in-device.png)
+
+Music Assistant shows the name of the device, its code and the user it will be signed in as. Check that the device shows the same code and choose **Allow**, or **Deny** to refuse it. A code works once, for 10 minutes.
+
+The QR code opens Music Assistant at the [address your server shares](/settings/core/#music-assistant-url): the External URL or Remote Access when there is one, otherwise the local address, which only works on your home network.
+
+A device that is signed in this way is listed with its name under [Active Sessions](#active-sessions). The Apple TV app also gets a token of its own under [Long-lived access tokens](#long-lived-access-tokens). Remove both to sign the device out.
+
 ### Active Sessions
 
 A list of active sessions that have been logged in with this user are shown and can be logged out by using the bin icon
