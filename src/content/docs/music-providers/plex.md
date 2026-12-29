@@ -37,7 +37,7 @@ This source connects Music Assistant to the music library on your Plex server. E
 
 Adding Plex is a step-by-step setup.
 
-1. <b>Plex server details.</b> Enter the **Local server IP** (without any http:// prefix) and the **port** (usually 32400) your server is exposed on. When Music Assistant finds a Plex server on your network, it offers it so you don't have to type the details. Switch on **SSL (HTTPS)** if your server needs it. **Verify certificate** (on by default) is shown with **Show advanced settings**. Select **Next**
+1. <b>Plex server details.</b> Enter the **Local server IP** (without any http:// prefix) and the **port** (usually 32400) your server is exposed on. When Music Assistant finds a Plex server on your network, it offers it so you don't have to type the details. Switch on **SSL (HTTPS)** if your server needs it. **Verify certificate** (on by default) is shown with the **Advanced** link at the bottom of the step. Select **Next**
 2. <b>Authentication.</b> Sign in with your Plex account (MYPLEX.TV) as you normally would for Plex, which may open a pop-up, so watch for your browser's pop-up blocker. If you have configured Plex to allow local connections without authentication (see [Plex Configuration](#plex-configuration) below), you can connect locally instead
 3. <b>Library.</b> Select the library and type (Music, Audiobook, or Podcast) that you would like to use, then finish the setup
 
