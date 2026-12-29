@@ -154,6 +154,7 @@ The login page has the button **Sign in with a passkey** once someone on your se
 
 - <b>On the address of the passkey.</b> Your browser asks for the passkey right away. You do not enter a username
 - <b>At the username field.</b> On the address of the passkey, your browser or password manager also lists your passkey when you select the **Username** field. Choose it there to sign in without the button
+- <b>By itself.</b> In a browser where you added a passkey or signed in with one before, the login page asks for your passkey as soon as it opens. Close the prompt to sign in another way. Like a sign-in method that [opens automatically](#opening-a-sign-in-method-automatically), it does this once in each browser tab and not after you sign out, and such a sign-in method goes first
 - <b>On another address or in the desktop app.</b> The button opens a page of your server on the External URL, for example when you are at a local address. Select **Use a passkey** there, and you return to where you started, signed in. The desktop app opens this page in your browser. The External URL has to work on the device you use, even when you are at home
 
 Over Remote Access, see [Signing in](/settings/remote-access/#signing-in).
@@ -163,7 +164,7 @@ Over Remote Access, see [Signing in](/settings/remote-access/#signing-in).
 Two parts of the page set how signing in works for everyone on your server:
 
 - <b>Music Assistant account.</b> The first row in the list of sign-in methods. It has the switch to [turn off passwords](#turning-off-passwords), and shows [where passkeys work](#where-a-passkey-works)
-- <b>Login page.</b> The card above the list, with the sign-in method that [opens automatically](#opening-a-sign-in-method-automatically). It only shows when there is a sign-in method that can open by itself, which a passkey cannot
+- <b>Login page.</b> The card above the list, with the sign-in method that [opens automatically](#opening-a-sign-in-method-automatically). It only shows when there is a sign-in method that can open by itself. A passkey is not chosen there, as the login page [asks for it by itself](#signing-in-with-a-passkey) in a browser that used one before
 
 ![The Login page card with a sign-in method that opens automatically, and the Music Assistant account row with passwords turned off](/assets/screenshots/sign-in/policy.png)
 

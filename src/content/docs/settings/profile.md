@@ -70,6 +70,8 @@ Sign in with your fingerprint, face or screen lock instead of your password. See
 
 After you sign in with your username and password, Music Assistant offers once to add a passkey when the address you are on can have one and you have none for it yet. **Add a passkey** does the same as the button on this card. **Not now** is remembered on that device, and you can still add a passkey here later.
 
+In a browser where you added a passkey or signed in with one, the login page [asks for it by itself](/integration/sign-in/#signing-in-with-a-passkey) from then on.
+
 A passkey marked **Can't be used: Music Assistant is not reachable at this address right now.** is for an External URL that has changed, or for Remote Access while that is off.
 
 You cannot remove your only way to sign in, whether it is a passkey or a linked sign-in. Set a password, add another passkey or link another sign-in first. While [passwords are turned off](/integration/sign-in/#turning-off-passwords) on the server, setting a password is only enough for administrators.
