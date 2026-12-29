@@ -16,7 +16,7 @@ You measure with a microphone, usually the one in your phone, using the Music As
 
 Measuring needs the mobile app or the desktop app. The versions that can measure are not released yet, and the mobile one will come to the [test versions of the app](/mobile/#official-mobile-apps) first. In the web interface you can listen to, adjust and compare corrections, but not measure.
 
-- The [Music Assistant mobile app](/mobile/#official-mobile-apps) on an Android phone or an iPhone, with a direct connection to your Music Assistant server, for example on the same network. A remote connection does not work, so you cannot measure a speaker that your phone only reaches remotely, such as one in a car
+- The [Music Assistant mobile app](/mobile/#official-mobile-apps) on an Android phone or an iPhone. The phone needs a direct connection to your Music Assistant server, for example on the same network. You cannot measure over a remote connection
 - A speaker that plays on its own, outside any group, and whose volume Music Assistant can set
 - A quiet moment of about 5 to 10 minutes, with fans, the TV and anything else that hums switched off
 - The speaker's own sound features switched off, such as an equalizer, loudness, night mode or its own room correction
@@ -78,7 +78,7 @@ The advanced settings of the first step have two switches, both off by default. 
 | The microphone has not moved | Move about 20 cm (8 in), or about 1 m (3 ft) for the whole room, then measure again. |
 | The microphone moved a little | The spot is kept. Rest the phone on something steady for the next spots. |
 | The speaker turns itself down when it plays loud | Use a lower test volume, which measures it more accurately. |
-| The sound of the speaker changes with its volume | A loudness or dynamic bass setting in the speaker often does this. Turn it off. If you leave it on, the correction leaves the parts that change alone. |
+| The sound of the speaker changes with its volume | A loudness or dynamic bass setting in the speaker often does this. Turn it off. If you leave it on, the parts of the sound that change are not corrected. |
 | The speaker changed its sound while measuring | An adaptive EQ in the speaker does this. Turn it off in the speaker's app and measure again, or keep the result. |
 | The microphone or speaker changes the sound by itself | Turn off sound processing on the speaker, or lower the test volume. |
 
@@ -90,7 +90,7 @@ When the measurement is done, your music continues and you can switch room corre
 
 You hear the change after about 10 seconds on most players and about 2 seconds on Sendspin players. [Some players](/dsp/#hearing-your-changes), such as AirPlay players, interrupt the music each time you switch.
 
-Your music plays a little quieter than before, which leaves room for the correction. You can simply turn the volume up. **Off** and **On** are matched to sound equally loud, so that you compare the sound and not the volume.
+Your music plays a little quieter than before, to leave room for the correction. Turn the volume up to make up for it. **Off** and **On** play equally loud, so that you compare the sound and not the volume.
 
 **Sounds good, save it** saves the correction and makes it the active room correction of the player. If you do not give it a name, it is named after the listening area and the day, such as "Seat, 5 Mar".
 
@@ -129,7 +129,7 @@ You do not need any of the advanced settings for a good result. Each option is o
 **What gets corrected**
 
 - **Correct more than the bass** corrects the higher notes too, even after only one or two spots.
-- **Stronger correction** corrects every measured note and cuts deeper, also where the measurement is less sure.
+- **Stronger correction** corrects every measured note and makes deeper cuts, even where the measurement is less reliable.
 - **Trust my microphone fully** corrects the highest notes too. Only use it with a measurement microphone that you know is accurate.
 - **Tame ringing bass notes** shortens bass notes that linger in the room. It is on by default.
 - **Fill wide dips** raises wide ranges that are too quiet at every spot, by up to 6 dB.
@@ -190,7 +190,7 @@ You cannot measure a group, or a player while it is in one. Ungroup the players 
 
 ## Using a Measurement Microphone
 
-A measurement microphone is more accurate than the microphone of a phone, above all for high frequencies. A phone microphone is only trusted up to about 4 kHz, and nothing above 8 kHz is corrected with it. This also applies to a measurement microphone without its calibration file, unless you switch on **Trust my microphone fully**.
+A measurement microphone is more accurate than the microphone of a phone, especially for high frequencies. A phone microphone is only reliable up to about 4 kHz, so higher notes are corrected less, and nothing above 8 kHz is corrected at all. This also applies to a measurement microphone without its calibration file, unless you switch on **Trust my microphone fully**.
 
 - **Connected to the phone.** Plug the microphone in. In the **Turn phone** step, select **My microphone is somewhere else**, then **I use a calibrated microphone connected to my phone**, and add the calibration file that came with the microphone. At each spot, point the microphone the way its maker says.
 - **Connected to a computer.** In the desktop app, choose the microphone under **This computer** and add its calibration file in the same step. If the input runs above 48 kHz, set it to 48 kHz in the sound settings of the computer.
@@ -201,4 +201,4 @@ A calibration file is a text file with a frequency and a dB value on each line, 
 
 Room correction is separate from the [DSP settings](/dsp/) of a player. It works whether DSP is enabled or not, and it comes first, before the filters of the DSP path.
 
-A correction can make the loudest peaks distort. While DSP is off, Music Assistant adds a [Safety Limiter](/dsp/#safety-limiter) after the correction automatically, and the [Audio Pipeline](/audiopipeline/) shows it. While DSP is on, keep one at the end of the DSP path.
+A correction can make the loudest peaks distort, and a [Safety Limiter](/dsp/#safety-limiter) prevents this. While DSP is off, Music Assistant adds one after the correction automatically, and the [Audio Pipeline](/audiopipeline/) shows it. While DSP is on, make sure there is a Safety Limiter at the end of the DSP path.
