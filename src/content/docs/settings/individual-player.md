@@ -231,7 +231,7 @@ These settings decide whether an [announcement](/integration/announcements/) to 
 - <b>Custom (pre)announcement chime URL.</b> The address of a sound to play as the chime instead of the built-in one. It has to end in the name of an audio file, such as `chime.mp3`
 - <b>Volume strategy for announcements.</b> What the volume of an announcement is based on. There are four options: `Absolute volume`, `Relative volume increase`, `Volume increase by fixed percentage [default]` and `Do not adjust volume`. See [Volume](/integration/announcements/#volume) for what each of them does, with examples
 - <b>Volume for announcements.</b> The number that goes with the strategy, such as the percentage to raise the volume by
-- <b>Minimum volume level for announcements</b> and <b>Maximum volume level for announcements.</b> An announcement never plays below or above these, which start out at 15 and 75. This also goes for a volume you give with the announcement itself. With `Do not adjust volume` they only count for such a volume
+- <b>Minimum volume level for announcements</b> and <b>Maximum volume level for announcements.</b> An announcement never plays below the minimum or above the maximum, which start out at 15 and 75. This also applies to a volume you give with the announcement itself. With `Do not adjust volume`, they only apply when you give a volume that way
 
 A group player only has the two settings for the chime. Each speaker in the group uses its own volume settings.
 

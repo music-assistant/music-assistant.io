@@ -37,7 +37,7 @@ data:
 
 The sound can be anywhere the Music Assistant server can reach:
 
-- In Home Assistant. Put the file in the <a href="https://www.home-assistant.io/integrations/http/#hosting-files" target="_blank" rel="noopener noreferrer">`www` folder</a>. The file `www/doorbell.mp3` then has the address in the example, with the address of your own Home Assistant in front
+- In Home Assistant. Put the file in the <a href="https://www.home-assistant.io/integrations/http/#hosting-files" target="_blank" rel="noopener noreferrer">`www` folder</a>. For a file at `www/doorbell.mp3`, use the address in the example, but replace `http://192.168.1.10:8123` with the address of your own Home Assistant
 - On the internet, such as `https://example.com/doorbell.mp3`
 - On a web server of your own
 

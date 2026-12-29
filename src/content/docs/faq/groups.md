@@ -86,7 +86,7 @@ A temporary group joins other speakers to the speaker that is playing. Use the g
 - Only the speaker the others were joined to holds the queue. For example, player A has a queue and players B and C are joined to player A. If player A is switched off, players B and C stop too. Use a [group player](#group-players) if the group should keep its own queue
 - Some player types may pause momentarily as a new speaker is joined
 - HA automations could be used to quickly create an often used group of players
-- An announcement plays only on the speaker you send it to, also when the others are joined to that speaker. Use a [group player](#group-players) to announce on all of them
+- An announcement plays only on the speaker you send it to, even if other speakers are joined to it. Use a [group player](#group-players) to announce on all of them
 
 ## Universal Groups
 

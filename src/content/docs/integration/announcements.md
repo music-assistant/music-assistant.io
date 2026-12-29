@@ -7,7 +7,7 @@ description: Play a spoken message or a sound on your speakers, from the app or 
 
 An announcement is a spoken message, such as "Dinner is ready!", or a sound, such as a doorbell, that plays on your speakers right away. Music that is playing makes room for it and carries on afterwards.
 
-You send one from the app, or from Home Assistant in a script or an automation. The speaker does not have to support announcements itself, Music Assistant takes care of it.
+You send one from the app, or from Home Assistant in a script or an automation. It works on every speaker, even one that does not support announcements itself, because Music Assistant takes care of it.
 
 ## Sending an announcement
 
@@ -50,7 +50,7 @@ data:
   announce_volume: 40
 ```
 
-- Use the media player entity that comes from the Music Assistant integration. A speaker that Home Assistant also knows through another integration, such as Sonos or Google Cast, has a second entity, and Music Assistant does not see an announcement to that one
+- Use the media player entity that comes from the Music Assistant integration. If Home Assistant also knows the speaker through another integration, such as Sonos or Google Cast, it has a second entity. Music Assistant does not know about announcements sent to that entity, so it cannot handle the music or the volume for them
 - Home Assistant speaks the message itself, with the text-to-speech entity in the action. The engine you chose in Music Assistant is not used
 - Both actions wait until the announcement has played, so the next step of a script runs after it
 
@@ -59,7 +59,7 @@ data:
 | You send it to | It plays on |
 |:--|:--|
 | A speaker | That speaker |
-| A speaker in a group, also the one the others are joined to | Only that speaker |
+| A speaker in a group, even if the others are joined to it | Only that speaker |
 | A [group player](/faq/groups/#group-players) or a Google Cast group | All speakers in the group |
 
 Speakers that you joined to each other, as a [temporary group](/faq/groups/#temporary-sync-group), have no player for the group as a whole. An announcement to the speaker you joined them to is for that speaker alone. To announce on all of them, use a group player.
@@ -120,7 +120,7 @@ If the group is not playing but one of its speakers plays something of its own, 
 
 [Sendspin](/player-support/sendspin/) speakers play an announcement over the music, on their own as well as all together in a group. This includes the Home Assistant Voice PE and other speakers built with ESPHome.
 
-The music stops for the announcement and starts again afterwards when you send it to just one speaker of a group, or when the speaker can not take the announcement at that moment.
+If you send it to just one speaker of a group, or the speaker cannot take the announcement at that moment, the music stops for the announcement and starts again afterwards.
 
 ESPHome speakers on a version before 2026.12, the Music Assistant mobile app before version 0.18.0 and the desktop app can skip a moment of music when the announcement starts. This takes less than a second, or a few seconds when there is an AirPlay speaker in the group.
 
@@ -163,7 +163,7 @@ A spoken message starts with a short chime, so people know something is coming. 
 
 ## Known Issues / Notes
 
-- The address of a sound starts with `http://` or `https://`, and the Music Assistant server must be able to open it. That it opens in your own browser is not enough, for example when it needs a login
+- The address of a sound has to start with `http://` or `https://`, and the Music Assistant server must be able to open it. An address that opens in your own browser may still not work for the server, for example when it needs a login
 - Music Assistant also has to be able to open a message that Home Assistant speaks. If you do not hear it, check **Home Assistant URL** under [First things to try](/faq/troubleshooting/#first-things-to-try)
 - Announcements to the same speaker play one after the other
 - Play, pause, next and previous do nothing while an announcement plays. Volume and stop do work
