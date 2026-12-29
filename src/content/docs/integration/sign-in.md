@@ -5,7 +5,7 @@ description: Sign in to Music Assistant with a passkey, or with an account at an
 
 # Sign-in Methods
 
-You sign in to Music Assistant with a username and password, or with a [passkey](#passkeys). A sign-in method adds another way: a button on the login page that signs you in with an account you already have at an identity provider, such as Authelia, Keycloak or Google. Any identity provider that supports OpenID Connect can be used.
+You sign in to Music Assistant with a username and password, or with a [passkey](#passkeys). You can also add a sign-in method, which puts a button on the login page that signs you in with an account you already have at an identity provider, such as Authelia, Keycloak or Google. Any identity provider that supports OpenID Connect can be used.
 
 Administrators find the page under **Settings → System → Sign-in methods**.
 
@@ -134,7 +134,7 @@ A passkey only works on the address it was added on. Music Assistant has two add
 - The [**External URL**](/settings/core/#music-assistant-url), when it starts with `https://` and has a domain name instead of an IP address
 - `https://app.music-assistant.io`, while [Remote Access](/settings/remote-access/) is on
 
-Add a passkey on each of the two that you use. You cannot add one on a local address that starts with `http://`, such as `http://192.168.1.1:8095`.
+If you use both addresses, add a passkey on each of them. You cannot add one on a local address that starts with `http://`, such as `http://192.168.1.1:8095`.
 
 Administrators find the addresses of their server under **Passkeys** in the [**Music Assistant account**](#how-everyone-signs-in) row. When there are none, it has links to set up Remote Access or an External URL.
 
@@ -145,7 +145,7 @@ When you turn off Remote Access or change the domain name of the External URL, t
 The login page has the button **Sign in with a passkey** once someone on your server has a passkey that can be used from there.
 
 - <b>On the address of the passkey.</b> Your browser asks for the passkey right away. You do not enter a username
-- <b>On another address or in the desktop app.</b> At a local address, for example, the button opens a page of your server on the External URL. Select **Use a passkey** there, and you return to where you started, signed in. The desktop app opens this page in your browser. The External URL has to work on the device you use, also at home
+- <b>On another address or in the desktop app.</b> The button opens a page of your server on the External URL, for example when you are at a local address. Select **Use a passkey** there, and you return to where you started, signed in. The desktop app opens this page in your browser. The External URL has to work on the device you use, even when you are at home
 
 Over Remote Access, see [Signing in](/settings/remote-access/#signing-in).
 
@@ -163,11 +163,11 @@ Two parts of the page set how signing in works for everyone on your server:
 **Allow signing in with a username and password** starts out on. Turn it off to have people sign in with a passkey or a sign-in method only. The login page then shows the buttons for these, without the fields for a username and password.
 
 - <b>An administrator needs another way to sign in first.</b> The switch can be used once an administrator has added a [passkey](/settings/profile/#passkeys), or has linked a sign-in method to their account, with the test in the setup or in their [profile](/settings/profile/#linked-sign-ins). It has to work at the moment you turn passwords off
-- <b>Users who only have a password can no longer sign in.</b> Enter their [email address](/settings/user-management/#email-address) before you turn passwords off, so that the account they sign in with is linked to their user, or let them link it or add a passkey in their profile
+- <b>Users who only have a password can no longer sign in.</b> Before you turn passwords off, ask them to add a passkey or link a sign-in method in their profile. You can also enter their [email address](/settings/user-management/#email-address), so that the account they sign in with is linked to their user
 - <b>Administrators can always use their password.</b> They do so on [the login page with a password](#the-login-page-with-a-password)
 - <b>Some apps only support a username and password.</b> Only administrators can sign in to these, which include the Apple TV app and older versions of the mobile app
 
-Passwords stay off while a sign-in method cannot be reached for a moment. Users who have no other way to sign in wait until it is back, and administrators can sign in with their password.
+Passwords stay off if a sign-in method cannot be reached for a while. Until it is back, users who have no other way to sign in cannot sign in, but administrators can still use their password.
 
 Passwords work for everyone again when no administrator has a working passkey or a linked sign-in method left, for example because that sign-in method was disabled or removed. They are turned off again once an administrator has one. The **Music Assistant account** row tells you when this is the case.
 

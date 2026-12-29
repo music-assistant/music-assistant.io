@@ -64,13 +64,13 @@ If your user has no password, because you sign in another way, this card is call
 
 Sign in with your fingerprint, face or screen lock instead of your password. See [Passkeys](/integration/sign-in/#passkeys) for the addresses they work on and how to sign in with one. Each passkey shows its address, when you added it and when it was last used. Guests do not have this card.
 
-- <b>Add.</b> **Add a passkey** has your browser create one, on your device or in your password manager. It works on the address you are on. Where that is not possible, such as at a local address, in the desktop app or in the Home Assistant sidebar, the card tells you what to open instead of showing the button
+- <b>Add.</b> Select **Add a passkey**, and your browser creates one on your device or in your password manager. It works on the address you are on. You cannot add one at a local address, in the desktop app or in the Home Assistant sidebar. The card then names the address to open instead, or says that Remote Access or an External URL has to be set up first
 - <b>Rename.</b> The pencil changes the name, for example to that of the device it is on
 - <b>Remove.</b> The bin icon removes the passkey, after a confirmation. You can no longer sign in with it, but devices that are signed in stay signed in. Delete it on your device or in your password manager as well, as it stays there
 
 A passkey marked **Can't be used: Music Assistant is not reachable at this address right now.** is for an External URL that has changed, or for Remote Access while that is off.
 
-You cannot remove your only way to sign in, be it a passkey or a linked sign-in. Music Assistant then tells you **This is your only way to sign in. Set up another way to sign in first, then remove this one.** Set a password, add another passkey or link a sign-in first. While [passwords are turned off](/integration/sign-in/#turning-off-passwords) on the server, a password only counts for administrators.
+You cannot remove your only way to sign in, whether it is a passkey or a linked sign-in. Set a password, add another passkey or link another sign-in first. While [passwords are turned off](/integration/sign-in/#turning-off-passwords) on the server, setting a password is only enough for administrators.
 
 ### Linked sign-ins
 
