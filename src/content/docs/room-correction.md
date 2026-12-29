@@ -26,7 +26,7 @@ If you have a measurement microphone connected to a computer, you can use the Mu
 ### Known Limits
 
 - Room correction does not work in surround. A player set to [5.1 or 7.1](/settings/individual-player/#surround-sound) needs its **Output channel mode** on stereo to use it, and a [home theater set](/player-support/sendspin/#home-theater-sets) cannot use it at all.
-- Measuring the phone's own player, with the phone as both the speaker and the microphone, is untested. So is recording with the desktop app on Windows and Linux.
+- Measuring the phone's own player, with the phone as both the speaker and the microphone, is untested.
 
 ## Measuring
 
