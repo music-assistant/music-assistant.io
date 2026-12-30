@@ -52,7 +52,7 @@ Four times a year you get a wrap, a short slideshow about your last three months
 
 The first wrap covers December 2026 to February 2027, so it is ready from 1 March 2027. You need at least 50 finished track plays in the three months to get one.
 
-A new wrap usually opens by itself once, when you open Music Assistant. With **View** in the banner at the top of the Statistics page you can watch it whenever you like, until the next three months are over.
+A new wrap usually opens by itself the first time you open Music Assistant after it is ready. You can watch it again whenever you like with **View** in the banner at the top of the Statistics page, until the next wrap period ends.
 
 Use the arrows to go through the slides, or swipe on a phone:
 
