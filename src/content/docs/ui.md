@@ -52,9 +52,27 @@ Searches can be done via any combination of words or partial words and also via 
 
 If nothing is found in your [library](/usage/#the-library) for what you typed, the closest matches are shown instead. Small typos are forgiven (`Hoodie Ellen` finds Hoodie Allen), and numbers can be written as digits or as words (`twenty one pilots` finds 21 Pilots). This also works when you search for an album or a track as artist - title.
 
-Search opens as a pop-up in the middle of the screen, from **Search** in the sidebar or with Ctrl+K. Below the search box is a row of chips to choose what is searched: **All**, **Tracks**, **Artists**, **Albums**, **Playlists**, **Podcasts**, **Audiobooks**, **Radio**, **Genres** and **Pages**. The **Sources** button limits which music sources are searched.
+Search opens as a pop-up in the middle of the screen, from **Search** in the sidebar or with Ctrl+K. Below the search box is a row of chips to choose what is searched: **Tracks**, **Artists**, **Albums**, **Playlists**, **Radio**, **Podcasts**, **Audiobooks** or **All**. It starts on **Tracks**. Choose **Audiobooks** to also get **Authors** and **Narrators**, and **All** to also find genres. The button at the end of the row limits which music sources are searched.
 
-Results are shown as list rows, the closest matches first, with up to 5 for each type and a **Show more** for each type to see the rest. Context sensitive menus are available for each. If the item desired is not found then narrow the search term.
+Results are shown as list rows, the closest matches first. **All** shows up to 5 for each type, with a **Show more** for each type to see the rest. Players, pages of the app and live sources with a matching name are listed below the results. Context sensitive menus are available for each. If the item desired is not found then narrow the search term.
+
+### Search with AI
+
+Use **Search with AI** when you can describe a song but don't know its title, or aren't sure how a name is spelled. Search for what you do know, such as `the theme song of titanic`, and select **Search with AI** below the results.
+
+[![Below a single search result, the text Not what you were looking for? with the Search with AI button](/assets/screenshots/UI-search-with-ai-few-results.png)](/assets/screenshots/UI-search-with-ai-few-results.png)
+
+The AI engine works out what you most likely mean, and Music Assistant searches your music sources for it. The line **AI searched for:** above the results says what that was. If it guessed wrong, select one of the other suggestions next to it, or **Search for "the theme song of titanic" instead** to go back to your own text. Nothing starts playing until you choose something from the results.
+
+[![A line above the search results says what AI searched for, with the other suggestions as buttons](/assets/screenshots/UI-search-with-ai.png)](/assets/screenshots/UI-search-with-ai.png)
+
+- The button only appears when Music Assistant has a [default AI engine](/settings/ai/#default-engines), and guests don't see it.
+- It finds tracks, albums, artists, radio stations, podcasts and audiobooks. The button is hidden while you search only **Playlists**.
+- Describe something specific. It can't tell you what is new or popular right now, or find music for a mood, an activity or a genre.
+- You can use it a few times per minute. After that, the app tells you the AI engine is busy, and you can try again a minute later.
+
+> [!NOTE]
+> Nothing is sent to the AI engine until you select the button. Only the text you typed and the filter you chose are sent, and nothing about your library or what you have listened to. To see which AI engine is used, hover over the button.
 
 ## Player Bar
 [![image](/assets/screenshots/UI-playercontrols-bar.png)](/assets/screenshots/UI-playercontrols-bar.png)
