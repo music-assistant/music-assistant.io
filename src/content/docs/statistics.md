@@ -73,7 +73,7 @@ The wrap can also compare your listening time with the three months before, and 
 
 - Music Assistant keeps this history since version 2.11, so anything you played before that version is not included
 - Music you play outside Music Assistant is not counted, for example in the app of your streaming service. The same goes for [live sources](/live-sources/), such as Spotify Connect or a line-in. Only audiobooks and podcast episodes that you finish in another app do count, when their source syncs your progress, such as [Audiobookshelf](/music-providers/audiobookshelf/)
-- Podcast episodes and audiobooks count in the total number of plays, and with that in the percentage of **Your number one artist**. They also count in **When you listen** and **Your week by the hour**. The other cards are about music only
+- Podcast episodes and audiobooks count towards the total number of plays, so they also affect the percentage shown in **Your number one artist**. They count in **When you listen** and **Your week by the hour** too. The other cards are about music only
 - Live radio has no end, so it rarely counts as a play, and the songs on it are not counted. On a station that plays separate songs, such as one from [Pandora](/music-providers/pandora/), every song you finish does count
 - **Top genre**, **Release years** and **Top albums** only include tracks in your library, and only when the genre, year or album is known
 - The **Playlists** tab counts each time you play a playlist or add it to the queue
