@@ -117,7 +117,7 @@ While something you installed has a pre-release, its details show **Get pre-rele
 
 When a pre-release turns out well, its maintainers make it the version for everyone. You then have it already. To stop trying them, turn **Get pre-releases** off and select **Go back to version …**, which puts back the version everyone has.
 
-With **Update automatically** on, your server installs a pre-release and goes back from it by itself, once nothing is playing.
+With **Update automatically** on, your server installs each new pre-release by itself. After you turn **Get pre-releases** off, it also goes back by itself. Both wait until nothing is playing.
 
 ### Removing something
 
