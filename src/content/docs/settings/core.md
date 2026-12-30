@@ -35,14 +35,16 @@ The settings below are advanced and only appear when advanced settings are enabl
 
 #### Audio streaming
 
-These settings are only visible when the advanced toggle is on. They will not need to be adjusted in the majority of cases, but users with complicated network setups will find them useful. If MA appears to be set up correctly but no playback occurs, check them.
+- <b>Network of your players and devices.</b> Music Assistant looks for your speakers and other devices on this network and sends them their music over it. This setting is only visible when your server is on more than one network, or when the advanced toggle is on
+  - `Automatic [default]` uses every network your server is on, except those of Docker, virtual machines and VPNs. This fits almost everyone
+  - A single network, shown by the address of your server on it, uses only that one. Choose this when your server is on several networks and your speakers are on one of them. Players on the other networks are then no longer found
+  - `All networks, including Docker and VPN` also uses the networks that `Automatic` leaves out
+
+  You can still open Music Assistant on all your networks, whatever you choose here. Playback stops for a moment when you change it
+
+The settings below are only visible when the advanced toggle is on. They will not need to be adjusted in the majority of cases, but users with complicated network setups will find them useful. If MA appears to be set up correctly but no playback occurs, check them.
 
 - The <b>Published IP address</b> and <b>TCP port</b> are normally populated automatically and set to `auto`. This is the address Music Assistant advertises to stream clients (including [Sendspin](/player-support/sendspin/)) as the place to connect to for audio. It must be a literal IP address reachable by players on your local network, not a hostname, domain name, or URL. If there are issues with playback, confirm the IP address shown is reachable by the players on the local network. The port must be available.
-- <b>Bind to IP/interface.</b> Use in complex network setups to start the streamserver on a specific interface
-
-#### Discovery
-
-- <b>mDNS/Zeroconf discovery interface(s).</b> Options are `Local network interfaces [default]` and `All interfaces`. By default MA uses every network interface of the local network(s) it is connected to, and leaves out the virtual interfaces of Docker, virtual machines, VPNs and Thread. Choose `All interfaces` to include those as well. A change takes effect after restarting Music Assistant. Setting is only visible when the advanced toggle is on
 
 ## Storage
 

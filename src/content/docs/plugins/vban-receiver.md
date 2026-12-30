@@ -26,7 +26,7 @@ If you add the plugin more than once, give each one its own port number.
 
 ### Settings
 
-- <b>Receiver: UDP Port.</b> The port Music Assistant listens on. The sending computer needs to be able to reach your Music Assistant server on this port
+- <b>Receiver: UDP Port.</b> The port Music Assistant listens on. The sending computer needs to be able to reach your Music Assistant server on this port, and can be on any network your server is on
 - <b>Sender: VBAN Stream Name.</b> The name given to the feed on the sending computer. It has to match exactly or nothing will come through. Up to 16 characters, letters and numbers only
 - <b>Sender: VBAN Sender hostname/IP address.</b> The address of the computer sending the audio
 - <b>PCM audio format.</b> Match this to the sending computer
@@ -35,7 +35,6 @@ If you add the plugin more than once, give each one its own port number.
 
 In the ADVANCED section:
 
-- <b>Receiver: Bind to IP/interface.</b> Which of your server's network connections to listen on. The default `0.0.0.0` means all of them, which is almost always what you want
 - <b>Receiver: VBAN queue strategy.</b> What to do when audio arrives faster than it can be dealt with. The options are `Clear entire queue`, `Clear the oldest half of the queue` and `Remove single oldest queue entry`
 - <b>Receiver: VBAN packets queue size.</b> How much audio can wait to be dealt with. Raising it may help on a slower server, but most people never need to touch it
 
