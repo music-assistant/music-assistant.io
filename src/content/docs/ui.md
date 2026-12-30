@@ -200,6 +200,8 @@ Select the pencil icon in the top right to enter edit mode. From there, show or 
 
 Refer to the [Library Recommendations Plugin](/plugins/library-recommendations) for information about the available recommendations rows that are built into Music Assistant.
 
+The **Statistics** row shows how much you played and your top artist, album and track. See [Statistics](/statistics/) for the full page behind it.
+
 ## View - Artist / Album / Track
 
 [![image](/assets/screenshots/UI-artist-view.png)](/assets/screenshots/UI-artist-view.png)

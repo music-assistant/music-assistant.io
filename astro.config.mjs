@@ -205,6 +205,7 @@ export default defineConfig({
             { label: "Dashboards", slug: "dashboards" },
             { label: "Groups", slug: "faq/groups" },
             { label: "Genres", slug: "genres" },
+            { label: "Statistics", slug: "statistics" },
             { label: "Live Sources", slug: "live-sources" },
             { label: "Which Source Plays", slug: "source-selection" },
           ],
