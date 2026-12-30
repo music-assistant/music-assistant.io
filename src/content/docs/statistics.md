@@ -67,7 +67,7 @@ A slide is left out when there is nothing to show on it.
 
 On the last slide, **Play my mix** plays your most played tracks of those months, up to ten. **Save as playlist** keeps them as a playlist in Music Assistant.
 
-The wrap can also compare your listening time with the three months before, and tell how many artists were new to you and which of them you played most. It only does so when your history goes back to the start of those earlier months, so your first wraps usually come without it.
+The wrap can also compare your listening time with the three months before, and show how many artists were new to you and which of them you played most. This needs a full history of those earlier months, so your first wraps usually do not include it.
 
 ## Known Issues / Notes
 
