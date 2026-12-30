@@ -38,7 +38,7 @@ For information about the settings seen in the MA UI refer to the [Player Suppor
 
 ## Known Issues / Notes
 
-- If your device is not found then try turning on the option `allow network scan for discovery`. Note it can take up to 5 mins for players to be discovered (this also applies if a device is turned back on)
+- If your device is not found, go through the [discovery checklist](/faq/networking/#checklist-my-players-are-not-being-discovered). Note it can take up to 5 mins for players to be discovered (this also applies if a device is turned back on)
 - DLNA speakers cannot crossfade by themselves, so Music Assistant mixes a crossfade into the audio it sends. On a player that plays track by track that only sounds right when the player goes from one track into the next without a gap. If you hear a gap between tracks or in the middle of a crossfade, set **Playback method** to [Continuous stream](/faq/tech-info/#track-queueing) in the player's settings. A continuous stream may solve other playback issues too, however it might come with the side effect of disabling actual physical buttons and/or display of metadata on the device itself
 - It is possible to group DLNA players via a [Universal Group](/faq/groups/#universal-groups) although they may not play in sync
 - Although Sonos devices are strictly also based on DLNA, they created their own extra layer on top of that such as crossfade support and many other goodies. It is therefore advised to use the Sonos Player provider with Music Assistant instead of the DLNA provider. MA disables any discovered Sonos DLNA devices by default
