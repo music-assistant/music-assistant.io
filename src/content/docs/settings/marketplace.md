@@ -107,6 +107,18 @@ When a new version fails to start because of a fault in that version, Music Assi
 
 Some updates need a restart. The entry is then marked **Restart needed**: the version you had keeps running until you restart Music Assistant.
 
+### Pre-releases
+
+The maintainers of something in the community catalog can let a few people try a new version before everyone gets it. That is a pre-release: it is checked like any other version, but it can have bugs.
+
+![The details of a plugin with a pre-release on offer](/assets/screenshots/marketplace/community-prereleases.png)
+
+While something you installed has a pre-release, its details show **Get pre-releases**. Open them by selecting it in the Community catalog section of the Installed view. Turn it on, and the pre-releases of that one are offered to you as updates, marked **Pre-release**, until you turn it off again.
+
+When a pre-release turns out well, its maintainers make it the version for everyone. You then have it already. To stop trying them, turn **Get pre-releases** off and select **Go back to version …**, which puts back the version everyone has.
+
+With **Update automatically** on, your server installs a pre-release and goes back from it by itself, once nothing is playing.
+
 ### Removing something
 
 **Remove**, next to it in the Installed view, removes it from your server. What you set up with it stays on the settings page of its kind, where you can remove it too. Install it again later and what you set up with it before comes back.
