@@ -255,6 +255,7 @@ export default defineConfig({
                   label: "Listenbrainz Scrobbler",
                   slug: "plugins/listenbrainz_scrobble",
                 },
+                { label: "MCP Server", slug: "plugins/mcp-server" },
                 {
                   label: "MilkDrop Visualizer",
                   slug: "plugins/milkdrop-visualizer",

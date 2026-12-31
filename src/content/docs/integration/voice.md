@@ -40,6 +40,8 @@ If you are new to blueprints, read the Home Assistant documentation on <a href="
 > [!NOTE]
 > The repository's own README still describes Home Assistant as having no way to start playback by voice. That was written before HA 2025.6 and is now out of date. The blueprints themselves work as documented.
 
+If your conversation agent uses AI, you can also give it the [MCP Server](/plugins/mcp-server/#assist-in-home-assistant) of Music Assistant. It can then search your music, manage the queue and your favorites and playlists, without a blueprint.
+
 ## Custom sentences
 
 Home Assistant does not intend to add further media player actions beyond the ones above, so anything else — shuffle, repeat, clearing the queue, stopping a player, grouping players — needs a sentence you write yourself, wired to a Music Assistant action. See this <a href="https://github.com/orgs/music-assistant/discussions/2176" target="_blank" rel="noopener noreferrer">discussion for how</a>.
