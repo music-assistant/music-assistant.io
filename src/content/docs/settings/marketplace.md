@@ -97,11 +97,13 @@ It names its maintainers, says that it runs as part of your server, and links to
 
 ![The Installed view with two updates waiting](/assets/screenshots/marketplace/installed.png)
 
-Your server checks for new versions when it starts and once a day after that. To check immediately, choose **Check for changes** from the ⋮ menu. When a new version is out, **Version … is available.** appears in the Community catalog section of the Installed view and on the entry's details page. Below it, **What's new** shows the maintainer's release notes and links to the full release on GitHub. Select **Update** to install it. You can update while music is playing, but the entry and anything that depends on it will restart, so music playing through it will stop. If several updates are waiting, **Update all** installs them in one go.
+New versions install by themselves. Your server checks for them when it starts and once a day after that, and waits until nothing is playing before it installs one. To check immediately, choose **Check for changes** from the ⋮ menu.
+
+To install new versions yourself, turn off **Update automatically** in the ⋮ menu.
 
 ![The menu of the Marketplace page](/assets/screenshots/marketplace/community-menu.png)
 
-**Update automatically** in the ⋮ menu installs new versions by themselves. Nothing updates while something is playing: an update waits until playback has stopped.
+While a new version waits, **Version … is available.** appears in the Community catalog section of the Installed view and on the entry's details page. Below it, **What's new** shows the maintainer's release notes and links to the full release on GitHub. Select **Update** to install it right away. You can do that while music is playing, but the entry and anything that depends on it will restart, so music playing through it will stop. If several updates are waiting, **Update all** installs them in one go.
 
 When a new version fails to start because of a fault in that version, Music Assistant puts the version you had before back by itself and says so in the Installed view. Sometimes a restart of Music Assistant is needed to finish that. A failed login or a service that cannot be reached is not such a fault. While the version that failed is still the newest on offer, **Try again** installs it once more.
 
@@ -113,7 +115,7 @@ Some updates need a restart. The entry is then marked **Restart needed**: the ve
 
 ### Disabling it
 
-**Disable the community catalog** is in the ⋮ menu. Remove what you installed from it first. Something Music Assistant installed by itself, because it [moved to the community catalog](#something-moved-to-the-community-catalog), does not count: it keeps running.
+**Disable the community catalog** is in the ⋮ menu. Remove what you installed from it first. Something Music Assistant installed by itself, because it [moved to the community catalog](#something-moved-to-the-community-catalog), does not count: it keeps running, but no longer updates by itself.
 
 ### When something no longer runs
 
@@ -126,6 +128,8 @@ In the Installed view, an entry can carry one of these labels:
 ### Something moved to the community catalog
 
 Now and then something that came with Music Assistant moves to the community catalog, where its own maintainers look after it. If you had it set up, Music Assistant installs it from the community catalog by itself, so it keeps working, also when you never enabled the community catalog. That happens as soon as your server can reach the community catalog and it offers a version for your release of Music Assistant. Until then, its settings say that it moved, or why it could not be installed, and Music Assistant tries again every time it starts and every time it checks the community catalog.
+
+If you never enabled the community catalog, Music Assistant enables it at that moment, so that what moved [updates by itself](#updates) too. If you disabled it yourself, it stays disabled.
 
 Once it is installed, a note, **… moved to the community catalog**, says so at the top of the Marketplace and on the settings page of its kind. **Details** shows the entry, or the Installed view when it does not run, and **Dismiss** puts the note away.
 
