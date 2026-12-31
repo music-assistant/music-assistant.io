@@ -14,7 +14,7 @@ The labels on a source say what it offers: **Library**, **Radio**, **Podcasts**,
 
 An administrator sees every source in one list. A user sees the sources they own under **Your sources**, and every other source they can use under **Shared with you**. See [Owner and sharing](#owner-and-sharing).
 
-**Add a music source** opens the [Marketplace](/settings/marketplace/) on its music sources.
+**Add a music source** opens the [Marketplace](/settings/marketplace/), filtered to show music sources.
 
 ## A source's own page
 
@@ -75,7 +75,9 @@ This page provides tools for maintaining the genre database. The [Genres](/genre
 
 ## Audio analysis
 
-This page lists what is set up to analyse your audio, such as [Loudness Analysis](/audio-analysis/loudness-analysis/), [Smart Fades](/audio-analysis/smart-fades/), [Sonic Analysis](/audio-analysis/sonic-analysis/) and [AcoustID Lookup](/audio-analysis/acoustid/). **Add audio analysis** opens the [Marketplace](/settings/marketplace/) on its audio analysis.
+Audio analysis listens to your music to work out things that the tags and metadata don't provide, such as how loud a track is or where its beats fall. It runs on your own server, and your audio is never uploaded. Only [AcoustID Lookup](/audio-analysis/acoustid/) uses an online service, and it sends a fingerprint of the sound instead of the audio itself.
+
+This page lists what is set up to analyse your audio, such as [Loudness Analysis](/audio-analysis/loudness-analysis/), [Smart Fades](/audio-analysis/smart-fades/), [Sonic Analysis](/audio-analysis/sonic-analysis/) and AcoustID Lookup. **Add audio analysis** opens the [Marketplace](/settings/marketplace/), filtered to show audio analysis providers. You can also remove one here, except Loudness Analysis, which is built in. Smart Fades and Sonic Analysis need the most from your server. If it becomes slow, remove them here, because they keep analysing tracks even when you turn off the feature that uses them.
 
 ### Analysis status
 
