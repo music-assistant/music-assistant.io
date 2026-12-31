@@ -35,6 +35,14 @@ A Sonos Arc, Arc SL, Arc Ultra, Beam (Gen 2) or Beam Ultra can play music that i
 
 See [Surround Sound](/settings/individual-player/#surround-sound) for what else applies to surround music.
 
+#### Dolby Atmos
+
+These soundbars decode Dolby Atmos themselves. To send them a Dolby Atmos file from your own music files exactly as it is, pick `Dolby Atmos` under **Audio passthrough**. You find it below **Output channel mode**, once that is set to `5.1 surround`.
+
+- It applies to files with Dolby Atmos in Dolby Digital Plus, in a folder, on a connected drive or on an SMB or NFS share
+- These tracks play without [DSP](/dsp/), volume normalization and crossfade, as Music Assistant does not change their sound
+- An Atmos track that is not passed through plays in 5.1, like other surround music. That goes for music from a streaming service or from a WebDAV or cloud drive, and for a soundbar that plays in a group
+
 ## Configuration
 
 1. In Music Assistant, go to **Settings → Players → Player support** and check whether `Sonos` is already listed; it is added automatically on new installs. If it is missing, click **Add player support** and select `Sonos`.
