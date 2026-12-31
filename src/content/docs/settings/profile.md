@@ -68,7 +68,7 @@ Sign in with your fingerprint, face or screen lock instead of your password. See
 - <b>Rename.</b> The pencil changes the name, for example to that of the device it is on
 - <b>Remove.</b> The bin icon removes the passkey, after a confirmation. You can no longer sign in with it, but devices that are signed in stay signed in. Delete it on your device or in your password manager as well, as it stays there
 
-After you sign in with your username and password, Music Assistant offers once to add a passkey when the address you are on can have one and you have none for it yet. **Add a passkey** does the same as the button on this card. **Not now** is remembered on that device, and you can still add a passkey here later.
+After you sign in with your username and password, Music Assistant may offer to add a passkey. It does this once on each device, and only if passkeys can be used at the address you are on and you do not have one for it yet. **Add a passkey** does the same as the button on this card. If you choose **Not now**, you are not asked again on that device, but you can still add a passkey here later.
 
 In a browser where you added a passkey or signed in with one, the login page [asks for it by itself](/integration/sign-in/#signing-in-with-a-passkey) from then on.
 
@@ -84,6 +84,21 @@ The accounts you can sign in with instead of your password, such as one at an [i
 
 - <b>Link.</b> Every sign-in method has its own button, such as **Link Google**. It takes you to the identity provider to sign in, and back here. An account can only be linked to one user. The buttons are missing when Music Assistant is opened from the Home Assistant sidebar, and over [Remote Access](/settings/remote-access/#signing-in) for a sign-in method that is not offered there. Open Music Assistant at its own address to link such an account
 - <b>Unlink.</b> The button behind an account removes the link, after a confirmation. Devices that are signed in stay signed in. You cannot unlink your [only way to sign in](#passkeys)
+
+### Sign in a device
+
+A TV or another device without a keyboard, such as the [Apple TV app](/dashboards/#apple-tv), can show a QR code and a short code to sign in with. You approve that here, and the device is signed in as you without typing your password on it. Guests do not have this card.
+
+- <b>With the QR code.</b> Scan it with your phone. Music Assistant opens and asks whether to sign in the device. When you are not signed in on your phone yet, you sign in first
+- <b>With the code.</b> Select **Enter a code**, and type the code that the device shows
+
+![The question whether to sign in a device, with its name and code](/assets/screenshots/sign-in/sign-in-device.png)
+
+Music Assistant shows the name of the device, its code and the user it will be signed in as. Check that the device in front of you shows the same code, then choose **Allow**. If you did not start this yourself, or someone sent you the code, choose **Deny**, as allowing it signs that device in as you. A code can only be used once, and stops working after 10 minutes.
+
+The QR code opens Music Assistant at the [address your server shares](/settings/core/#music-assistant-url). This is the External URL or Remote Access if you have set one up. Otherwise it is the local address, so your phone has to be on your home network.
+
+A device that is signed in this way is listed with its name under [Active Sessions](#active-sessions). The Apple TV app also gets a token of its own under [Long-lived access tokens](#long-lived-access-tokens). Remove both to sign the device out.
 
 ### Active Sessions
 
