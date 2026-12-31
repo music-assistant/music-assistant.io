@@ -38,7 +38,7 @@ The setup first asks how you want to sign in: with a <b>username and password</b
 - <b>Username</b> and <b>Password.</b> The account you want Music Assistant to use, or
 - <b>API key.</b> The key you got from your server
 
-These two options are behind **Show advanced settings**:
+These two options are behind the **Advanced** link at the bottom of that step:
 
 - <b>Send Password Instead of Token.</b> Some Subsonic implementations need this to sign in. Not available with an API key
 - <b>Music folder ID.</b> Limit Library sync, search, and the starred, newest, and most-played rows to this folder on supported servers. Playlists, artist albums, top tracks, and similar tracks are not filtered. Leave blank to sync all folders. In Navidrome, the ID can be found in the URL of the library details page in the web UI

@@ -33,7 +33,7 @@ If you add the plugin more than once, give each one its own port number.
 - <b>PCM sample rate.</b> Match this to the sending computer
 - <b>Channels.</b> `1` for mono or `2` for stereo
 
-In the ADVANCED section:
+Advanced options. <b>Receiver: Bind to IP/interface</b> is behind the <b>Advanced</b> link in the setup. The other two are on the plugin's settings page, behind <b>Show advanced settings</b>:
 
 - <b>Receiver: Bind to IP/interface.</b> Which of your server's network connections to listen on. The default `0.0.0.0` means all of them, which is almost always what you want
 - <b>Receiver: VBAN queue strategy.</b> What to do when audio arrives faster than it can be dealt with. The options are `Clear entire queue`, `Clear the oldest half of the queue` and `Remove single oldest queue entry`
