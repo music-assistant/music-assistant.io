@@ -88,7 +88,7 @@ The accounts you can sign in with instead of your password, such as one at an [i
 A TV or another device without a keyboard, such as the [Apple TV app](/dashboards/#apple-tv), can show a QR code and a short code to sign in with. You approve that here, and the device is signed in as you without typing your password on it. Guests do not have this card.
 
 - <b>With the QR code.</b> Scan it with your phone. Music Assistant opens and asks whether to sign in the device. When you are not signed in on your phone yet, you sign in first
-- <b>With the code.</b> **Enter a code** asks for the code that the device shows
+- <b>With the code.</b> Select **Enter a code**, and type the code that the device shows
 
 ![The question whether to sign in a device, with its name and code](/assets/screenshots/sign-in/sign-in-device.png)
 
