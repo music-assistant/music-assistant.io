@@ -58,6 +58,8 @@ These are the options, and when a maintainer can ask you to try them:
 - <b>Files of the full length.</b> For a player that shows an error, beeps or plays the track again when it gets to the end of a track
 - <b>A length on every stream.</b> For a player that stops, or keeps repeating the same piece of audio, for example with radio
 - <b>WAV with size zero.</b> For a player that stops by itself after a long time of radio or a **Continuous stream** in **Lossless, uncompressed**
+- <b>Radio and live sources as a file with a length.</b> For a player that plays radio for only a few seconds, or not at all
+- <b>Clear the old next track before new music starts.</b> For a DLNA player that goes on with an old track after an announcement. Only DLNA players have this option
 
 The test only changes the player you opened the troubleshooter for. A player that is synced to another player gets its music through that player, so the troubleshooter tells you which one that is. Open the troubleshooter of that player instead, or take your player out of the group first.
 
