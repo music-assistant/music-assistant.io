@@ -153,6 +153,7 @@ When you turn off Remote Access or change the domain name of the External URL, t
 The login page has the button **Sign in with a passkey** once someone on your server has a passkey that can be used from there.
 
 - <b>On the address of the passkey.</b> Your browser asks for the passkey right away. You do not enter a username
+- <b>At the username field.</b> If you are at the address the passkey was made for, you do not need the button. Select the **Username** field, and choose your passkey from the list your browser or password manager shows
 - <b>On another address or in the desktop app.</b> The button opens a page of your server on the External URL, for example when you are at a local address. Select **Use a passkey** there, and you return to where you started, signed in. The desktop app opens this page in your browser. The External URL has to work on the device you use, even when you are at home
 
 Over Remote Access, see [Signing in](/settings/remote-access/#signing-in).
@@ -173,7 +174,7 @@ Two parts of the page set how signing in works for everyone on your server:
 - <b>An administrator needs another way to sign in first.</b> The switch can be used once an administrator has added a [passkey](/settings/profile/#passkeys), or has linked a sign-in method to their account, with the test in the setup or in their [profile](/settings/profile/#linked-sign-ins). It has to work at the moment you turn passwords off
 - <b>Users who only have a password can no longer sign in.</b> Before you turn passwords off, ask them to add a passkey or link a sign-in method in their profile. You can also enter their [email address](/settings/user-management/#email-address), so that the account they sign in with is linked to their user
 - <b>Administrators can always use their password.</b> They do so on [the login page with a password](#the-login-page-with-a-password)
-- <b>Some apps only support a username and password.</b> Only administrators can sign in to these, which include the Apple TV app and older versions of the mobile app
+- <b>Some apps only support a username and password.</b> Only administrators can sign in to these, which include older versions of the mobile app. The Apple TV app can [sign in with a code](/settings/profile/#sign-in-a-device) instead
 
 Passwords stay off if a sign-in method cannot be reached for a while. Until it is back, users who have no other way to sign in cannot sign in, but administrators can still use their password.
 
