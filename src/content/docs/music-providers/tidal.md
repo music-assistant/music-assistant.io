@@ -32,6 +32,7 @@ Sign in and your Tidal favourites and playlists appear in Music Assistant, with 
 - Items in your Tidal library will be marked as "Favourites" in Music Assistant
 - Marking an item as a "Favourite" from the Music Assistant interface will also mark it as favourite in Tidal
 - On playback, the highest quality FLAC HiFi version will be selected
+- The Dolby Atmos versions of albums and tracks can play in surround sound, see [Dolby Atmos](#dolby-atmos)
 - Multiple Tidal accounts can be added. 
 - The tracks of your own Tidal playlists can be [reordered](/usage/#changing-the-order) from Music Assistant, and the new order is saved in Tidal
 
@@ -50,8 +51,19 @@ Sign in and your Tidal favourites and playlists appear in Music Assistant, with 
 ### Settings
 
 - <b>Quality setting for Tidal.</b> Options are `Max [default]` or `High`. Max is up to 24-bit, 192 kHz and High is up to 16-bit, 44.1 kHz.
+- <b>Dolby Atmos.</b> Shows the Dolby Atmos versions of albums and tracks, and plays them in surround sound. It starts out off, see [Dolby Atmos](#dolby-atmos).
 
 See also the [Library Import Control](/music-providers/#library-import-control) settings.
+
+## Dolby Atmos
+
+Tidal has part of its catalogue in Dolby Atmos, as separate versions of albums and tracks. Turn on **Dolby Atmos** in the settings of Tidal and those versions appear in Music Assistant, named and marked Dolby Atmos, next to the stereo versions.
+
+- A Dolby Atmos version plays in 5.1 on a player that plays [surround sound](/settings/individual-player/#surround-sound). Any other player gets it mixed down to stereo, so leave the setting off when none of your players plays surround
+- What plays is the 5.1 mix of the Dolby Atmos version, without the height channels. It is not lossless
+- For some Dolby Atmos versions Tidal only hands out stereo. Those play in stereo
+- The first time an album plays, it can be quieter than your other music. It plays at its normal volume once Music Assistant has measured it
+- With the setting off, everything from Tidal plays in stereo
 
 ## Known Issues / Notes
 
