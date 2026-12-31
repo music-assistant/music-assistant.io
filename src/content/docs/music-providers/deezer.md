@@ -46,15 +46,24 @@ Connecting your account puts your Deezer favourites and playlists alongside the 
 
 ## Configuration
 
-Deezer has no sign-in for outside apps, so a value called an ARL token has to be copied out of your browser. These instructions are for Chrome:
+Deezer has no sign-in for outside apps, so Music Assistant needs a value from your account called an ARL token. To get it and connect your account:
 
 1. In Music Assistant, go to **Settings → Music → Add a music source** and select `Deezer`.
-2. Navigate in another browser tab to <a href="https://deezer.com/" target="_blank" rel="noopener noreferrer">https://deezer.com/</a> and log in.
-3. Right click on the browser window and select INSPECT. A new window will open
-4. Click the 'Application' tab. You might need to expand your window or click the `>>` button
-5. Under Storage > Cookies, click "https://www.deezer.com" and find the entry labelled "arl"
+2. In another browser tab, sign in at <a href="https://www.deezer.com/login" target="_blank" rel="noopener noreferrer">deezer.com</a>.
+3. In the **same** browser, open the link shown in the Music Assistant setup dialog. It opens a Deezer page that shows a short piece of text containing your ARL token.
+4. Copy all of that text and paste it into Music Assistant. It picks the token out of the text for you.
+
+> [!NOTE]
+> That text contains your ARL token, which is the key to your Deezer account. Do not share it.
+
+If the page shows an error instead of a token, you are not signed in to Deezer in that browser: sign in, then open the link again. You can also copy the token straight from the cookie instead (these steps are for Chrome):
+
+1. Navigate in another browser tab to <a href="https://deezer.com/" target="_blank" rel="noopener noreferrer">https://deezer.com/</a> and log in.
+2. Right click on the browser window and select INSPECT. A new window will open
+3. Click the 'Application' tab. You might need to expand your window or click the `>>` button
+4. Under Storage > Cookies, click "https://www.deezer.com" and find the entry labelled "arl"
   [![Preview image](/assets/screenshots/deezer-arl.png)](/assets/screenshots/deezer-arl.png)
-6. Copy the cookie value and paste it into Music Assistant as the 'ARL TOKEN'
+5. Copy the cookie value and paste it into Music Assistant as the 'ARL TOKEN'
 
 **If this does not work ensure that you:**
 
