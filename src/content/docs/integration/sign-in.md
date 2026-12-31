@@ -127,7 +127,7 @@ When you change one of these addresses, register the new redirect URI at the ide
 
 The **Home Assistant** sign-in method appears on this page once Music Assistant is connected to Home Assistant, on [**Settings → System → Home Assistant**](/settings/core/#home-assistant). The login page then has a **Sign in with Home Assistant** button.
 
-Its **Create users** option starts out on: everyone who signs in with Home Assistant and has no Music Assistant user gets a new one. With it off, only someone whose Home Assistant account is linked to a user, or has the same username as a user, can sign in with Home Assistant. The **Sign in with Home Assistant** switch on the Home Assistant settings page changes the same option.
+Its **Create users** option starts out on: everyone who signs in with Home Assistant and has no Music Assistant user gets a new one. With it off, only someone whose Home Assistant account is linked to a user, or has the same username as a user, can sign in with Home Assistant. Unlike with an identity provider, a matching username is enough here. The **Sign in with Home Assistant** switch on the Home Assistant settings page changes the same option.
 
 Someone who opens Music Assistant from the Home Assistant sidebar gets a user either way.
 
