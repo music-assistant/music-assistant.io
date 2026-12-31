@@ -103,7 +103,7 @@ To install new versions yourself, turn off **Update automatically** in the ⋮ m
 
 ![The menu of the Marketplace page](/assets/screenshots/marketplace/community-menu.png)
 
-While a new version waits, **Version … is available.** appears in the Community catalog section of the Installed view and on the entry's details page. Below it, **What's new** shows the maintainer's release notes and links to the full release on GitHub. Select **Update** to install it right away. You can do that while music is playing, but the entry and anything that depends on it will restart, so music playing through it will stop. If several updates are waiting, **Update all** installs them in one go.
+While there is a new version available but not installed, **Version … is available.** appears in the Community catalog section of the Installed view and on the entry's details page. Below it, **What's new** shows the maintainer's release notes and links to the full release on GitHub. Select **Update** to install it right away. You can do that while music is playing, but the entry and anything that depends on it will restart, so music playing through it will stop. If several updates are waiting, **Update all** installs them in one go.
 
 When a new version fails to start because of a fault in that version, Music Assistant puts the version you had before back by itself and says so in the Installed view. Sometimes a restart of Music Assistant is needed to finish that. A failed login or a service that cannot be reached is not such a fault. While the version that failed is still the newest on offer, **Try again** installs it once more.
 
