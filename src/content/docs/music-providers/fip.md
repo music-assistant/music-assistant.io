@@ -28,7 +28,7 @@ This source adds FIP and its twelve webradios to Music Assistant as radio statio
 
 ### Stations
 
-FIP, FIP Rock, FIP Jazz, FIP Groove, FIP Monde, FIP Nouveautés, FIP Reggae, FIP Electro, FIP Metal, FIP Pop, FIP Hip-Hop, FIP Sacré français ! and FIP Cultes.
+FIP, FIP Rock, FIP Jazz, FIP Groove, FIP Monde, FIP Nouveautés, FIP Reggae, FIP Electro, FIP Metal, FIP Pop, FIP Hip-Hop, FIP Sacré français !, FIP Cultes and FIP Latines.
 
 ## Configuration
 
