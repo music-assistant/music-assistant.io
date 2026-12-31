@@ -24,7 +24,7 @@ Refer to the [Player Support Settings](/settings/player-provider/) when setting 
 Bluesound players use the standard [Individual Player Settings](/settings/individual-player/), including the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols). These differ on BluOS:
 
 - <b>[Playback quality](/settings/individual-player/#playback-quality).</b> Starts on **Lossless, compressed** for Bluesound, as not every BluOS player plays the WAV files of **Lossless, uncompressed**
-- <b>[Playback method](/settings/individual-player/#playback-method).</b> Uses **Track by track, started by Music Assistant** by default. Change it to **Continuous stream** for no gaps between songs and for crossfade
+- <b>[Playback method](/settings/individual-player/#playback-method).</b> Starts on **Continuous stream**, so there are no gaps between songs and crossfade works. It can be set to **Track by track, started by Music Assistant**. Each song then plays at its own sample rate, with a pause between songs and no crossfade
 - <b>[Sample rates supported by this player](/settings/individual-player/#sample-rates-supported-by-this-player).</b> Everything up to 192 kHz / 24 bit is selected by default, rather than only 44.1 kHz / 16 bit and 48 kHz / 16 bit. Remove the higher ones if your player cannot manage them
 
 ## Known Issues / Notes
