@@ -94,7 +94,7 @@ A TV or another device without a keyboard, such as the [Apple TV app](/dashboard
 
 Music Assistant shows the name of the device, its code and the user it will be signed in as. Check that the device in front of you shows the same code, then choose **Allow**. If you did not start this yourself, or someone sent you the code, choose **Deny**, as allowing it signs that device in as you. A code can only be used once, and stops working after 10 minutes.
 
-The QR code opens Music Assistant at the [address your server shares](/settings/core/#music-assistant-url): the External URL or Remote Access when there is one, otherwise the local address, which only works on your home network.
+The QR code opens Music Assistant at the [address your server shares](/settings/core/#music-assistant-url). This is the External URL or Remote Access if you have set one up. Otherwise it is the local address, so your phone has to be on your home network.
 
 A device that is signed in this way is listed with its name under [Active Sessions](#active-sessions). The Apple TV app also gets a token of its own under [Long-lived access tokens](#long-lived-access-tokens). Remove both to sign the device out.
 
