@@ -19,7 +19,7 @@ How much of a source ends up in that library is up to you. Each one has its own 
 
 ## Adding a source
 
-Go to **Settings → Music → Add a music source**, which opens the [Marketplace](/settings/marketplace/) on its music sources, and pick the one you want. Each source has its own page in this section covering what it offers and how to set it up.
+Go to **Settings → Music → Add a music source**, which opens the [Marketplace](/settings/marketplace/), filtered to show music sources, and pick the one you want. Each source has its own page in this section covering what it offers and how to set it up.
 
 When an administrator adds a source, it starts out shared with everyone. They can then make it their own or another user's and choose who else can use it. Users can also add their own account for a service that can be added more than once, which only they can use until they share it. See [Personal and shared music sources](/settings/user-management/#personal-and-shared-music-sources).
 
