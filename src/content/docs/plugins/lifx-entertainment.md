@@ -26,9 +26,9 @@ Music Assistant talks to the lights directly over your local network, so no LIFX
 ## Configuration
 
 - The lights can only follow a [Sendspin](/player-support/sendspin/) player, so you need at least one of those. Sendspin is built into Music Assistant, and the [web player](/player-support/sendspin/#the-web-player) in your browser is one once you switch it on
-- Make sure the lights are powered and on the same network as Music Assistant. They can be switched off in the LIFX app
+- Make sure the lights are powered and on a network your Music Assistant server is also on. They can be switched off in the LIFX app
 - In Music Assistant, go to **Settings → Plugins → Add a plugin** and select **LIFX Lights Sync**
-- Music Assistant searches the network for LIFX lights. If some are not found, enter your network's broadcast address (for example `192.168.1.255`) or the lights' IP addresses and search again
+- Music Assistant searches the network for LIFX lights. If some are not found, enter their IP addresses and search again
 - Pick the lights that should react to music, and how to turn them into light players: one per LIFX room (default), one with all the lights, or one per light
 - Click SAVE to complete configuration. Each player appears as a Light player
 - Join a LIFX light player to any active Sendspin player or group, with the group button in the player bar, and the lights will start reacting to the music. A light player is not in the [player list](/ui/#player-list), as nothing can be played on it
@@ -57,4 +57,4 @@ Music Assistant talks to the lights directly over your local network, so no LIFX
 - A light that was offline when the plugin loaded does not join in until the plugin is reloaded
 - Wi-Fi bulbs react with a short delay. If the lights feel out of step, adjust the light latency
 - Matrix lights (Tile, Candle, Ceiling) have not been tested yet
-- The setup search needs the lights and Music Assistant on the same network segment. Networks that block broadcasts can enter the lights' IP addresses instead
+- The setup search covers every network your server is on, or only the one you picked as the [network of your players and devices](/settings/core/#audio-streaming). For lights on another network, or on a network that blocks broadcasts, enter their IP addresses
