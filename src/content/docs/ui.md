@@ -62,9 +62,9 @@ Use **Search with AI** when you can describe a song but don't know its title, or
 
 [![Below a single search result, the text Not what you were looking for? with the Search with AI button](/assets/screenshots/UI-search-with-ai-few-results.png)](/assets/screenshots/UI-search-with-ai-few-results.png)
 
-The AI engine works out what you most likely mean, and Music Assistant searches your music sources for it. The line **AI searched for:** above the results says what that was. If it guessed wrong, select one of the other suggestions next to it, or **Search for "the theme song of titanic" instead** to go back to your own text. Nothing starts playing until you choose something from the results.
+The AI engine works out what you most likely mean, and Music Assistant searches your music sources for it. Above the results you see **Searching with AI…** until it has answered, which can take a few seconds, and then **AI results for** with what was searched for. Your own text stays in the search box. If the AI guessed wrong, select one of the other suggestions next to it, or **Back to results for "the theme song of titanic"**. Nothing starts playing until you choose something from the results.
 
-[![A line above the search results says what AI searched for, with the other suggestions as buttons](/assets/screenshots/UI-search-with-ai.png)](/assets/screenshots/UI-search-with-ai.png)
+[![A coloured bar above the search results says what the AI results are for, with the other suggestions as buttons](/assets/screenshots/UI-search-with-ai.png)](/assets/screenshots/UI-search-with-ai.png)
 
 - The button only appears when Music Assistant has a [default AI engine](/settings/ai/#default-engines), and guests don't see it.
 - It finds tracks, albums, artists, radio stations, podcasts and audiobooks. The button is hidden while you search only **Playlists**.
