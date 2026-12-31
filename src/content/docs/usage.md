@@ -56,6 +56,10 @@ A favorite adds the item to the library, and to your own streaming accounts when
 
 Music Assistant writes your favorites and dislikes to your own accounts and to sources that have no owner, never to another user's personal source. Some services, such as Apple Music, Plex and Subsonic, take both the favorite and the dislike. What a streaming source marks as a favorite arrives as one for the owner of that source, or for everyone when the source has no owner.
 
+On Spotify, Tidal and Qobuz, the tracks in your library are the tracks you liked there, so they show up as favorites in Music Assistant. If you remove one of these tracks from your favorites, or dislike it, it is also removed from your library on the service, as long as **Sync back library additions/removals** is on for the source. If you like the track on the service again, it becomes a favorite again.
+
+This only works if the account has an owner, or if you are the only user of Music Assistant. When several users share an account without an owner, its liked tracks do not become favorites, and removing a favorite or disliking a track does not remove it from the account.
+
 ## The Queue
 
 Each player has its own queue. View the queue by pressing the ![Preview image](/assets/icons/queue-button.png) button. This button can be found on the player bar at the bottom of the UI or, for narrow displays, in the NOW PLAYING view.

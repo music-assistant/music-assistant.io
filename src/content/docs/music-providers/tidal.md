@@ -29,8 +29,8 @@ Sign in and your Tidal favourites and playlists appear in Music Assistant, with 
 ### Other
 
 - Searching the Tidal catalogue
-- Items in your Tidal library will be marked as "Favourites" in Music Assistant
-- Marking an item as a "Favourite" from the Music Assistant interface will also mark it as favourite in Tidal
+- Items in your Tidal library will be added to the Library in Music Assistant. Tracks also show up as "Favourites" if the account has an owner, or if you are the only user
+- Marking an item as a "Favourite" from the Music Assistant interface will also mark it as favourite in Tidal. Removing a track from your favourites, or disliking it, removes it from your Tidal favourites (with **Sync back library additions/removals** on, the default)
 - On playback, the highest quality FLAC HiFi version will be selected
 - Multiple Tidal accounts can be added. 
 - The tracks of your own Tidal playlists can be [reordered](/usage/#changing-the-order) from Music Assistant, and the new order is saved in Tidal
