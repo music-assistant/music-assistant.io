@@ -11,7 +11,7 @@ Administrators find the page under **Settings → System → Sign-in methods**.
 
 ![The Sign-in methods page with one identity provider](/assets/screenshots/sign-in/page.png)
 
-Signing in with Home Assistant is not set up here. It comes with the connection to Home Assistant, on [**Settings → System → Home Assistant**](/settings/core/#home-assistant).
+Signing in with Home Assistant is not set up here. It comes with the connection to Home Assistant, see [Signing in with Home Assistant](#signing-in-with-home-assistant).
 
 ## What you need
 
@@ -123,6 +123,14 @@ The External URL and Internal URL are set under [**Settings → System → Netwo
 
 When you change one of these addresses, register the new redirect URI at the identity provider as well. **Reconfigure** on the sign-in method shows the current list.
 
+## Signing in with Home Assistant
+
+The **Home Assistant** sign-in method appears on this page once Music Assistant is connected to Home Assistant, on [**Settings → System → Home Assistant**](/settings/core/#home-assistant). The login page then has a **Sign in with Home Assistant** button.
+
+Its **Create users** option starts out on: everyone who signs in with Home Assistant and has no Music Assistant user gets a new one. With it off, only someone whose Home Assistant account is linked to a user, or has the same username as a user, can sign in with Home Assistant. Unlike with an identity provider, a matching username is enough here. The **Sign in with Home Assistant** switch on the Home Assistant settings page changes the same option.
+
+Someone who opens Music Assistant from the Home Assistant sidebar gets a user either way.
+
 ## Passkeys
 
 With a passkey you sign in with your fingerprint, face or screen lock instead of a password. It is kept by your device, or by a password manager such as iCloud Keychain, Google Password Manager or 1Password. Every user except a guest can add passkeys in their [profile](/settings/profile/#passkeys).
@@ -145,6 +153,8 @@ When you turn off Remote Access or change the domain name of the External URL, t
 The login page has the button **Sign in with a passkey** once someone on your server has a passkey that can be used from there.
 
 - <b>On the address of the passkey.</b> Your browser asks for the passkey right away. You do not enter a username
+- <b>At the username field.</b> If you are at the address the passkey was made for, you do not need the button. Select the **Username** field, and choose your passkey from the list your browser or password manager shows
+- <b>Automatically.</b> If you have added a passkey in this browser, or signed in with one before, the login page asks for your passkey as soon as it opens. Close the prompt to sign in another way. This happens only once in each browser tab, and not after you sign out. If a sign-in method is set to [open automatically](#opening-a-sign-in-method-automatically), that opens instead
 - <b>On another address or in the desktop app.</b> The button opens a page of your server on the External URL, for example when you are at a local address. Select **Use a passkey** there, and you return to where you started, signed in. The desktop app opens this page in your browser. The External URL has to work on the device you use, even when you are at home
 
 Over Remote Access, see [Signing in](/settings/remote-access/#signing-in).
@@ -154,7 +164,7 @@ Over Remote Access, see [Signing in](/settings/remote-access/#signing-in).
 Two parts of the page set how signing in works for everyone on your server:
 
 - <b>Music Assistant account.</b> The first row in the list of sign-in methods. It has the switch to [turn off passwords](#turning-off-passwords), and shows [where passkeys work](#where-a-passkey-works)
-- <b>Login page.</b> The card above the list, with the sign-in method that [opens automatically](#opening-a-sign-in-method-automatically). It only shows when there is a sign-in method that can open by itself, which a passkey cannot
+- <b>Login page.</b> The card above the list, with the sign-in method that [opens automatically](#opening-a-sign-in-method-automatically). It only shows when there is a sign-in method that can open by itself. You cannot choose a passkey here, because the login page already [asks for it automatically](#signing-in-with-a-passkey) in a browser that has used one before
 
 ![The Login page card with a sign-in method that opens automatically, and the Music Assistant account row with passwords turned off](/assets/screenshots/sign-in/policy.png)
 
@@ -165,7 +175,7 @@ Two parts of the page set how signing in works for everyone on your server:
 - <b>An administrator needs another way to sign in first.</b> The switch can be used once an administrator has added a [passkey](/settings/profile/#passkeys), or has linked a sign-in method to their account, with the test in the setup or in their [profile](/settings/profile/#linked-sign-ins). It has to work at the moment you turn passwords off
 - <b>Users who only have a password can no longer sign in.</b> Before you turn passwords off, ask them to add a passkey or link a sign-in method in their profile. You can also enter their [email address](/settings/user-management/#email-address), so that the account they sign in with is linked to their user
 - <b>Administrators can always use their password.</b> They do so on [the login page with a password](#the-login-page-with-a-password)
-- <b>Some apps only support a username and password.</b> Only administrators can sign in to these, which include the Apple TV app and older versions of the mobile app
+- <b>Some apps only support a username and password.</b> Only administrators can sign in to these, which include older versions of the mobile app. The Apple TV app can [sign in with a code](/settings/profile/#sign-in-a-device) instead
 
 Passwords stay off if a sign-in method cannot be reached for a while. Until it is back, users who have no other way to sign in cannot sign in, but administrators can still use their password.
 
