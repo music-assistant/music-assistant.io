@@ -42,7 +42,7 @@ This source signs Music Assistant in to your Apple Music account, so your saved 
 
 ## Configuration
 
-Click the **Authenticate with Apple Music** button, then in the pop-up window sign in with your Apple ID and give Music Assistant access to your Apple Music library. Everything needed is collected for you.
+Select **Next**, then **Open**. On the page that opens, select **Sign In**, then in the pop-up window sign in with your Apple ID and give Music Assistant access to your Apple Music library. Everything needed is collected for you.
 
 > [!IMPORTANT]
 > For Apple to hand you back to Music Assistant afterwards, you have to be on Music Assistant's own web address while you do this — that is `http://<YOUR_MA_IP>:8095`. If you have installed Music Assistant as an app, that port has to be opened first, as described in the [network settings](/settings/core/#web-interface-and-api). You can close it again once Apple Music is working.
@@ -69,7 +69,7 @@ The token needs to be retrieved through your browser. Instructions were written 
    [![Preview image](/assets/screenshots/apple-music-auth-1.jpg)](/assets/screenshots/apple-music-auth-1.jpg)
 
 4. Under Storage > Cookies, click "https://music.apple.com" and find the entry called "media-user-token"
-5. Click it and copy the cookie value and use this in Music Assistant as the 'Music user token'
+5. Click it and copy the cookie value and use this in Music Assistant as the 'Manual Music User Token'
 
    [![Preview image](/assets/screenshots/apple-music-auth-2.jpg)](/assets/screenshots/apple-music-auth-2.jpg)
 

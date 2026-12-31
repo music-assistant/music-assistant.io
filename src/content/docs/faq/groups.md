@@ -52,7 +52,7 @@ You do not have to work any of this out yourself: the speakers list in the Add g
 
 **Let speakers join and leave** is on by default.
 
-- **On**. Speakers can be added to and removed from the group at any time, also while it plays, just as with a [temporary group](#temporary-sync-group). The group still keeps its own queue. A group like this can be created without any speakers and have them join later
+- **On**. Speakers can be added to and removed from the group at any time, also while it plays, just as with a [temporary group](#temporary-sync-group). The group still keeps its own queue. A group like this can be created without any speakers and have them join later. After a restart of Music Assistant, only the speakers you picked in the group settings are in it. An announcement to the group plays on the speakers that are in it at that moment, see [Announcing on speakers that join and leave](/integration/announcements/#announcing-on-speakers-that-join-and-leave)
 - **Off**. The group always plays on the speakers it was created with. A speaker cannot be taken out while the group plays, although it can be muted (or its volume reduced to 0). Taking a speaker out anyway (playing something else on it, switching it off or ungrouping it) stops the whole group. Use this when the group should always play on all of its speakers
 
 Both the members and this option can be changed later in the group settings on the [player's own settings page](/settings/individual-player/#group-player-settings).
@@ -91,6 +91,7 @@ A temporary group joins other speakers to the speaker that is playing. Use the g
   A [group player](#group-players) doesn't have this problem, because the queue belongs to the group rather than to one of its speakers.
 - Some player types may pause momentarily as a new speaker is joined
 - HA automations could be used to quickly create an often used group of players
+- An announcement plays only on the speaker you send it to, even if other speakers are joined to it. Use a [group player](#group-players) to announce on all of them
 
 ## Universal Groups
 
@@ -113,6 +114,7 @@ Earlier versions had an **Output format for Universal Group playback** setting. 
 
 - This kind of group should be avoided if the speakers can be put in a [group player](#group-players) that plays in sync, or a native group
 - Universal Groups cannot contain other groups
+- With [Let speakers join and leave](#dynamic-members) on, other speakers can join a Universal Group, but they drop out when you skip a track, play something else on the group or send it an announcement. The speakers in its settings always stay in it, so pick at least one there
 - When adding a player to an already playing group, MA will try and join seamlessly but there may be a slight pause with some player types
 - The group will not start if one of its speakers is in another group that is playing
 - The group will start even if one or more of its speakers is unavailable

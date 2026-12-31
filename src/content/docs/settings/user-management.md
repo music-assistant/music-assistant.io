@@ -125,6 +125,12 @@ An administrator sets the owner and the sharing with **Access** in the source's 
 
 Users only see what comes from the music sources they can use, in the library, when browsing and in search. That includes administrators, although they see every source in the settings so they can manage it. When you play something, Music Assistant never uses an account that is not shared with you.
 
+Sharing covers the whole source: everyone who can use a streaming account sees all of its playlists. To keep the playlists of an account to one user, make that user its owner and set it to **Only me**. The other users then connect an account of their own for that service, as described under [Adding your own music sources](#adding-your-own-music-sources).
+
+Users who can use more than one source can narrow a library view, such as Playlists, to one of them with the [source filter](/ui/#view---artist--album--track). The filter is remembered for each user. A playlist made in Music Assistant itself has [sharing of its own](/usage/#sharing-a-playlist).
+
+If a source has no owner, library changes made by any user also change the streaming account itself. For example, a user who removes a playlist from the library also removes it from the library of that account. This happens as long as [**Sync back library additions/removals**](/music-providers/#library-import-control) is on for the source, which it is by default. Once a source has an owner, only what the owner adds or removes reaches the account.
+
 ### Which account plays
 
 When a streaming service is added with more than one account, Music Assistant plays from the account that is closest to you: your own account, else an account shared with you through **Selected users**, else an account shared with all users. So an account that is shared with everyone does not play for someone who has an account of that service themselves.

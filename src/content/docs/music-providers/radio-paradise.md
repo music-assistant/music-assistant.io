@@ -37,7 +37,7 @@ This source adds those channels to Music Assistant as radio stations.
 
 ## Configuration
 
-In the configuration, you only need to click the save button
+No account or setup is needed. The source is ready as soon as you add it.
 
 ## Usage
 
