@@ -118,6 +118,7 @@ Earlier versions had an **Output format for Universal Group playback** setting. 
 - When adding a player to an already playing group, MA will try and join seamlessly but there may be a slight pause with some player types
 - The group will not start if one of its speakers is in another group that is playing
 - The group will start even if one or more of its speakers is unavailable
+- A speaker that loses its connection stays in the group. Once it is back, it plays along again from the next time the group starts to play, for example when you skip a track
 - If, in the group settings, a member shows as an unusual ID instead of its name, that player is disabled. Check it in [**Settings → Players**](/settings/individual-player/#disabling-and-deleting-players)
 - Universal Groups are on a best-effort basis and might not work correctly with all player models or give unexpected results
 - It is not possible to add a fixed sync delay option that will provide an acceptable user experience for the majority of users
