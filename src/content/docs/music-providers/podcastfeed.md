@@ -24,7 +24,7 @@ This source follows one feed, which means one podcast. To follow several podcast
 | Similar Artists Support                         |            No                      |
 | Similar Tracks Support                          |            No                      |    
 | Maximum Stream Quality | Lossy variable bitrate |
-| Login Method | None |
+| Login Method | None or Password|
 
 ### Other
 
@@ -36,6 +36,8 @@ This source follows one feed, which means one podcast. To follow several podcast
 In the General Settings add the full address of the podcast's RSS feed, including the `https://`.
 
 Most podcasts publish their feed address somewhere on their own website, and podcast directories list it as well.
+
+Add an optional username and password for any podcasts that require it.
 
 ## Known Issues / Notes
 
