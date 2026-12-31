@@ -1,11 +1,11 @@
 ---
 title: "Sign-in Methods"
-description: Sign in to Music Assistant with an account at an identity provider, such as Authelia, Keycloak or Google
+description: Sign in to Music Assistant with a passkey, or with an account at an identity provider, such as Authelia, Keycloak or Google
 ---
 
 # Sign-in Methods
 
-You sign in to Music Assistant with a username and password. A sign-in method adds another way: a button on the login page that signs you in with an account you already have at an identity provider, such as Authelia, Keycloak or Google. Any identity provider that supports OpenID Connect can be used.
+You sign in to Music Assistant with a username and password, or with a [passkey](#passkeys). You can also add a sign-in method, which puts a button on the login page that signs you in with an account you already have at an identity provider, such as Authelia, Keycloak or Google. Any identity provider that supports OpenID Connect can be used.
 
 Administrators find the page under **Settings → System → Sign-in methods**.
 
@@ -123,22 +123,53 @@ The External URL and Internal URL are set under [**Settings → System → Netwo
 
 When you change one of these addresses, register the new redirect URI at the identity provider as well. **Reconfigure** on the sign-in method shows the current list.
 
+## Passkeys
+
+With a passkey you sign in with your fingerprint, face or screen lock instead of a password. It is kept by your device, or by a password manager such as iCloud Keychain, Google Password Manager or 1Password. Every user except a guest can add passkeys in their [profile](/settings/profile/#passkeys).
+
+### Where a passkey works
+
+A passkey only works on the address it was added on. Music Assistant has two addresses for them:
+
+- The [**External URL**](/settings/core/#music-assistant-url), when it starts with `https://` and has a domain name instead of an IP address
+- `https://app.music-assistant.io`, while [Remote Access](/settings/remote-access/) is on
+
+If you use both addresses, add a passkey on each of them. You cannot add one on a local address that starts with `http://`, such as `http://192.168.1.1:8095`.
+
+Administrators find the addresses of their server under **Passkeys** in the [**Music Assistant account**](#how-everyone-signs-in) row. When there are none, it has links to set up Remote Access or an External URL.
+
+When you turn off Remote Access or change the domain name of the External URL, the passkeys for that address stop working. They work again when you set it back.
+
+### Signing in with a passkey
+
+The login page has the button **Sign in with a passkey** once someone on your server has a passkey that can be used from there.
+
+- <b>On the address of the passkey.</b> Your browser asks for the passkey right away. You do not enter a username
+- <b>On another address or in the desktop app.</b> The button opens a page of your server on the External URL, for example when you are at a local address. Select **Use a passkey** there, and you return to where you started, signed in. The desktop app opens this page in your browser. The External URL has to work on the device you use, even when you are at home
+
+Over Remote Access, see [Signing in](/settings/remote-access/#signing-in).
+
 ## How everyone signs in
 
-The **Signing in** card at the top of the page sets how the login page works for everyone on your server.
+Two parts of the page set how signing in works for everyone on your server:
 
-![The Signing in card with passwords turned off and a sign-in method that opens automatically](/assets/screenshots/sign-in/policy.png)
+- <b>Music Assistant account.</b> The first row in the list of sign-in methods. It has the switch to [turn off passwords](#turning-off-passwords), and shows [where passkeys work](#where-a-passkey-works)
+- <b>Login page.</b> The card above the list, with the sign-in method that [opens automatically](#opening-a-sign-in-method-automatically). It only shows when there is a sign-in method that can open by itself, which a passkey cannot
+
+![The Login page card with a sign-in method that opens automatically, and the Music Assistant account row with passwords turned off](/assets/screenshots/sign-in/policy.png)
 
 ### Turning off passwords
 
-**Allow signing in with a username and password** starts out on. Turn it off to have people sign in with a sign-in method only. The login page then shows the buttons of the sign-in methods, without the fields for a username and password.
+**Allow signing in with a username and password** starts out on. Turn it off to have people sign in with a passkey or a sign-in method only. The login page then shows the buttons for these, without the fields for a username and password.
 
-- <b>An administrator links their account first.</b> The switch can be used once an administrator has linked a sign-in method to their account, with the test in the setup or in their [profile](/settings/profile/#linked-sign-ins)
-- <b>Users who only have a password can no longer sign in.</b> Enter their [email address](/settings/user-management/#email-address) before you turn passwords off, so that the account they sign in with is linked to their user, or let them link it in their profile
+- <b>An administrator needs another way to sign in first.</b> The switch can be used once an administrator has added a [passkey](/settings/profile/#passkeys), or has linked a sign-in method to their account, with the test in the setup or in their [profile](/settings/profile/#linked-sign-ins). It has to work at the moment you turn passwords off
+- <b>Users who only have a password can no longer sign in.</b> Before you turn passwords off, ask them to add a passkey or link a sign-in method in their profile. You can also enter their [email address](/settings/user-management/#email-address), so that the account they sign in with is linked to their user
 - <b>Administrators can always use their password.</b> They do so on [the login page with a password](#the-login-page-with-a-password)
 - <b>Some apps only support a username and password.</b> Only administrators can sign in to these, which include the Apple TV app and older versions of the mobile app
 
-If no administrator can use a sign-in method anymore, for example because it was removed or the identity provider cannot be reached, passwords work for everyone again. They are turned off again once an administrator can use a sign-in method. The card tells you when this is the case.
+Passwords stay off if a sign-in method cannot be reached for a while. Until it is back, users who have no other way to sign in cannot sign in, but administrators can still use their password.
+
+Passwords work for everyone again when no administrator has a working passkey or a linked sign-in method left, for example because that sign-in method was disabled or removed. They are turned off again once an administrator has one. The **Music Assistant account** row tells you when this is the case.
 
 ### Opening a sign-in method automatically
 
@@ -150,9 +181,9 @@ This happens only once in each browser tab. The login page does not open the sig
 
 ### The login page with a password
 
-Add `?local=1` to the address of Music Assistant, as in `http://192.168.1.1:8095/?local=1`, for a login page that always has the fields for a username and password and opens nothing automatically. The card shows this address under **Open a sign-in method automatically**, with a button to copy it. Opened from the Home Assistant sidebar, it shows the Internal URL of your server, as there is no login page inside Home Assistant. Over Remote Access it is the address of the remote app with your Remote ID in it.
+Add `?local=1` to the address of Music Assistant, as in `http://192.168.1.1:8095/?local=1`, for a login page that always has the fields for a username and password and opens nothing automatically. The **Login page** card shows this address under **Open a sign-in method automatically**, with a button to copy it. Opened from the Home Assistant sidebar, it shows the Internal URL of your server, as there is no login page inside Home Assistant. Over Remote Access it is the address of the remote app with your Remote ID in it.
 
-Keep this address at hand as an administrator. It is how you sign in with your password while passwords are turned off, or when the identity provider does not work.
+Keep this address at hand as an administrator. It is how you sign in with your password while passwords are turned off, also when the identity provider cannot be reached.
 
 ## Managing a sign-in method
 
@@ -169,11 +200,14 @@ The ⋮ menu has **Disable** and **Remove**. After either one nobody can sign in
 ## Known Issues / Notes
 
 - <b>The button is missing from the login page.</b> Music Assistant cannot reach or use the identity provider at the moment. The button comes back once it can. The log has the reason
+- <b>The "Sign in with a passkey" button is missing from the login page.</b> Nobody on the server has a passkey that can be used from the address you are on. See [Where a passkey works](#where-a-passkey-works)
+- <b>"This passkey does not belong to an account on this server, or it could not be verified. Choose another one, or sign in another way."</b> The passkey was removed from your profile, or it belongs to another Music Assistant server. The name of a passkey on your device holds your username and the name of the server. The log has the exact reason
+- <b>"Your passkey only works at this address:"</b> The passkey page was opened on another address than the External URL. Select the button below the message to open the right one
 - <b>The identity provider refuses the redirect URI.</b> Compare what is registered there with the list that **Reconfigure** shows
 - <b>"No Music Assistant account belongs to this sign-in."</b> The account is not linked to a user, and no user has its email address. The test shows whether the identity provider sends `email_verified` as `true`. See [Who can sign in](#who-can-sign-in)
 - <b>"The identity provider did not accept the sign-in of Music Assistant."</b> Check the client ID and client secret with **Reconfigure**
 - <b>"The answer of the identity provider could not be verified."</b> Check that the clocks of the Music Assistant server and the identity provider are right. The log has the exact reason
 - <b>"The Music Assistant account with your email address already belongs to another account at this sign-in service."</b> The user is linked to a different account there. Sign in with that one, or let an administrator unlink it in [user management](/settings/user-management/#linked-sign-ins)
-- <b>"Signing in with a password is disabled. Use another way to sign in."</b> Passwords are [turned off](#turning-off-passwords) on this server. Use one of the buttons on the login page. When your account is not linked yet, an administrator can enter your [email address](/settings/user-management/#email-address)
+- <b>"Signing in with a password is disabled. Use another way to sign in."</b> Passwords are [turned off](#turning-off-passwords) on this server. Use one of the buttons on the login page. When your sign-in method cannot be reached at the moment, wait until its button is back. When your account is not linked yet, an administrator can enter your [email address](/settings/user-management/#email-address)
 - <b>The login page has no fields for a username and password, or goes straight to the identity provider.</b> Open [the login page with a password](#the-login-page-with-a-password)
 - When Music Assistant is opened from the Home Assistant sidebar, Home Assistant signs you in and there is no login page

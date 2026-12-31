@@ -17,8 +17,9 @@ For most users this is all that is needed.
 
 ## Signing in
 
-Over Remote Access you sign in with your username and password. The login page also has the button of another way to sign in when that can be reached from the internet:
+Over Remote Access you sign in with your username and password. The login page can also have the button of another way to sign in:
 
+- <b>A passkey.</b> Open <a href="https://app.music-assistant.io" target="_blank" rel="noopener noreferrer">app.music-assistant.io</a> in your browser and add one in your [profile](/settings/profile/#passkeys) first. A passkey for your External URL does not work here, and each Music Assistant server needs its own. See [Passkeys](/integration/sign-in/#passkeys)
 - <b>Home Assistant.</b> Your Home Assistant has to be reachable from the internet, through Home Assistant Link or an external URL of its own
 - <b>An identity provider.</b> A [sign-in method](/integration/sign-in/) whose issuer URL is an address on the internet, such as `https://auth.example.com`, and not one on your home network. Register the redirect URI `https://app.music-assistant.io/auth/callback/` at the identity provider. The setup lists it with the others, and so does **Reconfigure**
 

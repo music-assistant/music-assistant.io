@@ -60,6 +60,18 @@ Settings that only apply on this device. They are kept in the browser, so anothe
 
 If your user has no password, because you sign in another way, this card is called **Set a password**. Set one to sign in with your username and password as well.
 
+### Passkeys
+
+Sign in with your fingerprint, face or screen lock instead of your password. See [Passkeys](/integration/sign-in/#passkeys) for the addresses they work on and how to sign in with one. Each passkey shows its address, when you added it and when it was last used. Guests do not have this card.
+
+- <b>Add.</b> Select **Add a passkey**, and your browser creates one on your device or in your password manager. It works on the address you are on. You cannot add one at a local address, in the desktop app or in the Home Assistant sidebar. The card then names the address to open instead, or says that Remote Access or an External URL has to be set up first
+- <b>Rename.</b> The pencil changes the name, for example to that of the device it is on
+- <b>Remove.</b> The bin icon removes the passkey, after a confirmation. You can no longer sign in with it, but devices that are signed in stay signed in. Delete it on your device or in your password manager as well, as it stays there
+
+A passkey marked **Can't be used: Music Assistant is not reachable at this address right now.** is for an External URL that has changed, or for Remote Access while that is off.
+
+You cannot remove your only way to sign in, whether it is a passkey or a linked sign-in. Set a password, add another passkey or link another sign-in first. While [passwords are turned off](/integration/sign-in/#turning-off-passwords) on the server, setting a password is only enough for administrators.
+
 ### Linked sign-ins
 
 The accounts you can sign in with instead of your password, such as one at an [identity provider](/integration/sign-in/) or your Home Assistant account.
@@ -67,7 +79,7 @@ The accounts you can sign in with instead of your password, such as one at an [i
 ![A linked sign-in, with a button to link another one](/assets/screenshots/sign-in/linked-sign-ins.png)
 
 - <b>Link.</b> Every sign-in method has its own button, such as **Link Google**. It takes you to the identity provider to sign in, and back here. An account can only be linked to one user. The buttons are missing when Music Assistant is opened from the Home Assistant sidebar, and over [Remote Access](/settings/remote-access/#signing-in) for a sign-in method that is not offered there. Open Music Assistant at its own address to link such an account
-- <b>Unlink.</b> The button behind an account removes the link, after a confirmation. Devices that are signed in stay signed in. If it is your only way to sign in, you need to set a password before you can unlink it. While [passwords are turned off](/integration/sign-in/#turning-off-passwords) on the server, only administrators can sign in with one
+- <b>Unlink.</b> The button behind an account removes the link, after a confirmation. Devices that are signed in stay signed in. You cannot unlink your [only way to sign in](#passkeys)
 
 ### Active Sessions
 

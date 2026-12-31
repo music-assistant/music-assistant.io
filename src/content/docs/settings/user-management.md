@@ -33,7 +33,7 @@ What a user sees the first time they sign in is covered under [First Run](/first
 
 ## How users sign in
 
-Each user shows how they sign in: **Password**, the name of each linked [sign-in method](/integration/sign-in/), or both. **No active sign-in** means that the user has an email address, but nothing to sign in with at the moment, for example because they have not signed in for the first time.
+Each user shows how they sign in: **Password**, **Passkey** and the name of each linked [sign-in method](/integration/sign-in/). **Passkey** only shows while the user has one that [works on your server](/integration/sign-in/#where-a-passkey-works). Users manage their passkeys themselves, in their [profile](/settings/profile/#passkeys). **No active sign-in** means that the user has an email address, but nothing to sign in with at the moment, for example because they have not signed in for the first time.
 
 ![The users with how each of them signs in](/assets/screenshots/sign-in/users.png)
 
@@ -58,7 +58,7 @@ At the bottom of **Edit user** are the accounts the user signs in with, each wit
 
 If the user still has the same email address as the unlinked account, that account is linked again the next time they sign in with it. To prevent that, clear or change the **Email** field as well.
 
-An administrator can unlink the last sign-in of a user who has no password. That user can then no longer sign in, until you enter a **New password** for them or they are recognized by their email address.
+An administrator can unlink the last sign-in of a user who has no password and no passkey. That user can then no longer sign in, until you enter a **New password** for them or they are recognized by their email address.
 
 <img src="/assets/screenshots/sign-in/edit-user.png" alt="Editing a user with an email address and a linked sign-in" style="width: 400px;" loading="lazy" />
 
