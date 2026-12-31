@@ -115,7 +115,7 @@ The maintainers of something in the community catalog can let a few people try a
 
 While something you installed has a pre-release, its details show **Get pre-releases**. Open them by selecting it in the Community catalog section of the Installed view. Turn it on, and the pre-releases of that one are offered to you as updates, marked **Pre-release**, until you turn it off again.
 
-When a pre-release turns out well, its maintainers make it the version for everyone. You then have it already. To stop trying them, turn **Get pre-releases** off and select **Go back to version …**, which puts back the version everyone has.
+When a pre-release is ready for everyone, its maintainers release it as the latest version, and you do not have to do anything because you already have it. To stop trying pre-releases, turn **Get pre-releases** off and select **Go back to version …**, which puts back the version everyone has.
 
 With **Update automatically** on, your server installs each new pre-release by itself. After you turn **Get pre-releases** off, it also goes back by itself. Both wait until nothing is playing.
 
