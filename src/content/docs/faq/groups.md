@@ -69,6 +69,7 @@ Both the members and this option can be changed later in the group settings on t
 - If the leading speaker is lost and no other speaker can take over, playback will stop but the queue can be restarted
 - The group will not start if one of its speakers is in another group that is playing
 - The group will start even if one or more of its speakers is unavailable
+- A speaker that loses its connection stays in the group, and plays along again once it is back
 - If, in the group settings, a member shows as an unusual ID instead of its name, that player is disabled. Check it in [**Settings → Players**](/settings/individual-player/#disabling-and-deleting-players)
 - When adding a speaker to a group that is playing, AirPlay, Snapcast and Sonos will keep playing but all other types will pause for a very brief period to resync
 
@@ -114,7 +115,6 @@ Earlier versions had an **Output format for Universal Group playback** setting. 
 
 - This kind of group should be avoided if the speakers can be put in a [group player](#group-players) that plays in sync, or a native group
 - Universal Groups cannot contain other groups
-- With [Let speakers join and leave](#dynamic-members) on, other speakers can join a Universal Group, but they drop out when you skip a track, play something else on the group or send it an announcement. The speakers in its settings always stay in it, so pick at least one there
 - When adding a player to an already playing group, MA will try and join seamlessly but there may be a slight pause with some player types
 - The group will not start if one of its speakers is in another group that is playing
 - The group will start even if one or more of its speakers is unavailable
