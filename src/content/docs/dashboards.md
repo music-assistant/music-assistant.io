@@ -49,7 +49,7 @@ Apple TV is supported through a Music Assistant app for Apple TV, which is not o
 
 Besides the app, the Apple TV needs to be enabled as an [AirPlay](/player-support/airplay/) player and paired, including the optional **Remote control** step. Like Fully Kiosk, it works on your home network.
 
-To sign in, the app shows a QR code and a short code. Scan the QR code with your phone, or enter the code under [Sign in a device](/settings/profile/#sign-in-a-device) in your profile, and allow it. **Use Password** lets you type your username and password instead.
+When you sign in, the app shows a QR code and a short code. Scan the QR code with your phone, or enter the code under [Sign in a device](/settings/profile/#sign-in-a-device) in your profile. Then choose **Allow**. To type your username and password instead, select **Use Password**.
 
 ### Any other screen
 
