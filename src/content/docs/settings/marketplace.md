@@ -113,7 +113,7 @@ The maintainers of something in the community catalog can let a few people try a
 
 ![The details of a plugin with a pre-release on offer](/assets/screenshots/marketplace/community-prereleases.png)
 
-While something you installed has a pre-release, its details show **Get pre-releases**. Open them by selecting it in the Community catalog section of the Installed view. Turn it on, and the pre-releases of that one are offered to you as updates, marked **Pre-release**, until you turn it off again.
+To try pre-releases of something you installed, select it in the Community catalog section of the Installed view. If it has a pre-release, its details show **Get pre-releases**. Turn this on to get its pre-releases as updates, marked **Pre-release**, until you turn it off again.
 
 When a pre-release is ready for everyone, its maintainers release it as the latest version, and you do not have to do anything because you already have it. To stop trying pre-releases, turn **Get pre-releases** off and select **Go back to version …**, which puts back the version everyone has.
 
