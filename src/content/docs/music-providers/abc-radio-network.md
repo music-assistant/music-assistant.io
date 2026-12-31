@@ -34,7 +34,7 @@ Triple J, Double J, ABC Classic FM, and ABC Kids have state specific streams.
 
 ## Configuration
 
-In the configuration, you will need to select the appropriate state, defaulting to New South Wales / ACT, then click the save button
+No account or setup is needed. The source is ready as soon as you add it. It starts with the local streams for New South Wales / ACT. For another state, open the source's settings, choose it under **Your state** and select **Save**.
 
 ## Usage
 

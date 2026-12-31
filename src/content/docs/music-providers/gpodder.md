@@ -60,7 +60,7 @@ To setup this functionality you need:
 ### nextcloud-gpodder
 The provider supports <a href="https://apps.nextcloud.com/apps/gpoddersync" target="_blank" rel="noopener noreferrer">nextcloud-gpodder/gpoddersync</a>.
 
-To setup this functionality, you need the `Nextcloud URL`, and then click the AUTHENTICATE WITH NEXTCLOUD button to start the authentication flow. Click save when finished
+To setup this functionality, choose `Nextcloud (nextcloud-gpodder)` as the connection method and select <b>Next</b>. Enter your `Nextcloud URL` and select <b>Next</b> again. Then select <b>Open</b> and grant Music Assistant access in Nextcloud. The setup finishes by itself
 
 ### Multi-user environment
 
