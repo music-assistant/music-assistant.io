@@ -60,7 +60,7 @@ The Party plugin lets your guests add their favorite songs to the queue just by 
 
 | Setting | Description |
 |---------|-------------|
-| **Karaoke Mode** | When enabled, lyrics are displayed prominently in the center of the screen with the track list minimized to the current and next song at the bottom. The QR code moves to the top-left corner. On mobile, the QR code is hidden and lyrics fill the screen with only the current song shown at the bottom. When synced (LRC) lyrics are available, they scroll in time with the music. |
+| **Karaoke Mode** | When enabled, lyrics are displayed prominently in the center of the screen with the track list minimized to the current and next song at the bottom. The QR code moves to the top-left corner. On mobile, the QR code is hidden and lyrics fill the screen with only the current song shown at the bottom. When synced (LRC) lyrics are available, they scroll in time with the music. Lyrics with word timings can also [light up word by word](/metadata/lyrics/#word-by-word-lyrics). |
 | **Highlight Lyrics Ahead of Time** | When enabled, the lyric line highlight transition finishes exactly when the line's timestamp arrives, giving a smooth anticipation effect. When disabled, the transition starts at the timestamp instead. Enabled by default. |
 
 ### Rate Limiting (Advanced)

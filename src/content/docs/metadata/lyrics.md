@@ -23,6 +23,18 @@ Music Assistant currently has two dedicated lyrics metadata providers. They run 
 
 A background lookup is started as soon as a track enters the queue, so lyrics are usually available by the time the song starts.
 
+## Word-by-word lyrics
+
+Lyrics can also be highlighted word by word, in the [Now Playing view](/ui/#now-playing-view) and in the **Karaoke Mode** of the [Party dashboard](/plugins/party/#karaoke). This needs lyrics with a time for every word, which can come from:
+
+- A `.lrc` file next to your music file with word timings (`<mm:ss.xx>` tags within the lines, known as enhanced LRC)
+- LRCLIB, for the songs it has word timings for
+- An [OpenSubsonic server](/music-providers/subsonic/) that provides word timings
+
+You see the words light up when you listen on the [web player](/player-support/sendspin/#the-web-player) and it is the selected player (**This device**). With any other player the lyrics are shown line by line.
+
+If a track in your library has line-by-line lyrics although word timings exist for it, use `Update Metadata` on the track.
+
 ## How lyrics are fetched
 
 For all music sources, if one or more lyric metadata providers are available then lyrics will be attempted to be obtained according to the following rules (note that it is possible that matching lyrics can't be found)
@@ -52,4 +64,4 @@ Genius Lyrics is enabled from [**Settings → Music → Metadata → Add a metad
 
 Use `Update Metadata` on the track's page. It reads the lyrics again, first from the track's own files (an embedded lyrics tag or a `.lrc` file next to the audio file), then from the online lyrics providers. If no lyrics are found, the existing ones are kept.
 
-For local files you can also wait for the next library scan after editing the embedded lyrics tag. A scan does not notice an edited `.lrc` file on its own, so use `Update Metadata` or `Refresh Item` for that.
+For local files you can also wait for the next library scan after editing the embedded lyrics tag or the `.lrc` file.
