@@ -30,7 +30,7 @@ Smart Crossfade also works without the Smart Fades analysis. It then listens to 
 
 - Most tracks change with a normal crossfade of 8 seconds
 - When the music would fall away, such as in a long quiet ending or a quiet intro, the next track comes in earlier. The crossfade can then take up to 12 seconds
-- A track is not faded out while it still plays at its usual volume. Of a long quiet ending, at most the last 12 seconds are left out
+- A track is not faded out while it still plays at its usual volume. If it has a long quiet ending, up to 12 seconds of that ending may be skipped
 
 It doesn't know the beat or where someone sings, so the vocals of both tracks can overlap.
 
@@ -54,7 +54,7 @@ Some players don't natively support gapless playback, such as Google Cast speake
 In the radio style every track plays to its own ending, the way a radio DJ does it. The next track starts at full volume as the current one winds down, without matching the beat:
 
 - After a track that stops at once, the next one starts right away
-- When a track fades out, the next one starts during that fade-out
+- When a track fades out or ends softly, the next one starts when it has almost faded away
 - The next track waits up to 2 seconds for the last sung word, if the current track has been analysed
 - Silence at the start of the next track is skipped
 
@@ -65,7 +65,7 @@ Choose it with **Smart crossfade style**, for all players or for one player only
 | **Automatic** (default) | Chooses the transition that suits each pair of tracks. |
 | **Radio style** | Every transition is in the radio style. Smart Shuffle then doesn't arrange tracks by tempo and key. |
 
-The music plays on when you change the style. You hear the new style at one of the next changes of track.
+Changing the style does not interrupt the music. You will hear the new style within the next few tracks.
 
 ## How analysis runs
 
