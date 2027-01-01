@@ -37,6 +37,14 @@ Administrators can also see the plays of other users: they have a **Users** list
 
 A track counts as a play once it has played nearly to the end, so a track you skip halfway is not counted. Listening time is an estimate: every play counts for the full length of the track.
 
+## Hiding tracks
+
+To keep a track out of your statistics, such as a lullaby you play every night, right-click it (long-press on touch) and choose **Hide from statistics**. You find this on your own statistics only: in **Most played tracks**, on the **Tracks** tab of **Top tracks**, and on your top track in the **Statistics** row on Discover.
+
+All plays of a hidden track are left out of your statistics: it does not count as a track or towards its artist, album or genre, also not in your seasonal wrap. The plays stay in your play history, and other users' statistics do not change.
+
+**Manage hidden tracks** at the top of the Statistics page opens the list of **Hidden tracks**. Use the eye button next to a track to bring it back. If you delete a hidden track from your library, plays from its music service can show up again; hide it once more.
+
 ## Your seasonal wrap
 
 Four times a year you get a wrap, a short slideshow about your last three months of listening. It is always about your own plays, also for administrators.
