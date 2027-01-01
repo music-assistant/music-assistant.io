@@ -51,7 +51,7 @@ The page of a worker has no sign-in. Keep it on your home network and do not ope
 - **Smart Fades and Sonic Analysis** run on a worker. [Loudness Analysis](/audio-analysis/loudness-analysis/) and [AcoustID Lookup](/audio-analysis/acoustid/) always run on the server
 - **A server that can analyze by itself** hands a track to the worker when the worker is free, and analyzes it itself when the worker is busy or switched off
 - **A server that is too small** for Smart Fades or Sonic Analysis can use them once a worker is paired: pair the worker first, then add them under **Settings → Music → Audio analysis**. Its tracks are analyzed as they play. A track that plays while the worker is off is analyzed the next time it plays with the worker on
-- **Smart Crossfade needs memory on the server too.** The worker does the analysis, the server mixes the transition. On a server with less than 4 GB of RAM, Smart Crossfade follows how a song ends and does not look at beat, key and vocals
+- **Smart Crossfade needs memory on the server too.** The worker does the analysis, the server mixes the transition. On a server with less than 4 GB of RAM, Smart Crossfade uses a crossfade without the analysis, which does not look at beat, key and vocals
 - **Free-text search** of [Sonic Similarity](/plugins/sonic-similarity/#free-text-search-opt-in) needs a server that can run Sonic Analysis by itself
 
 The page of the worker shows whether it is connected, which analysis runs on that computer and how many tracks it analyzed since it started.
