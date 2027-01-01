@@ -21,7 +21,7 @@ A worker is the same Docker image as the server, started with `MASS_ANALYSIS_WOR
 ```yaml
 services:
   music-assistant-worker:
-    image: ghcr.io/music-assistant/server:latest # <<< The same version as your server
+    image: ghcr.io/music-assistant/server:latest # <<< Must match your server (use beta if your server runs the beta)
     container_name: music-assistant-worker
     restart: unless-stopped
     network_mode: host
@@ -31,7 +31,7 @@ services:
       - ${USERDIR:-$HOME}/docker/music-assistant-worker/data:/data/
 ```
 
-- **The data folder** is one of its own, not the folder of your server. It holds the pairing and the analysis models, which the worker downloads the first time it starts (about 700 MB, so it needs internet access then)
+- **The data folder** must be a new folder, not the one your server uses. It holds the pairing and the analysis models. The worker downloads the models the first time it starts (about 700 MB), so it needs internet access then
 - **Host network mode** lets the worker find your server on the network by itself. On a bridge network, publish port 8095 and type the address of your server when you pair
 - **The page of the worker** is on port 8095. If another program uses that port, set `MASS_ANALYSIS_WORKER_PORT` to a free one. To have the page listen on one IP address of the computer only, set `MASS_ANALYSIS_WORKER_BIND_IP`
 
@@ -58,7 +58,7 @@ The page of the worker shows whether it is connected, which analysis runs on tha
 
 ## What is sent to the worker
 
-Your server sends the worker a reduced copy of the audio it analyzes: a single channel, where a player gets stereo or surround. Nothing tells the worker which track it is: no title, no artist and no file name. The connection between the two is encrypted, and only a worker you approved gets audio.
+Your server sends the worker a reduced, mono copy of the audio. It does not send the title, the artist, the file name or anything else that identifies the track. The connection between the two is encrypted, and only a worker you approved gets audio.
 
 The worker analyzes the audio in memory, sends the result back and keeps nothing. It cannot ask your server for music: it only gets what the server sends it.
 
