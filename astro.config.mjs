@@ -328,6 +328,10 @@ export default defineConfig({
               items: [
                 { label: "AcoustID Lookup", slug: "audio-analysis/acoustid" },
                 {
+                  label: "Analysis Worker",
+                  slug: "audio-analysis/analysis-worker",
+                },
+                {
                   label: "Loudness Analysis",
                   slug: "audio-analysis/loudness-analysis",
                 },
