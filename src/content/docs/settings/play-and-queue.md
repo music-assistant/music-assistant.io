@@ -22,7 +22,7 @@ The [play menu](/ui/#play-button-) also lets you play an item next or add it to 
 ## Which tracks play
 
 - <b>Artists.</b> Which tracks play for an artist. The options are `Prefer library, fall back to top tracks [default]`, `Artist top tracks only`, only the artist's tracks in your library, and `All tracks of the artist's albums in your library`. The last one plays every track of the artist's albums in your library, not only the tracks you saved. When it finds nothing it falls back like the default, first to the artist's tracks in your library and then to the top tracks
-- <b>Order to play an artist in.</b> The options are `Shuffled tracks [default]`, `Albums in random order, each album in track order` and `Albums by release year, oldest first`. `Shuffled tracks` plays the tracks picked for the artist above in random order. The album orders play the artist's albums in your library one after another, either picked at random or from the oldest to the newest, with albums without a year last
+- <b>Order to play an artist in.</b> The options are `Tracks [default]`, `Albums in random order, each album in track order` and `Albums by release year, oldest first`. `Tracks` plays the tracks picked for the artist above. Top tracks play in the order the music service ranks them, so the best-known songs come first. Turn on shuffle, or ask for shuffle when you start the artist, to mix them. Tracks from your library have no ranking and play in random order. The album orders play the artist's albums in your library one after another, either picked at random or from the oldest to the newest, with albums without a year last
 - <b>Albums.</b> Which tracks play for an album: all tracks of the album, which is the default, or only the tracks in your library
 
 Which tracks play for an artist and for an album is only visible when the **Show advanced settings** toggle is on. The order to play an artist in is always shown.
@@ -33,7 +33,7 @@ With either album order:
 - Each album plays once, even when more than one source has it.
 - If one copy of an album can't play, another copy plays instead. When an album plays only the tracks in your library, it plays only your saved tracks here too.
 - Singles are left out, as their songs are mostly on the albums. Compilations in your library still play.
-- `Artist top tracks only` still plays shuffled tracks.
-- An artist without albums in your library plays shuffled tracks instead. For example, an artist with only singles, or one that only appears on another artist's albums.
+- `Artist top tracks only` still plays the top tracks.
+- An artist without albums in your library plays tracks instead. For example, an artist with only singles, or one that only appears on another artist's albums.
 
 An album order switches shuffle off for the queue, as when you play an album. An artist without albums in your library keeps the queue's shuffle, and so does `Artist top tracks only`. Asking for shuffle when you start the artist still shuffles it. The setting does not apply to authors and narrators, as they play audiobooks.
