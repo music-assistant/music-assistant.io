@@ -31,7 +31,7 @@ Unlimited bands can be added to the PEQ which can affect all channels, or a sing
 
 ### Preamp
 
-The PEQ also allows for a preamp gain adjustment, for all channels and for each channel separately. Whilst this will create the same effect as the the gain adjustment in the input stage, having it here means that the value can be imported and exported. Additionally, if a PEQ setting overall makes the signal quieter, then adjusting the gain here means that when enabling/disabling the eq, the volume will stay the same.
+The PEQ also allows for a preamp gain adjustment, for all channels and for each channel separately. Whilst this will create the same effect as a Gain filter at the start of the path, having it here means that the value can be imported and exported. Additionally, if a PEQ setting overall makes the signal quieter, then adjusting the gain here means that when enabling/disabling the eq, the volume will stay the same.
 
 ### Presets
 
