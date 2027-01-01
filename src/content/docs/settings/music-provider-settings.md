@@ -92,5 +92,5 @@ At the top of the page are two rows that open in place:
 
 **Settings** holds two settings:
 
-- <b>Background analysis concurrency.</b> Maximum number of tracks analysed concurrently during the nightly background scan. Starts at 1, or 2 on a server with 4 or more CPU cores, and should only be increased on more powerful systems
+- <b>Analysis speed.</b> How fast the nightly background scan analyses your local music files. Playback always comes first, so the scan slows down while music plays. The options are `Slow`, `Balanced [default]` and `Fast`. Slow always works at a gentle pace that keeps the processor cool, and a large music library takes many nights. Balanced uses about half of the processor while nothing plays, and the gentle pace of Slow while music plays. Fast uses the whole processor while nothing plays and about a quarter of it while music plays, and the processor can get warm
 - <b>Smart Fades log level.</b> Specific log level for the Smart Fades mixer and analyzer. Setting is only visible when the advanced toggle is on
