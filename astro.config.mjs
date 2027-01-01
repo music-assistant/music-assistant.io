@@ -222,6 +222,7 @@ export default defineConfig({
             { label: "DSP Parametric Equalizer", slug: "dsp/parametriceq" },
             { label: "DSP Tone Controls", slug: "dsp/tonecontrols" },
             { label: "DSP Transpose Filter", slug: "dsp/transpose" },
+            { label: "Room Correction", slug: "room-correction" },
           ],
         },
         {
