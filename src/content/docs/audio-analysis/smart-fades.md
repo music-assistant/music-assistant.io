@@ -22,7 +22,17 @@ At every change of track, Music Assistant looks at how the current track ends an
 
 Music Assistant also checks what would play on top of each other. It keeps the overlap short when both tracks would sing at the same time, or when two kick drums would play out of step. A voice or a beat on only one of the two tracks doesn't count as a clash. When neither track has vocals around the change and at least one has no kick drum, the overlap can run up to about 15 seconds, even through the loud parts.
 
-When a track has no analysis yet, or the current track ends in a long stretch of silence, Music Assistant follows the ending of the current track instead, in the [radio style](#radio-style).
+When a track has no analysis yet, or the current track ends in a long stretch of silence, Music Assistant uses a [crossfade without the analysis](#without-the-analysis) instead.
+
+### Without the analysis
+
+Smart Crossfade also works without the Smart Fades analysis. It then listens to how loud the end of the current track and the start of the next one are:
+
+- Most tracks change with a normal crossfade of 8 seconds
+- When the music would fall away, such as in a long quiet ending or a quiet intro, the next track comes in earlier. The crossfade can then take up to 12 seconds
+- A track is not faded out while it still plays at its usual volume. Of a long quiet ending, at most the last 12 seconds are left out
+
+It doesn't know the beat or where someone sings, so the vocals of both tracks can overlap.
 
 ## Choosing the crossfade mode
 
@@ -31,7 +41,7 @@ Crossfade is a queue setting. Set it for all players in the [Playback settings](
 | Mode | Behaviour |
 | --- | --- |
 | **Standard Crossfade** | A fixed overlap, for the number of seconds you set. |
-| **Smart Crossfade** | Chooses a transition that suits each pair of tracks, as described above. On a server that does not use the Smart Fades analysis, every transition is in the [radio style](#radio-style). |
+| **Smart Crossfade** | Chooses a transition that suits each pair of tracks, as described above. On a server that does not use the Smart Fades analysis, every transition is a [crossfade without the analysis](#without-the-analysis). |
 
 Smart Crossfade can be chosen on every server. It is the default on a server that uses the Smart Fades analysis, which needs the Smart Fades provider and an **Audio buffer size** of `Balanced` or larger. On other servers Standard Crossfade is the default.
 
@@ -48,7 +58,7 @@ In the radio style every track plays to its own ending, the way a radio DJ does 
 - The next track waits up to 2 seconds for the last sung word, if the current track has been analysed
 - Silence at the start of the next track is skipped
 
-Smart Crossfade always works this way on a server that does not use the Smart Fades analysis. On a server that does, choose it with **Smart crossfade style**, for all players or for one player only:
+Choose it with **Smart crossfade style**, for all players or for one player only. It works on every server, with or without the Smart Fades analysis:
 
 | Style | Behaviour |
 | --- | --- |
@@ -64,7 +74,7 @@ Scanning is done as a background task for tracks from [Local files](/music-provi
 Analysis runs in the background while a track plays. The first time a track is played:
 
 - The analysis is performed and stored with the track.
-- If the analysis hasn't finished by the time the next track begins, that transition is in the [radio style](#radio-style).
+- If the analysis hasn't finished by the time the next track begins, that transition is a [crossfade without the analysis](#without-the-analysis).
 
 Once a track has been analysed, the result is reused on every subsequent play — so the more a library is played, the more transitions become smart over time.
 
