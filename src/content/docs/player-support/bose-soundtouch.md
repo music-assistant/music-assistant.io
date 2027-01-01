@@ -7,7 +7,7 @@ title: Bose SoundTouch
 Music Assistant has support for [Bose SoundTouch](https://www.bose.com/) speakers. Following Bose's end of life of the SoundTouch platform, this provider keeps the speakers usable within Music Assistant by exposing native control and mapping their physical preset buttons to Music Assistant content.
 
 !!! note
-    This provider is currently in `alpha`. It does not stream audio itself: Music Assistant controls the speaker natively while audio playback is delegated to a linked playback protocol (see [Audio playback](#audio-playback) below).
+    This provider is currently in `alpha`. Music Assistant controls the speaker and plays to it directly.
 
 ## Features
 
@@ -31,7 +31,7 @@ If a device does not appear, work through the [discovery checklist](/faq/network
 In addition to the [Player Support Settings](/settings/player-provider/) when setting up this provider the following settings are available:
 
 - <b>Manually defined IP addresses.</b> SoundTouch speakers are normally discovered automatically. Use this setting to add speakers by IP address when auto discovery does not work on your network
-- <b>Bose SoundTouch app key.</b> Optional. A Bose SoundTouch developer app key enables sending announcements to the speaker as an overlay that ducks the current music and resumes it afterwards. Leave this empty to disable native announcements (they then play through the linked playback protocol instead)
+- <b>Bose SoundTouch app key.</b> Optional. A Bose SoundTouch developer app key enables sending announcements to the speaker as an overlay that ducks the current music and resumes it afterwards. Leave this empty to disable native announcements (an announcement then interrupts the music, which resumes afterwards)
 - <b>Presets 1-6.</b> Each of the six physical preset buttons can be mapped to a Music Assistant media item. The mapping is shared by every SoundTouch speaker of this provider, so preset 4 plays the same thing on all of them. To set one up, use the <b>Search engine preset</b> section: choose a <b>Media type</b>, enter your keywords and press <b>Search</b>, pick a <b>Result</b>, choose which button it belongs to under <b>Select for preset</b>, then press <b>Assign result to preset</b>. The chosen item appears under <b>Presets</b> as <b>Preset 1-6 to play</b>, where a Music Assistant URI (provider://media_type/identifier) can also be entered manually instead of using the search flow
 
 In addition to the [Individual Player Settings](/settings/individual-player/) and the [settings shared by most protocols](/settings/individual-player/#settings-shared-by-most-protocols), the SoundTouch players have the following settings:
@@ -42,5 +42,6 @@ In addition to the [Individual Player Settings](/settings/individual-player/) an
 
 ## Known Issues / Notes
 
+- On a **Continuous stream** the speaker's display shows "Music Assistant" instead of the track. To see each track there, choose DLNA, or AirPlay on models that have it, as the **Preferred output protocol** in the [Output protocols](/settings/individual-player/#output-protocols) of the player.
 - The provider is in an early (`alpha`) stage. The Bose SoundTouch platform has reached end of life and is no longer maintained by Bose, so behaviour can vary between firmware versions and models.
-- Native announcements require a Bose SoundTouch developer app key. Without one, announcements are played through the linked playback protocol instead.
+- Native announcements require a Bose SoundTouch developer app key. Without one, an announcement interrupts the music, which resumes afterwards.
