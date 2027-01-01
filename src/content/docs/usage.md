@@ -84,9 +84,9 @@ Each player has a number of playback options which affect various behaviours. Th
 Each setting starts at `Global [default]`, which uses the default for all players:
 
 - <b>Smart shuffle.</b> Whether the shuffle button uses Smart Shuffle for this player
-- <b>Optimize order for Smart Fades.</b> Arranges the upcoming tracks so Smart Fades can make smoother transitions
 - <b>Autoplay source.</b> Where Autoplay gets more tracks from when the queue runs out. When `Tracks from a playlist` is chosen, the **Autoplay playlist** box sets the playlist
 - <b>Crossfade mode.</b> Standard crossfade or Smart crossfade for this player
+- <b>Smart crossfade style.</b> Whether Smart crossfade chooses a transition that suits both songs, or always works in the [radio style](/audio-analysis/smart-fades/#radio-style). Only visible when the Smart Fades analysis is used
 - <b>Volume normalization.</b> Turns volume normalization on or off for this player
 
 Turning Autoplay and crossfade on or off is done from the player controls. These settings decide how they work. See the [playback settings](/settings/playback/) for more information about Smart Shuffle, Autoplay, and Smart Crossfade.

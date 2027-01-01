@@ -22,7 +22,7 @@ At every change of track, Music Assistant looks at how the current track ends an
 
 Music Assistant also checks what would play on top of each other. It keeps the overlap short when both tracks would sing at the same time, or when two kick drums would play out of step. A voice or a beat on only one of the two tracks doesn't count as a clash. When neither track has vocals around the change and at least one has no kick drum, the overlap can run up to about 15 seconds, even through the loud parts.
 
-A transition uses the standard crossfade when a track has no analysis yet, or when the current track ends in a long stretch of silence.
+When a track has no analysis yet, or the current track ends in a long stretch of silence, Music Assistant follows the ending of the current track instead, in the [radio style](#radio-style).
 
 ## Choosing the crossfade mode
 
@@ -30,12 +30,32 @@ Crossfade is a queue setting. Set it for all players in the [Playback settings](
 
 | Mode | Behaviour |
 | --- | --- |
-| **Standard Crossfade** | A simple time-based crossfade of a configurable duration. Used as a fallback when Smart Fades cannot run. |
-| **Smart Crossfade** | Uses the Smart Fades analysis to choose a transition that suits each pair of tracks, as described above. |
+| **Standard Crossfade** | A fixed overlap, for the number of seconds you set. |
+| **Smart Crossfade** | Chooses a transition that suits each pair of tracks, as described above. On a server that does not use the Smart Fades analysis, every transition is in the [radio style](#radio-style). |
 
-The duration used for Standard Crossfade (and as a fallback for Smart Crossfade) is set with "Standard crossfade duration (seconds)" in the Playback settings, which shows while Standard Crossfade is selected there.
+Smart Crossfade can be chosen on every server. It is the default on a server that uses the Smart Fades analysis, which needs the Smart Fades provider and an **Audio buffer size** of `Balanced` or larger. On other servers Standard Crossfade is the default.
+
+The duration of Standard Crossfade is set with "Standard crossfade duration (seconds)" in the Playback settings, while Standard Crossfade is selected there.
 
 Some players don't natively support gapless playback, such as Google Cast speakers. On those, crossfade needs **Continuous stream** as the [Playback method](/settings/individual-player/#playback-method) of the player.
+
+### Radio style
+
+In the radio style every track plays to its own ending, the way a radio DJ does it. The next track starts at full volume as the current one winds down, without matching the beat:
+
+- After a track that stops at once, the next one starts right away
+- When a track fades out, the next one starts during that fade-out
+- The next track waits up to 2 seconds for the last sung word, if the current track has been analysed
+- Silence at the start of the next track is skipped
+
+Smart Crossfade always works this way on a server that does not use the Smart Fades analysis. On a server that does, choose it with **Smart crossfade style**, for all players or for one player only:
+
+| Style | Behaviour |
+| --- | --- |
+| **Automatic** (default) | Chooses the transition that suits each pair of tracks. |
+| **Radio style** | Every transition is in the radio style. Smart Shuffle then doesn't arrange tracks by tempo and key. |
+
+The music plays on when you change the style. You hear the new style at one of the next changes of track.
 
 ## How analysis runs
 
@@ -44,7 +64,7 @@ Scanning is done as a background task for tracks from [Local files](/music-provi
 Analysis runs in the background while a track plays. The first time a track is played:
 
 - The analysis is performed and stored with the track.
-- If the analysis hasn't finished by the time the next track begins, Music Assistant falls back to a Standard Crossfade for that transition.
+- If the analysis hasn't finished by the time the next track begins, that transition is in the [radio style](#radio-style).
 
 Once a track has been analysed, the result is reused on every subsequent play — so the more a library is played, the more transitions become smart over time.
 
