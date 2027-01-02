@@ -49,8 +49,7 @@ Smart playlists use include/exclude style rules. In **From my library** mode the
 - **Album type**: is / is not (filter by album type: album, single, EP, compilation, etc.)
 - **Explicit**: filter tracks by explicit content marker (three options: allowed, explicit only, not allowed; provider-dependent)
 - **Favorite**: **Only favorites** (library mode) or **Exclude favorites** (library and Discover modes)
-- **Year**: filter by the album's year, using `from`, `to`, or both
-- **Track release year**: filter by the track's release year, using `from`, `to`, or both
+- **Year**: filter by release year, using `from`, `to`, or both
 - **Duration**: between from/to in MM:SS format (filter tracks by length)
 - **Last played**: filter tracks by how recently they were played (e.g., "1 days ago", "2 weeks ago")
 - **Folder**: is (library mode, one or more folders of a file-based music source, such as a local or network folder)
@@ -106,10 +105,9 @@ Year examples:
 - `from: 1969` means 1969 or newer.
 - `to: 1980` means 1980 or older.
 
-**Track release year** uses the date supplied for the track. Some music sources do not provide
-this date; tracks without it are excluded when this rule is used. For local files, Music Assistant
-prefers an original release date tag when available, otherwise it uses the regular date tag. The
-track date is not always the original release date and may reflect a reissue or compilation.
+The rule uses the release year of the track itself when it is known, so a song from 1975 on a compilation from 2011 counts as 1975. When it is not known, the year of the album is used. Tracks without either stay in the playlist.
+
+For local files, the year of the track comes from the original release date tag, or from the regular date tag when there is none. Some music sources give the date of a reissue instead of the first release.
 
 Duration examples:
 
