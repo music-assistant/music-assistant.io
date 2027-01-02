@@ -103,13 +103,17 @@
       const returnUrl = decodeState(params.get('state') || '');
       params.delete('state');
       const query = params.toString();
-      const finalUrl = query ? returnUrl + '?' + query : returnUrl;
+      const finalUrl = query ? returnUrl + (returnUrl.includes('?') ? '&' : '?') + query : returnUrl;
 
       // Only forward to something shaped like a Music Assistant callback URL. Both the
       // current `/setup_flow/callback/<id>` and the older `/callback/<id>` shape are in
       // use, and the base URL may carry a path prefix when MA sits behind a reverse proxy.
       const isCallbackUrl =
         /^https?:\/\/[^/?#@\s]+\/(?:[^?#\s]*\/)?callback\/[A-Za-z0-9_.-]+$/.test(returnUrl);
+      // Our own page that delivers the sign-in to a server over remote access. It asks the
+      // user whether the sign-in is theirs, so it does not need the question here as well.
+      const isRemoteAccess =
+        /^https:\/\/app\.music-assistant\.io\/setup\/callback\/\?flow=[A-Za-z0-9._-]+$/.test(returnUrl);
       // Home Assistant ingress URLs are only reachable from within the HA frontend, so
       // offer those as a link instead of navigating there on the user's behalf.
       const isIngress = returnUrl.includes('hassio_ingress');
@@ -171,7 +175,7 @@
       // the status line starts out empty so that it never promises a redirect that a
       // browser without JavaScript is not going to make
       const status = document.getElementById('status');
-      if (!isCallbackUrl) {
+      if (!isCallbackUrl && !isRemoteAccess) {
         document.getElementById('error').hidden = false;
       } else {
         // render the destination and link before navigating: it is the fallback for
@@ -180,9 +184,9 @@
         document.getElementById('redirect-link').href = finalUrl;
         document.getElementById('destination').textContent =
           destination ? destination.origin : returnUrl;
-        document.getElementById('caution').hidden = isPrivate;
+        document.getElementById('caution').hidden = isPrivate || isRemoteAccess;
         document.getElementById('confirm').hidden = false;
-        if (isPrivate && !isIngress) {
+        if (isRemoteAccess || (isPrivate && !isIngress)) {
           status.textContent = 'Returning you to Music Assistant…';
           window.location.replace(finalUrl);
         } else {
