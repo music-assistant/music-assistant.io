@@ -107,7 +107,7 @@ Year examples:
 
 The rule uses the release year of the track itself when it is known, so a song from 1975 on a compilation from 2011 counts as 1975. When it is not known, the year of the album is used. Tracks without either stay in the playlist.
 
-For local files, the year of the track comes from the original release date tag, or from the regular date tag when there is none. Some music sources give the date of a reissue instead of the first release.
+For local files, the year of the track comes from the original release date tag, or from the regular date tag when there is none. Some music sources give the date of a reissue instead of the first release. A track that comes without a date gets the date of its first release from [MusicBrainz](/metadata/#provider-summary), when Music Assistant finds the track there.
 
 Duration examples:
 

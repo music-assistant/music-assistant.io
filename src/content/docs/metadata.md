@@ -80,7 +80,7 @@ When write access is available the exceptions to this are:
 
 | Provider | Used for | Requires |
 | --- | --- | --- |
-| **MusicBrainz** | Looking up MBIDs from artist / album / track names. Also supplies artist dates and type, album label and release date, genres and links. Cannot be disabled. | None |
+| **MusicBrainz** | Looking up MBIDs from artist / album / track names. Also supplies artist dates and type, album label and release date, the first release date of tracks that have none, genres and links. Cannot be disabled. | None |
 | **Fanart.tv** | High-quality artist and album imagery (thumb, logo, banner, fanart, CD art). | Artist or release-group MBID |
 | **The Audio DB** | Bios, descriptions, genres / style / mood, label, links, images. | Artist MBID for artist metadata; release-group / recording MBID preferred for albums and tracks (with artist + name fallback). |
 | **Cover Art Archive** | Album front covers from MusicBrainz's official archive. | Release-group MBID |
