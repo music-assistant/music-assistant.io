@@ -16,6 +16,7 @@ This is the last of the three Home Assistant pieces; it needs the [Home Assistan
 
 - All media player entities that are available in HA, for which there is no dedicated MA provider, will be available in MA
 - All media player types that can be grouped in HA can be grouped in MA via the [Player List](/ui/#player-list) or <a href="https://www.home-assistant.io/integrations/media_player/#action-media_playerjoin" target="_blank" rel="noopener noreferrer">HA action</a>
+- Volume works when the HA entity offers it. If the entity only offers relative volume (`volume_up` and `volume_down`) and no absolute level, Music Assistant shows step buttons for the player instead of a slider, and the mobile app's volume keys step it
 
 ## Configuration
 
