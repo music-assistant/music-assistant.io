@@ -38,12 +38,23 @@ Music Assistant syncs your listening position with Audible's Whispersync service
 
 - Resume anywhere: If you've been listening on your phone, Echo, or any other Audible device, MA will pick up from exactly where you left off when you press play.
 - Keep your phone in sync: When you stop or pause in MA, your position is reported back to Audible so you can continue on any other device.
+- See what you are listening to: Books you started or finished in the Audible app are marked the same way in MA after the next library sync, so a started book shows up under In Progress.
 
 No configuration is needed — this works automatically once the Audible provider is set up.
+
+### Authors and Narrators
+
+Authors and narrators appear as artists with a page that lists their books from your library. Authors also get a picture and a short biography when Audible has them.
+
+### Bookmarks
+
+The bookmarks you set in an audiobook on Audible show up next to the ones you add in MA. A bookmark is named after your note or clip title, or after its position in the book when it has neither. Bookmarks you add in MA stay in MA and are not sent to Audible.
 
 ### Other
 
 - The Audible library can be listed
+- Browse your library by author, narrator, series, genre or publisher
+- Book series are synced, so "collapse collections" works in the audiobooks view
 - Metadata for audiobooks will be populated
 - Chapter navigation
 - Multiple Audible accounts can be added.
@@ -61,7 +72,8 @@ Note: If you need to re-authenticate or change the marketplace, you will have to
 
 ## Known Issues / Notes
 
-- Last playback position is not currently reported back to Audible
+- A book that is finished on Audible stays finished there, even if you mark it as unplayed in MA
+- Audible has no pictures or biographies for narrators
 - Switching marketplaces requires re-authentication
 - The provider will be registered as a device on Audible. If you remove the provider, it will deregister the device
 - While there haven't been any issues with the number of registered devices during development, it's worth noting that Audible has various content license requirements. If a user has material with a device license restriction then having many registered devices might cause issues
@@ -69,6 +81,6 @@ Note: If you need to re-authenticate or change the marketplace, you will have to
 
 ## Not Yet Supported
 
-- Browsing capabilities by author, narrator, series, etc
-- Search functionality
+- Searching for books that are not in your library
+- Adding, changing or deleting bookmarks on Audible
 - Attached files, and other services not directly related to audiobooks or podcasts
