@@ -42,6 +42,8 @@ services:
 3. On your server, go to **Settings → Music → Audio analysis** and open **Settings**. The request of the worker is there, with its name and its code
 4. Check that both codes are the same, then approve the request
 
+<img src="/assets/screenshots/analysis-worker-pair.png" alt="The page of a worker with the server it found, the address of the server, the name of the worker and the Send pair request button" style="width: 360px;"  loading="lazy" /> <img src="/assets/screenshots/analysis-worker-code.png" alt="The page of a worker after the pair request, with the code of six digits and the steps to approve it on the server" style="width: 360px;"  loading="lazy" />
+
 The worker connects to your server by itself, now and after every restart of either of the two. A request that is not approved within 10 minutes expires; send a new one from the page.
 
 The page of a worker has no sign-in. Keep it on your home network and do not open its port to the internet.
@@ -56,6 +58,8 @@ The page of a worker has no sign-in. Keep it on your home network and do not ope
 - **Free-text search** of [Sonic Similarity](/plugins/sonic-similarity/#free-text-search-opt-in) needs a server that can run Sonic Analysis by itself
 
 The page of the worker shows whether it is connected, which analysis runs on that computer and how many tracks it analyzed since it started.
+
+<img src="/assets/screenshots/analysis-worker-connected.png" alt="The page of a paired worker: connected, one track being analyzed and seven analyzed since it started" style="width: 360px;"  loading="lazy" />
 
 ## What is sent to the worker
 
