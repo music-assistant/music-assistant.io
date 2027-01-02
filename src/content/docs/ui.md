@@ -261,7 +261,9 @@ The creation of links within the MA library to other identical items in the MA l
 
 Incorrect mappings can be removed via the delete option in the ⋮ menu. For local files incorrect links may occur if the source file isn't [comprehensively tagged](/music-providers/local-files/#tagging-files).
 
-Each row shows the source, a **Library** badge when the item is in your library at that source, and the hi-res icon for hi-res audio. Without [Expert mode](/settings/profile/#preferences), selecting a row opens the item's page at the source, when the source has one. With it, a row also shows the audio format of a track and the item's ID at the source, with a button to play a sample. The ID may be used in automations and scripts and is obtainable by pressing the ⋮ icon on the right. Also in this menu, for streaming sources, is an external link which opens the page for the item on the source provider.
+Each row shows the source, a **Library** badge when the item is in your library at that source, and the hi-res icon for hi-res audio. Without [Expert mode](/settings/profile/#preferences), selecting a row opens the item's page at the source, when the source has one. With it, a row also shows the audio format of a track and the item's ID at the source. The ID may be used in automations and scripts and is obtainable by pressing the ⋮ icon on the right. Also in this menu, for streaming sources, is an external link which opens the page for the item on the source provider.
+
+For a track or an album, every row has a play button that plays exactly that version, whichever one Music Assistant would choose by itself. Use it to hear the 5.1 version of an album you also have in stereo, or the copy on one streaming service rather than another. The row of a track in surround shows its speaker layout, such as **5.1**. See [Playing a specific version](/source-selection/#playing-a-specific-version).
 
 ## View - Individual Track
 
@@ -270,7 +272,7 @@ Each row shows the source, a **Library** badge when the item is in your library 
 The header has the **Play on this device** split button, **Track endless mix** and a quality badge such as `FLAC 16/44.1`. The in-library icon can be clicked to copy the track's URI to the clipboard. The favourite heart is at the top right, next to the ⋮ menu. A **Lyrics** section appears when lyrics are available for the track.
 
 > [!NOTE]
-> The SOURCE DETAILS section in this view also has the functionality to play a short sample of the track on the local device. Any indicated sample rate and bit depth are as reported by the source and may differ during playback if transcoding is done before the audio data reaches MA.
+> Any sample rate and bit depth shown in the SOURCE DETAILS section are as reported by the source and may differ during playback if transcoding is done before the audio data reaches MA.
 
 ## View - Audiobooks
 The audiobooks view shows available audiobooks in your library.

@@ -80,6 +80,17 @@ A service sometimes lists a track or an album that it can't play for you, for ex
 
 Only the same track or the same album is accepted, so not everything is found. What is found is remembered without adding it to your library, so the next time it plays without a lookup. A service that does not have it is not asked again for a week. Nothing is looked up for a track or album whose service is only offline for a moment.
 
+## Playing a specific version
+
+To hear one particular copy, open the track or album and go to its [Source Details](/ui/#source-details). Every copy it is linked to has a row there with a play button. That button plays exactly that copy, whatever the settings on this page would choose. For example the 5.1 version of an album on a stereo player, the Spotify copy of a track you also have as a file, or one of two releases of the same album on one service.
+
+- **A track** plays from the copy you picked
+- **An album** plays the tracks of the version you picked, all from that version. A track of the album in your library that this version does not have plays from the source Music Assistant would choose by itself
+
+[**Upgrade copies below**](#upgrade-copies-below) does not replace a copy you picked. When that copy can't be played, for example because its source is offline, the next copy in line plays instead.
+
+Your pick only holds for what that button puts in the queue. The next time you press play on the track or album itself, Music Assistant chooses again.
+
 ## Seeing which source plays
 
 The [Audio Pipeline](/audiopipeline/) view shows where the current track comes from. Open it by selecting the quality label in the [player bar](/ui/#player-bar) or the [Now Playing view](/ui/#now-playing-view). The Input section names the source the track streams from and the format it arrives in.
