@@ -49,8 +49,9 @@ The page of a worker has no sign-in. Keep it on your home network and do not ope
 ## What the worker analyzes
 
 - **Smart Fades and Sonic Analysis** run on a worker. [Loudness Analysis](/audio-analysis/loudness-analysis/) and [AcoustID Lookup](/audio-analysis/acoustid/) always run on the server
-- **A server that can analyze by itself** hands a track to the worker when the worker is free, and analyzes it itself when the worker is busy or switched off
-- **A server that is too small** for Smart Fades or Sonic Analysis can use them once a worker is paired: pair the worker first, then add them under **Settings → Music → Audio analysis**. Its tracks are analyzed as they play. A track that plays while the worker is off is analyzed the next time it plays with the worker on
+- **Tracks that play** are analyzed by the worker while they play. When the worker is busy or switched off, a server that can analyze by itself analyzes the track itself
+- **Your local music** is analyzed by the worker in the background, also when nothing plays. This scan of your [Local files](/music-providers/local-files/) starts about half a minute after the worker connects and again every night, and it stops when the worker is switched off. Without a connected worker, a server that can analyze by itself scans by itself
+- **A server that is too small** for Smart Fades or Sonic Analysis can use them once a worker is paired: pair the worker first, then add them under **Settings → Music → Audio analysis**. Tracks from a streaming service are analyzed as they play. A track that plays while the worker is off, or busy with a scan, is analyzed the next time it plays
 - **Smart Crossfade needs memory on the server too.** The worker does the analysis, the server mixes the transition. On a server with less than 4 GB of RAM, Smart Crossfade uses a crossfade without the analysis, which does not look at beat, key and vocals
 - **Free-text search** of [Sonic Similarity](/plugins/sonic-similarity/#free-text-search-opt-in) needs a server that can run Sonic Analysis by itself
 
