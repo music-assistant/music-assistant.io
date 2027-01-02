@@ -85,7 +85,7 @@ Only the same track or the same album is accepted, so not everything is found. W
 To hear one particular copy, open the track or album and go to its [Source Details](/ui/#source-details). Every copy it is linked to has a row there with a play button. That button plays exactly that copy, whatever the settings on this page would choose. For example the 5.1 version of an album on a stereo player, the Spotify copy of a track you also have as a file, or one of two releases of the same album on one service.
 
 - **A track** plays from the copy you picked
-- **An album** plays the tracks of the version you picked, all from that version. A track of the album in your library that this version does not have plays from the source Music Assistant would choose by itself
+- **An album** plays the tracks of the version you picked, in that version's order and all from that version. A track of the album in your library that this version does not have plays from the source Music Assistant would choose by itself
 
 [**Upgrade copies below**](#upgrade-copies-below) does not replace a copy you picked. When that copy can't be played, for example because its source is offline, the next copy in line plays instead.
 
