@@ -161,7 +161,7 @@ Each player uses the option that suits it best by default:
 
 - Players that can queue up the next song themselves, such as Sonos, Google Cast and Squeezelite, use **Track by track, queued on the player**.
 - Most players that can't, such as Home Assistant players, use **Continuous stream**.
-- A few players use something else, such as [Raumfeld](/player-support/raumfeld/) on **Continuous stream** and the [MSX bridge](/player-support/msx-bridge/) on **Track by track, started by Music Assistant**. Check the page for your player to see which option it uses.
+- A few players use something else, such as [Raumfeld](/player-support/raumfeld/) on **Continuous stream**. Check the page for your player to see which option it uses.
 
 Most players can also be set to **Track by track, started by Music Assistant**. Two kinds of player can't use it:
 

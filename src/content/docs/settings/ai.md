@@ -45,4 +45,4 @@ Select a service to open its settings, which for Home Assistant are on [**Settin
 
 - <b>Enable the built-in MCP server.</b> Switches the MCP server built into Music Assistant on or off. It is on by default. With it on, AI assistants such as Home Assistant Assist, Claude and ChatGPT can search your music and control playback through the <a href="https://modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer">Model Context Protocol (MCP)</a>
 
-For more control, such as a connect wizard for AI clients and token policies, see the community [MCP server plugin](/plugins/fastmcp-server/), listed in the Marketplace as **MCP Server (Community)**.
+For more control, such as a connect wizard for AI clients and token policies, see the community MCP server plugin, listed in the Marketplace as **MCP Server (Community)**.

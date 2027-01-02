@@ -182,12 +182,6 @@ export const PLAYERS: TileItem[] = [
     categories: ["speakers"],
   },
   {
-    name: "MSX Bridge",
-    slug: "player-support/msx-bridge",
-    icon: "/assets/icons/msx-bridge-icon.svg",
-    categories: ["tvs"],
-  },
-  {
     name: "Music Player Daemon (MPD)",
     slug: "player-support/music-player-daemon",
     icon: "/assets/icons/mpd-icon.svg",
@@ -322,7 +316,6 @@ export const PLAYER_PROVIDERS: PlayerProvider[] = [
   { name: "Google Cast", slug: "player-support/google-cast", icon: "/assets/icons/google-cast-logo.svg" },
   { name: "HEOS", slug: "player-support/heos", icon: "/assets/icons/heos-icon.svg" },
   { name: "Home Assistant", slug: "player-support/home-assistant", icon: "/assets/icons/ha-logo.png" },
-  { name: "MSX Bridge", slug: "player-support/msx-bridge", icon: "/assets/icons/msx-bridge-icon.svg" },
   { name: "Music Player Daemon (MPD)", slug: "player-support/music-player-daemon", icon: "/assets/icons/mpd-icon.svg" },
   { name: "MusicCast", slug: "player-support/musiccast", icon: "/assets/icons/musiccast-icon.svg" },
   { name: "Roku Media Assistant", slug: "player-support/roku", icon: "/assets/icons/roku-media-assistant-icon.png" },

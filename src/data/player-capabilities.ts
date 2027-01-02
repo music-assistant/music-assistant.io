@@ -112,7 +112,6 @@ export const CAPABILITY_NOTES: string[] = [
   "Series 2 devices only",
   "Can be controlled by Home Assistant",
   "When bridging other protocols",
-  "FLAC streaming works on some TVs",
   "Audio is carried over DLNA, so the capabilities are DLNA's",
   "AirPlay 2 devices only",
 ];
@@ -142,7 +141,7 @@ export const PLAYER_CAPABILITIES: PlayerCapabilities[] = [
       playerOptions: false,
     },
     notes: {
-      hiRes: [10],
+      hiRes: [9],
     },
   },
   {
@@ -182,7 +181,7 @@ export const PLAYER_CAPABILITIES: PlayerCapabilities[] = [
     // has to keep matching it.
     slug: "player-support/bose-soundtouch",
     sampleRate: "192kHz/24 bits",
-    sampleRateNotes: [9],
+    sampleRateNotes: [8],
     values: {
       hiRes: true,
       lossless: true,
@@ -275,24 +274,6 @@ export const PLAYER_CAPABILITIES: PlayerCapabilities[] = [
       deviceButton: false,
       deviceVoice: false,
       playerOptions: false,
-    },
-  },
-  {
-    slug: "player-support/msx-bridge",
-    sampleRate: "48kHz/16 bits",
-    values: {
-      hiRes: false,
-      lossless: true,
-      perfectSync: false,
-      syncCorrection: false,
-      crossfade: false,
-      stereoPair: false,
-      deviceButton: false,
-      deviceVoice: false,
-      playerOptions: false,
-    },
-    notes: {
-      lossless: [8],
     },
   },
   {
