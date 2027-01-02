@@ -39,15 +39,10 @@ This source points Music Assistant at that server so the same collection is avai
         Library_Name_A (Audiobooks)
             Authors
                 Author_1
-                    Series_1
-                    Audiobook_1
-                    Audiobook_2
                 Author_2
-                    Audiobook_3
             Narrators
                 Narrator_1
-                    Audiobook_1
-                    Audiobook_2
+                Narrator_2
             Series
                 Series_1
                     Audiobook_1
@@ -77,12 +72,15 @@ This source points Music Assistant at that server so the same collection is avai
                 Podcast_2
 ```
 
+- Authors and narrators open their normal page, which lists their audiobooks
 - The Audiobook search function supports searching for Authors and Narrators
 - Progress is synced both ways and obtained just ahead of playing
+- Bookmarks of audiobooks are synced both ways. Bookmarks you add to podcast episodes stay in Music Assistant
+- Chapters of audiobooks and podcast episodes are supported
 - Changes you make in Audiobookshelf show up in Music Assistant straight away, including anything you add or delete. If Music Assistant was switched off at the time, run a sync to pick those changes up
 - Single and multi-file audiobooks are supported
 - Supports recommendations on the [Discover view](/ui/#view---discover)
-- Playlists can only be created and edited if Audiobookshelf has just one audiobook library and one podcast library. With more than one, Music Assistant has no way of knowing which library a new playlist belongs in
+- Playlists can only be created and edited if Audiobookshelf has at most one audiobook library and at most one podcast library. With more than one, Music Assistant has no way of knowing which library a new playlist belongs in
 
 ## Configuration
 
@@ -114,12 +112,11 @@ Audiobookshelf keeps listening progress separately for each of its own users, so
 
 ## Known Issues / Notes
 
-- For audiobooks made up of several files, Music Assistant shows the format as PCM rather than the format the files are actually in. The audio itself is unaffected
-- Tested currently against ABS >= 2.19.0
+- Tested currently against ABS >= 2.19.0. Versions older than 2.6.0 do not work
 - In the first instance of any problems ensure the server is running the <a href="https://github.com/advplyr/audiobookshelf/releases" target="_blank" rel="noopener noreferrer">latest version of the audiobookshelf software</a>
 - Podcast transcripts are not available
 
 ## Not Yet Supported
 
-- Editing from within Music Assistant works for playlists only, and only under the restriction described above
+- Editing from within Music Assistant works for bookmarks and playlists only, and for playlists only under the restriction described above
 - Adding or removing a whole library in Audiobookshelf does not show up on its own. Run a sync afterwards and it will appear. Changes to the contents of a library you already have are picked up straight away
