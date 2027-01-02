@@ -29,9 +29,12 @@ In your [profile](/settings/profile/#linked-sign-ins) you link an account at suc
 
 ## Setting up music services
 
-You can set up music services over Remote Access. When a service asks you to sign in, such as Spotify or LastFM, you end up on a page that says **Finish the sign-in**. Select **Continue to Music Assistant** if you just started this sign-in yourself, and go on with the setup in Music Assistant.
+You can set up music services over Remote Access. When a service asks you to sign in, such as Google Drive or LastFM, you end up on a page that says **Finish the sign-in**. Select **Continue to Music Assistant** if you just started this sign-in yourself, and go on with the setup in Music Assistant. The same happens when you open Music Assistant from the Home Assistant sidebar at an internet address while Remote Access is on.
 
-Apple Music and Alexa use a sign-in page on your own server. Set these up at home, or set an [External URL](/settings/core/#music-assistant-url) first.
+Some setups need you to be at home:
+
+- <b>Spotify.</b> Pairing Spotify Soloist needs the Spotify app on a device on your home network
+- <b>Apple Music and Alexa.</b> Their sign-in page is on your own server. With an [External URL](/settings/core/#music-assistant-url) you can also set them up from elsewhere, opened at that address
 
 ## Links shared with guests
 
