@@ -155,7 +155,7 @@ The login page has the button **Sign in with a passkey** once someone on your se
 - <b>On the address of the passkey.</b> Your browser asks for the passkey right away. You do not enter a username
 - <b>At the username field.</b> If you are at the address the passkey was made for, you do not need the button. Select the **Username** field, and choose your passkey from the list your browser or password manager shows
 - <b>Automatically.</b> If you have added a passkey in this browser, or signed in with one before, the login page asks for your passkey as soon as it opens. Close the prompt to sign in another way. This happens only once in each browser tab, and not after you sign out. If a sign-in method is set to [open automatically](#opening-a-sign-in-method-automatically), that opens instead
-- <b>On another address or in the desktop app.</b> The button opens a page of your server on the External URL, for example when you are at a local address. Select **Use a passkey** there, and you return to where you started, signed in. The desktop app opens this page in your browser. The External URL has to work on the device you use, even when you are at home
+- <b>On another address or in an app.</b> The button opens a page of your server on the External URL, for example when you are at a local address. Your browser asks for the passkey there, and you return to where you started, signed in. The desktop app and the mobile app open this page in your browser. The External URL has to work on the device you use, even when you are at home
 
 Over Remote Access, see [Signing in](/settings/remote-access/#signing-in).
 
