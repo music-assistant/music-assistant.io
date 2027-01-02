@@ -132,7 +132,9 @@ Choose any combination of tracks, albums, saved playlists, and folders, then add
 
 Some providers do not supply all the metadata needed for every filter. Where a rule cannot be checked, the track is kept. Playlists must be saved in your library before they can be used as sources; individual tracks and albums can also be chosen directly from providers. A dynamic source playlist supplies its own changing sample, rather than a complete list. Individual provider tracks are cached for up to three hours.
 
-Enable **Preserve album and playlist track order** to shuffle the selected sources while keeping each album and playlist in its own track order. Filters remove tracks without reshuffling the rest, and duplicates are kept only at their first occurrence. The full matching tracklist is prepared once before playback, without the dynamic sample limit; audio is streamed as needed. Dynamic playlists cannot be used as sources in this mode. Queue shuffle can override their order. You can only enable this option when all saved sources are visible to your account.
+Enable **Preserve album and playlist track order** to keep the tracks within each album, playlist, or folder group in their original order. Filters can still exclude individual tracks, and duplicates are kept only at their first occurrence.
+
+For a dynamic smart playlist, groups are selected in a changing order and complete matching groups continue to be added during playback. When it is the queue's only source, queue shuffle stays off so those groups remain together; adding another source switches the queue back to a shuffled mix. A non-dynamic playlist instead uses a stable group order and does not refill. Dynamic playlists cannot be used as sources in this mode. You can only enable this option when all saved sources are visible to your account.
 
 ![Two albums selected with album and playlist track order preserved](/assets/screenshots/smart_playlist/selected_sources_album_order.png)
 
