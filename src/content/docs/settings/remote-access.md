@@ -27,6 +27,12 @@ The first time you sign in to your server on a device, the app shows **New serve
 
 In your [profile](/settings/profile/#linked-sign-ins) you link an account at such an identity provider over Remote Access as well.
 
+## Setting up music services
+
+You can set up music services over Remote Access. When a service asks you to sign in, such as Spotify or LastFM, you end up on a page that says **Finish the sign-in**. Select **Continue to Music Assistant** if you just started this sign-in yourself, and go on with the setup in Music Assistant.
+
+Apple Music and Alexa use a sign-in page on your own server. Set these up at home, or set an [External URL](/settings/core/#music-assistant-url) first.
+
 ## Links shared with guests
 
 Links that Music Assistant hands out to guests, such as the QR codes in party and quiz invitations, need an address that works from outside your home. The **Music Assistant URL** card on [**Settings → System → Network**](/settings/core/#music-assistant-url) decides which one is used.

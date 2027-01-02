@@ -58,9 +58,6 @@ librespot is a community-built, reverse-engineered playback engine that Spotify 
 
 ### Basic setup
 
-> [!NOTE]
-> Do the setup while your browser is on the same network as the Music Assistant server. After you sign in, Spotify sends your browser back to the server's local address, so the setup cannot finish over [Remote Access](/settings/remote-access/).
-
 1. Add the Spotify source via **Settings → Music → Add a music source**.
 2. Follow the on screen instructions which should take you through the initial flow shown here
 <a href="/assets/screenshots/spotify-phase1.png"><img src="/assets/screenshots/spotify-phase1.png" alt="Preview image" style="width: 800px;"  loading="lazy" /></a>
