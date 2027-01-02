@@ -263,7 +263,7 @@ Incorrect mappings can be removed via the delete option in the ⋮ menu. For loc
 
 Each row shows the source, a **Library** badge when the item is in your library at that source, and the hi-res icon for hi-res audio. Without [Expert mode](/settings/profile/#preferences), selecting a row opens the item's page at the source, when the source has one. With it, a row also shows the audio format of a track and the item's ID at the source. The ID may be used in automations and scripts and is obtainable by pressing the ⋮ icon on the right. Also in this menu, for streaming sources, is an external link which opens the page for the item on the source provider.
 
-For a track or an album, every row has a play button that plays exactly that version, whichever one Music Assistant would choose by itself. Use it to hear the 5.1 version of an album you also have in stereo, or the copy on one streaming service rather than another. The row of a track in surround shows its speaker layout, such as **5.1**. See [Playing a specific version](/source-selection/#playing-a-specific-version).
+For a track or an album, every row has a play button that plays exactly that version, whichever one Music Assistant would choose by itself. Use it to hear the 5.1 version of an album you also have in stereo, or the copy on one streaming service rather than another. The row of a track in surround shows its speaker layout, such as **5.1**, and so does the row of an album from your local files. See [Playing a specific version](/source-selection/#playing-a-specific-version).
 
 ## View - Individual Track
 
