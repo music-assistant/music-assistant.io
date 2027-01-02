@@ -24,7 +24,7 @@ This source points Music Assistant at that server so the same collection is avai
 | Similar Artists Support                         |            No                      |
 | Similar Tracks Support                          |            No                      | 
 | Maximum Stream Quality | 192kHz 24 bit |
-| Login Method | Password or Token |
+| Login Method | Password or API key |
 
 ### Other
 
@@ -106,6 +106,10 @@ Audiobookshelf keeps listening progress separately for each of its own users, so
 
 - <b>Verify SSL.</b> Enable to verify the certificate of SSL/TLS connections. This is on by default
 - <b>Hide empty podcasts.</b> Podcasts with no episodes yet downloaded may be skipped when syncing
+- <b>Nest series.</b> Shows a series inside a larger one, when the larger one has all of its audiobooks. For example, Mistborn is shown inside Cosmere. This is off by default and takes effect with the next sync
+    - These series are no longer merged with the same series from other music sources
+    - If you added several accounts of the same server, set this the same for all of them
+    - Automations that play one of these series need to be updated after you change this setting
 
 ## Known Issues / Notes
 
