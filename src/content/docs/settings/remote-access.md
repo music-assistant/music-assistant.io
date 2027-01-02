@@ -27,6 +27,15 @@ The first time you sign in to your server on a device, the app shows **New serve
 
 In your [profile](/settings/profile/#linked-sign-ins) you link an account at such an identity provider over Remote Access as well.
 
+## Setting up music services
+
+You can set up music services over Remote Access. When a service asks you to sign in, such as Google Drive or LastFM, you end up on a page that says **Finish the sign-in**. Select **Continue to Music Assistant** if you just started this sign-in yourself, and go on with the setup in Music Assistant. The same happens when you open Music Assistant from the Home Assistant sidebar at an internet address while Remote Access is on.
+
+Some setups need you to be at home:
+
+- <b>Spotify.</b> Pairing Spotify Soloist needs the Spotify app on a device on your home network
+- <b>Apple Music and Alexa.</b> Their sign-in page is on your own server. With an [External URL](/settings/core/#music-assistant-url) you can also set them up from elsewhere, opened at that address
+
 ## Links shared with guests
 
 Links that Music Assistant hands out to guests, such as the QR codes in party and quiz invitations, need an address that works from outside your home. The **Music Assistant URL** card on [**Settings → System → Network**](/settings/core/#music-assistant-url) decides which one is used.

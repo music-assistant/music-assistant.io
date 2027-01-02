@@ -22,7 +22,7 @@ For LastFM, Music Assistant includes the required API credentials. You do not ne
 - The setup then finishes by itself
 
 > [!NOTE]
-> The LastFM authorization callback uses the Music Assistant **Internal URL** from the **Music Assistant URL** card in [**Settings → System → Network**](/settings/core/#music-assistant-url). If authorization does not return to Music Assistant, set the Internal URL to the same URL that you use to open Music Assistant in your browser.
+> LastFM sends you back to the **External URL** when you opened Music Assistant on that address, and otherwise to the **Internal URL**. Both are on the **Music Assistant URL** card in [**Settings → System → Network**](/settings/core/#music-assistant-url). Away from home it can also be [a page that finishes the sign-in](/settings/remote-access/#setting-up-music-services). If authorization does not return to Music Assistant, set the Internal URL to the same URL that you use to open Music Assistant in your browser.
 
 For LibreFM, or to use your own LastFM API application, select <b>Advanced</b> at the bottom of the setup step and enter the API Key and Shared secret before authorizing. LibreFM always requires custom API credentials.
 

@@ -59,7 +59,7 @@ librespot is a community-built, reverse-engineered playback engine that Spotify 
 ### Basic setup
 
 > [!NOTE]
-> Do the setup while your browser is on the same network as the Music Assistant server. After you sign in, Spotify sends your browser back to the server's local address, so the setup cannot finish over [Remote Access](/settings/remote-access/).
+> Do the setup at home. Pairing Spotify Soloist needs the Spotify app on a device on the same network as the Music Assistant server.
 
 1. Add the Spotify source via **Settings → Music → Add a music source**.
 2. Follow the on screen instructions which should take you through the initial flow shown here
