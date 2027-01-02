@@ -75,7 +75,7 @@ This page provides tools for maintaining the genre database. The [Genres](/genre
 
 ## Audio analysis
 
-Audio analysis listens to your music to work out things that the tags and metadata don't provide, such as how loud a track is or where its beats fall. It runs on your own server, and your audio is never uploaded. Only [AcoustID Lookup](/audio-analysis/acoustid/) uses an online service, and it sends a fingerprint of the sound instead of the audio itself.
+Audio analysis listens to your music to work out things that the tags and metadata don't provide, such as how loud a track is or where its beats fall. It runs on your own server, or on an [analysis worker](/audio-analysis/analysis-worker/) in your home, and your audio is never uploaded. Only [AcoustID Lookup](/audio-analysis/acoustid/) uses an online service, and it sends a fingerprint of the sound instead of the audio itself.
 
 This page lists what is set up to analyse your audio, such as [Loudness Analysis](/audio-analysis/loudness-analysis/), [Smart Fades](/audio-analysis/smart-fades/), [Sonic Analysis](/audio-analysis/sonic-analysis/) and AcoustID Lookup. **Add audio analysis** opens the [Marketplace](/settings/marketplace/), filtered to show audio analysis providers. You can also remove one here, except Loudness Analysis, which is built in. Smart Fades and Sonic Analysis need the most from your server. If it becomes slow, remove them here, because they keep analysing tracks even when you turn off the feature that uses them.
 
@@ -94,3 +94,5 @@ At the top of the page are two rows that open in place:
 
 - <b>Background analysis concurrency.</b> Maximum number of tracks analysed concurrently during the nightly background scan. Starts at 1, or 2 on a server with 4 or more CPU cores, and should only be increased on more powerful systems
 - <b>Smart Fades log level.</b> Specific log level for the Smart Fades mixer and analyzer. Setting is only visible when the advanced toggle is on
+
+If you use an analysis worker, this is also where you approve, check and remove it.

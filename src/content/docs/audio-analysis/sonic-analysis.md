@@ -8,7 +8,7 @@ The **Sonic Analysis** provider listens to each track in the library and works o
 
 These "sonic fingerprints" let Music Assistant (and other plugins, such as [Sonic Similarity](/plugins/sonic-similarity)) find tracks that sound similar to each other, build smart playlists based on mood, and power features that go beyond what genre tags and artist names can describe.
 
-Everything runs locally on the server — no audio is ever sent anywhere. The first time the provider is enabled, about 300 MB of audio-model files are downloaded; after that they are reused.
+Everything runs on your own hardware. That is your server, or an [analysis worker](/audio-analysis/analysis-worker/) in your home if you set one up. No audio is ever sent to a service outside your home. The first time the provider is enabled, about 700 MB of audio-model files are downloaded. After that they are reused.
 
 ## What is worked out for each track
 
